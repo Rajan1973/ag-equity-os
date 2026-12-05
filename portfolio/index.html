@@ -2651,63 +2651,533 @@
 
         <!-- TAB 7: Watchlist Surveillance Radar -->
         <section id="tab-watchlists" class="tab-content">
-            
-            <div class="cards-2col">
-                <div class="card-panel">
-                    <div class="panel-heading">Core Watchlist (20 High-Conviction Compounders)</div>
-                    <div class="text-muted text-xs" style="margin-bottom:0.75rem;">Pre-vetted candidates permitted to replace any Core position.</div>
+            <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(560px, 1fr)); gap: 1.5rem;">
+                <!-- Core Watchlist -->
+                <div class="card-panel" style="padding:1.5rem;">
+                    <h4 style="font-size:1.1rem; font-weight:700; color:#fff; margin-bottom:0.25rem;">Core Watchlist (20 High-Conviction Compounders)</h4>
+                    <p style="font-size:0.78rem; color:var(--text-secondary); margin-bottom:1.1rem;">Pre-vetted candidates permitted to replace any Core position (MCap ≥ ₹5,000 Cr • RoCE ≥ 15% • Score ≥ 48 • Top 20 of 144 qualifying).</p>
                     <div class="table-responsive">
-                        <table>
+                        <table class="data-table">
                             <thead>
                                 <tr>
                                     <th>Candidate Name</th>
                                     <th>Sector</th>
-                                    <th class="text-right">RoCE</th>
-                                    <th class="text-right">P/E</th>
-                                    <th>Strategic Role & Catalyst</th>
+                                    <th>RoCE</th>
+                                    <th>P/E</th>
+                                    <th>W10 WAS</th>
+                                    <th>Strategic Role &amp; Screening Rank</th>
                                 </tr>
                             </thead>
                             <tbody>
-                                <tr><td class="font-bold">Hero MotoCorp</td><td>Auto / 2W</td><td class="text-right font-mono text-green">35.2%</td><td class="text-right font-mono">18.2x</td><td>Rural 2W volume recovery; high dividend yield; candidate to replace Bajaj Auto.</td></tr>
-                                <tr><td class="font-bold">Multi Commodity Exchange (MCX)</td><td>Financials</td><td class="text-right font-mono text-green">71.3%</td><td class="text-right font-mono">50.8x</td><td>Commodity options volume explosion; natural hedge to equity pullbacks.</td></tr>
-                                <tr><td class="font-bold">Lumax Auto Tech</td><td>Auto Ancillary</td><td class="text-right font-mono text-green">21.2%</td><td class="text-right font-mono">42.8x</td><td>Gear shifters and lighting for passenger vehicles; Tier-1 EV supplier.</td></tr>
-                                <tr><td class="font-bold">Kanohar Electric</td><td>Power T&D</td><td class="text-right font-mono text-green">54.3%</td><td class="text-right font-mono">48.5x</td><td>High-voltage power transformer backlog; secondary candidate for T&D theme.</td></tr>
-                                <tr><td class="font-bold">Sambhv Steel</td><td>Steel Tubes</td><td class="text-right font-mono text-green">19.1%</td><td class="text-right font-mono">26.3x</td><td>Hollow sections & ERW steel pipes; infrastructure construction volume.</td></tr>
-                                <tr><td class="font-bold">Gulf Oil Lubricants</td><td>Lubricants</td><td class="text-right font-mono text-green">27.2%</td><td class="text-right font-mono">13.4x</td><td>Stable cash flows, high RoCE, low valuation, expanding EV fluids portfolio.</td></tr>
-                                <tr><td class="font-bold">Waaree Energies</td><td>Solar Modules</td><td class="text-right font-mono text-green">38.5%</td><td class="text-right font-mono">17.6x</td><td>Largest module manufacturer; ALMM domestic market share protector.</td></tr>
-                                <tr><td class="font-bold">Lloyds Metals</td><td>Mining / DRI</td><td class="text-right font-mono text-green">45.0%</td><td class="text-right font-mono">22.0x</td><td>Slurry pipeline completion in early 2027; iron ore volume inflection.</td></tr>
+                                
+                                <tr>
+                                    <td style="font-weight:700; color:#fff;">1. T R I L</td>
+                                    <td style="color:var(--text-secondary);">Infra</td>
+                                    <td class="mono" style="color:var(--emerald);">23.3%</td>
+                                    <td class="mono">28.5x</td>
+                                    <td class="mono" style="color:var(--sky); font-weight:700;">71.0</td>
+                                    <td style="color:var(--text-secondary); font-size:0.76rem;">✅ Promoted to v2.0 Portfolio • MCap ₹8,688 Cr</td>
+                                </tr>
+                                <tr>
+                                    <td style="font-weight:700; color:#fff;">2. Hero Motocorp</td>
+                                    <td style="color:var(--text-secondary);">Auto</td>
+                                    <td class="mono" style="color:var(--emerald);">35.2%</td>
+                                    <td class="mono">18.2x</td>
+                                    <td class="mono" style="color:var(--sky); font-weight:700;">69.5</td>
+                                    <td style="color:var(--text-secondary); font-size:0.76rem;">Rank #2 • MCap ₹111,050 Cr • Score 71.5</td>
+                                </tr>
+                                <tr>
+                                    <td style="font-weight:700; color:#fff;">3. Fiem Industries</td>
+                                    <td style="color:var(--text-secondary);">Auto Ancillary</td>
+                                    <td class="mono" style="color:var(--emerald);">29.3%</td>
+                                    <td class="mono">19.4x</td>
+                                    <td class="mono" style="color:var(--sky); font-weight:700;">71.9</td>
+                                    <td style="color:var(--text-secondary); font-size:0.76rem;">✅ Promoted to v2.0 Portfolio • MCap ₹5,488 Cr</td>
+                                </tr>
+                                <tr>
+                                    <td style="font-weight:700; color:#fff;">4. Krishana Phosch.</td>
+                                    <td style="color:var(--text-secondary);">Chemicals</td>
+                                    <td class="mono" style="color:var(--emerald);">27.2%</td>
+                                    <td class="mono">30.9x</td>
+                                    <td class="mono" style="color:var(--sky); font-weight:700;">73.2</td>
+                                    <td style="color:var(--text-secondary); font-size:0.76rem;">✅ Promoted to v2.0 Portfolio • MCap ₹7,458 Cr</td>
+                                </tr>
+                                <tr>
+                                    <td style="font-weight:700; color:#fff;">5. R R Kabel</td>
+                                    <td style="color:var(--text-secondary);">Capital Goods</td>
+                                    <td class="mono" style="color:var(--emerald);">28.1%</td>
+                                    <td class="mono">30.5x</td>
+                                    <td class="mono" style="color:var(--sky); font-weight:700;">62.3</td>
+                                    <td style="color:var(--text-secondary); font-size:0.76rem;">Rank #5 • MCap ₹20,606 Cr • Score 70.5</td>
+                                </tr>
+                                <tr>
+                                    <td style="font-weight:700; color:#fff;">6. Gulf Oil Lubric.</td>
+                                    <td style="color:var(--text-secondary);">Others</td>
+                                    <td class="mono" style="color:var(--emerald);">27.2%</td>
+                                    <td class="mono">13.4x</td>
+                                    <td class="mono" style="color:var(--sky); font-weight:700;">66.4</td>
+                                    <td style="color:var(--text-secondary); font-size:0.76rem;">Rank #6 • MCap ₹5,740 Cr • Score 69.5</td>
+                                </tr>
+                                <tr>
+                                    <td style="font-weight:700; color:#fff;">7. Indian Metals</td>
+                                    <td style="color:var(--text-secondary);">Others</td>
+                                    <td class="mono" style="color:var(--emerald);">18.4%</td>
+                                    <td class="mono">9.6x</td>
+                                    <td class="mono" style="color:var(--sky); font-weight:700;">65.6</td>
+                                    <td style="color:var(--text-secondary); font-size:0.76rem;">Rank #7 • MCap ₹5,501 Cr • Score 69.0</td>
+                                </tr>
+                                <tr>
+                                    <td style="font-weight:700; color:#fff;">8. Sambhv Steel</td>
+                                    <td style="color:var(--text-secondary);">Steel</td>
+                                    <td class="mono" style="color:var(--emerald);">19.1%</td>
+                                    <td class="mono">26.3x</td>
+                                    <td class="mono" style="color:var(--sky); font-weight:700;">67.5</td>
+                                    <td style="color:var(--text-secondary); font-size:0.76rem;">Rank #8 • MCap ₹5,208 Cr • Score 68.5</td>
+                                </tr>
+                                <tr>
+                                    <td style="font-weight:700; color:#fff;">9. Waaree Energies</td>
+                                    <td style="color:var(--text-secondary);">Solar/Energy</td>
+                                    <td class="mono" style="color:var(--emerald);">38.5%</td>
+                                    <td class="mono">17.6x</td>
+                                    <td class="mono" style="color:var(--sky); font-weight:700;">67.0</td>
+                                    <td style="color:var(--text-secondary); font-size:0.76rem;">Rank #9 • MCap ₹68,779 Cr • Score 67.8</td>
+                                </tr>
+                                <tr>
+                                    <td style="font-weight:700; color:#fff;">10. NMDC</td>
+                                    <td style="color:var(--text-secondary);">Metals</td>
+                                    <td class="mono" style="color:var(--emerald);">27.6%</td>
+                                    <td class="mono">8.0x</td>
+                                    <td class="mono" style="color:var(--sky); font-weight:700;">63.9</td>
+                                    <td style="color:var(--text-secondary); font-size:0.76rem;">Rank #10 • MCap ₹59,171 Cr • Score 67.5</td>
+                                </tr>
+                                <tr>
+                                    <td style="font-weight:700; color:#fff;">11. Kanohar Elect.</td>
+                                    <td style="color:var(--text-secondary);">Others</td>
+                                    <td class="mono" style="color:var(--emerald);">54.3%</td>
+                                    <td class="mono">48.5x</td>
+                                    <td class="mono" style="color:var(--sky); font-weight:700;">69.2</td>
+                                    <td style="color:var(--text-secondary); font-size:0.76rem;">Rank #11 • MCap ₹7,983 Cr • Score 67.5</td>
+                                </tr>
+                                <tr>
+                                    <td style="font-weight:700; color:#fff;">12. Onemi Technology</td>
+                                    <td style="color:var(--text-secondary);">IT</td>
+                                    <td class="mono" style="color:var(--emerald);">22.7%</td>
+                                    <td class="mono">17.6x</td>
+                                    <td class="mono" style="color:var(--sky); font-weight:700;">67.5</td>
+                                    <td style="color:var(--text-secondary); font-size:0.76rem;">Rank #12 • MCap ₹6,676 Cr • Score 67.5</td>
+                                </tr>
+                                <tr>
+                                    <td style="font-weight:700; color:#fff;">13. Multi Comm. Exc.</td>
+                                    <td style="color:var(--text-secondary);">Financial Services</td>
+                                    <td class="mono" style="color:var(--emerald);">71.3%</td>
+                                    <td class="mono">50.8x</td>
+                                    <td class="mono" style="color:var(--sky); font-weight:700;">73.5</td>
+                                    <td style="color:var(--text-secondary); font-size:0.76rem;">🔥 Core WL Leader (₹1L Cr Breakout) • MCap ₹91,457 Cr</td>
+                                </tr>
+                                <tr>
+                                    <td style="font-weight:700; color:#fff;">14. Jayaswal Neco</td>
+                                    <td style="color:var(--text-secondary);">Others</td>
+                                    <td class="mono" style="color:var(--emerald);">20.7%</td>
+                                    <td class="mono">12.4x</td>
+                                    <td class="mono" style="color:var(--sky); font-weight:700;">69.4</td>
+                                    <td style="color:var(--text-secondary); font-size:0.76rem;">Rank #14 • MCap ₹8,638 Cr • Score 67.0</td>
+                                </tr>
+                                <tr>
+                                    <td style="font-weight:700; color:#fff;">15. Hindustan Copper</td>
+                                    <td style="color:var(--text-secondary);">Metals</td>
+                                    <td class="mono" style="color:var(--emerald);">42.4%</td>
+                                    <td class="mono">25.8x</td>
+                                    <td class="mono" style="color:var(--sky); font-weight:700;">62.7</td>
+                                    <td style="color:var(--text-secondary); font-size:0.76rem;">Rank #15 • MCap ₹39,769 Cr • Score 66.9</td>
+                                </tr>
+                                <tr>
+                                    <td style="font-weight:700; color:#fff;">16. Quality Power El</td>
+                                    <td style="color:var(--text-secondary);">Others</td>
+                                    <td class="mono" style="color:var(--emerald);">31.7%</td>
+                                    <td class="mono">75.1x</td>
+                                    <td class="mono" style="color:var(--sky); font-weight:700;">67.1</td>
+                                    <td style="color:var(--text-secondary); font-size:0.76rem;">Rank #16 • MCap ₹11,369 Cr • Score 66.6</td>
+                                </tr>
+                                <tr>
+                                    <td style="font-weight:700; color:#fff;">17. Manorama Indust.</td>
+                                    <td style="color:var(--text-secondary);">FMCG</td>
+                                    <td class="mono" style="color:var(--emerald);">35.4%</td>
+                                    <td class="mono">39.2x</td>
+                                    <td class="mono" style="color:var(--sky); font-weight:700;">65.4</td>
+                                    <td style="color:var(--text-secondary); font-size:0.76rem;">Rank #17 • MCap ₹11,664 Cr • Score 66.1</td>
+                                </tr>
+                                <tr>
+                                    <td style="font-weight:700; color:#fff;">18. P N Gadgil Jewe.</td>
+                                    <td style="color:var(--text-secondary);">Jewellery</td>
+                                    <td class="mono" style="color:var(--emerald);">21.0%</td>
+                                    <td class="mono">16.7x</td>
+                                    <td class="mono" style="color:var(--sky); font-weight:700;">67.8</td>
+                                    <td style="color:var(--text-secondary); font-size:0.76rem;">Rank #18 • MCap ₹8,206 Cr • Score 66.0</td>
+                                </tr>
+                                <tr>
+                                    <td style="font-weight:700; color:#fff;">19. Lumax Auto Tech.</td>
+                                    <td style="color:var(--text-secondary);">Others</td>
+                                    <td class="mono" style="color:var(--emerald);">21.2%</td>
+                                    <td class="mono">42.8x</td>
+                                    <td class="mono" style="color:var(--sky); font-weight:700;">69.8</td>
+                                    <td style="color:var(--text-secondary); font-size:0.76rem;">Rank #19 • MCap ₹15,860 Cr • Score 66.0</td>
+                                </tr>
+                                <tr>
+                                    <td style="font-weight:700; color:#fff;">20. BSE</td>
+                                    <td style="color:var(--text-secondary);">Financial Services</td>
+                                    <td class="mono" style="color:var(--emerald);">60.0%</td>
+                                    <td class="mono">49.7x</td>
+                                    <td class="mono" style="color:var(--sky); font-weight:700;">72.9</td>
+                                    <td style="color:var(--text-secondary); font-size:0.76rem;">✅ Promoted to v2.0 Portfolio • MCap ₹153,242 Cr</td>
+                                </tr>
                             </tbody>
                         </table>
                     </div>
                 </div>
 
-                <div class="card-panel">
-                    <div class="panel-heading">Satellite Watchlist (40 Growth / Catalyst Candidates)</div>
-                    <div class="text-muted text-xs" style="margin-bottom:0.75rem;">Restricted universe permitted to replace any Satellite holding.</div>
+                <!-- Satellite Watchlist -->
+                <div class="card-panel" style="padding:1.5rem;">
+                    <h4 style="font-size:1.1rem; font-weight:700; color:#fff; margin-bottom:0.25rem;">Satellite Watchlist (40 Growth / Catalyst Candidates)</h4>
+                    <p style="font-size:0.78rem; color:var(--text-secondary); margin-bottom:1.1rem;">Restricted universe permitted to replace any Satellite holding (MCap ≥ ₹1,000 Cr • RoCE ≥ 12% • Score ≥ 42 • Top 40 of 254 qualifying).</p>
                     <div class="table-responsive">
-                        <table>
+                        <table class="data-table">
                             <thead>
                                 <tr>
                                     <th>Candidate Name</th>
                                     <th>Sector</th>
-                                    <th class="text-right">RoCE</th>
-                                    <th>Turnaround Catalyst / Trigger</th>
+                                    <th>RoCE</th>
+                                    <th>P/E</th>
+                                    <th>W10 WAS</th>
+                                    <th>Turnaround Catalyst / Screening Rank</th>
                                 </tr>
                             </thead>
                             <tbody>
-                                <tr><td class="font-bold">Shaily Engineering</td><td>Manufacturing</td><td class="text-right font-mono text-green">30.3%</td><td>Medical drug delivery devices & pen injectors; precision molding.</td></tr>
-                                <tr><td class="font-bold">Balmer Lawrie Investments</td><td>Holding Co</td><td class="text-right font-mono text-green">16.9%</td><td>High dividend yield; holding company discount play.</td></tr>
-                                <tr><td class="font-bold">Ceigall India</td><td>Infrastructure</td><td class="text-right font-mono text-green">21.5%</td><td>Highway & elevated corridor order book execution under NHAI.</td></tr>
-                                <tr><td class="font-bold">Goldiam International</td><td>LGD Jewellery</td><td class="text-right font-mono text-green">26.5%</td><td>US holiday season lab-grown diamond export volume pickups.</td></tr>
-                                <tr><td class="font-bold">National Aluminium (NALCO)</td><td>Alumina / Metals</td><td class="text-right font-mono text-green">18.5%</td><td>Global alumina deficit; 5th stream refinery expansion commissioning.</td></tr>
-                                <tr><td class="font-bold">Kennametal India</td><td>Industrial Tooling</td><td class="text-right font-mono text-green">32.6%</td><td>Monitored for auto machining capex recovery and tungsten price stability.</td></tr>
-                                <tr><td class="font-bold">Fujiyama Power</td><td>Solar / Battery</td><td class="text-right font-mono text-green">35.1%</td><td>Channel inventory destocking completion; battery warranty cost reduction.</td></tr>
+                                
+                                <tr>
+                                    <td style="font-weight:700; color:#fff;">1. Garuda Cons</td>
+                                    <td style="color:var(--text-secondary);">Others</td>
+                                    <td class="mono" style="color:var(--emerald);">42.4%</td>
+                                    <td class="mono">9.4x</td>
+                                    <td class="mono" style="color:var(--sky); font-weight:700;">69.3</td>
+                                    <td style="color:var(--text-secondary); font-size:0.76rem;">Rank #1 • MCap ₹1,402 Cr • Score 75.5</td>
+                                </tr>
+                                <tr>
+                                    <td style="font-weight:700; color:#fff;">2. Modison</td>
+                                    <td style="color:var(--text-secondary);">Metals</td>
+                                    <td class="mono" style="color:var(--emerald);">31.0%</td>
+                                    <td class="mono">9.2x</td>
+                                    <td class="mono" style="color:var(--sky); font-weight:700;">62.4</td>
+                                    <td style="color:var(--text-secondary); font-size:0.76rem;">Rank #2 • MCap ₹1,072 Cr • Score 74.8</td>
+                                </tr>
+                                <tr>
+                                    <td style="font-weight:700; color:#fff;">3. String Metaverse</td>
+                                    <td style="color:var(--text-secondary);">Others</td>
+                                    <td class="mono" style="color:var(--emerald);">44.0%</td>
+                                    <td class="mono">8.4x</td>
+                                    <td class="mono" style="color:var(--sky); font-weight:700;">69.9</td>
+                                    <td style="color:var(--text-secondary); font-size:0.76rem;">Rank #3 • MCap ₹1,176 Cr • Score 74.0</td>
+                                </tr>
+                                <tr>
+                                    <td style="font-weight:700; color:#fff;">4. Anawil Wire</td>
+                                    <td style="color:var(--text-secondary);">Others</td>
+                                    <td class="mono" style="color:var(--emerald);">32.3%</td>
+                                    <td class="mono">20.7x</td>
+                                    <td class="mono" style="color:var(--sky); font-weight:700;">68.5</td>
+                                    <td style="color:var(--text-secondary); font-size:0.76rem;">Rank #4 • MCap ₹1,011 Cr • Score 73.5</td>
+                                </tr>
+                                <tr>
+                                    <td style="font-weight:700; color:#fff;">5. Rajputana Stain.</td>
+                                    <td style="color:var(--text-secondary);">Steel</td>
+                                    <td class="mono" style="color:var(--emerald);">25.3%</td>
+                                    <td class="mono">19.4x</td>
+                                    <td class="mono" style="color:var(--sky); font-weight:700;">68.2</td>
+                                    <td style="color:var(--text-secondary); font-size:0.76rem;">Rank #5 • MCap ₹1,344 Cr • Score 72.1</td>
+                                </tr>
+                                <tr>
+                                    <td style="font-weight:700; color:#fff;">6. EFC (I)</td>
+                                    <td style="color:var(--text-secondary);">Services</td>
+                                    <td class="mono" style="color:var(--emerald);">19.9%</td>
+                                    <td class="mono">8.6x</td>
+                                    <td class="mono" style="color:var(--sky); font-weight:700;">69.3</td>
+                                    <td style="color:var(--text-secondary); font-size:0.76rem;">Rank #6 • MCap ₹2,411 Cr • Score 72.0</td>
+                                </tr>
+                                <tr>
+                                    <td style="font-weight:700; color:#fff;">7. Dynacons Sys.</td>
+                                    <td style="color:var(--text-secondary);">IT</td>
+                                    <td class="mono" style="color:var(--emerald);">29.7%</td>
+                                    <td class="mono">14.2x</td>
+                                    <td class="mono" style="color:var(--sky); font-weight:700;">74.1</td>
+                                    <td style="color:var(--text-secondary); font-size:0.76rem;">Rank #7 • MCap ₹1,312 Cr • Score 71.6</td>
+                                </tr>
+                                <tr>
+                                    <td style="font-weight:700; color:#fff;">8. Deepa Jewellers</td>
+                                    <td style="color:var(--text-secondary);">Jewellery</td>
+                                    <td class="mono" style="color:var(--emerald);">51.6%</td>
+                                    <td class="mono">15.2x</td>
+                                    <td class="mono" style="color:var(--sky); font-weight:700;">68.7</td>
+                                    <td style="color:var(--text-secondary); font-size:0.76rem;">Rank #8 • MCap ₹1,739 Cr • Score 71.5</td>
+                                </tr>
+                                <tr>
+                                    <td style="font-weight:700; color:#fff;">9. Websol Energy</td>
+                                    <td style="color:var(--text-secondary);">Solar/Energy</td>
+                                    <td class="mono" style="color:var(--emerald);">63.2%</td>
+                                    <td class="mono">8.0x</td>
+                                    <td class="mono" style="color:var(--sky); font-weight:700;">71.5</td>
+                                    <td style="color:var(--text-secondary); font-size:0.76rem;">Rank #9 • MCap ₹2,790 Cr • Score 71.3</td>
+                                </tr>
+                                <tr>
+                                    <td style="font-weight:700; color:#fff;">10. Rashi Peripheral</td>
+                                    <td style="color:var(--text-secondary);">IT Distribution</td>
+                                    <td class="mono" style="color:var(--emerald);">17.0%</td>
+                                    <td class="mono">11.1x</td>
+                                    <td class="mono" style="color:var(--sky); font-weight:700;">66.0</td>
+                                    <td style="color:var(--text-secondary); font-size:0.76rem;">Rank #10 • MCap ₹4,298 Cr • Score 70.6</td>
+                                </tr>
+                                <tr>
+                                    <td style="font-weight:700; color:#fff;">11. Canara Robeco</td>
+                                    <td style="color:var(--text-secondary);">Others</td>
+                                    <td class="mono" style="color:var(--emerald);">40.1%</td>
+                                    <td class="mono">20.0x</td>
+                                    <td class="mono" style="color:var(--sky); font-weight:700;">68.5</td>
+                                    <td style="color:var(--text-secondary); font-size:0.76rem;">Rank #11 • MCap ₹4,568 Cr • Score 70.0</td>
+                                </tr>
+                                <tr>
+                                    <td style="font-weight:700; color:#fff;">12. Xtranet Techno.</td>
+                                    <td style="color:var(--text-secondary);">Others</td>
+                                    <td class="mono" style="color:var(--emerald);">32.8%</td>
+                                    <td class="mono">28.4x</td>
+                                    <td class="mono" style="color:var(--sky); font-weight:700;">67.5</td>
+                                    <td style="color:var(--text-secondary); font-size:0.76rem;">Rank #12 • MCap ₹1,370 Cr • Score 69.5</td>
+                                </tr>
+                                <tr>
+                                    <td style="font-weight:700; color:#fff;">13. Fusion CX Ltd</td>
+                                    <td style="color:var(--text-secondary);">Others</td>
+                                    <td class="mono" style="color:var(--emerald);">27.4%</td>
+                                    <td class="mono">21.4x</td>
+                                    <td class="mono" style="color:var(--sky); font-weight:700;">65.1</td>
+                                    <td style="color:var(--text-secondary); font-size:0.76rem;">Rank #13 • MCap ₹3,919 Cr • Score 69.1</td>
+                                </tr>
+                                <tr>
+                                    <td style="font-weight:700; color:#fff;">14. Khazanchi Jewell</td>
+                                    <td style="color:var(--text-secondary);">Others</td>
+                                    <td class="mono" style="color:var(--emerald);">34.8%</td>
+                                    <td class="mono">16.3x</td>
+                                    <td class="mono" style="color:var(--sky); font-weight:700;">68.5</td>
+                                    <td style="color:var(--text-secondary); font-size:0.76rem;">Rank #14 • MCap ₹1,754 Cr • Score 69.1</td>
+                                </tr>
+                                <tr>
+                                    <td style="font-weight:700; color:#fff;">15. Antelopus Selan</td>
+                                    <td style="color:var(--text-secondary);">Others</td>
+                                    <td class="mono" style="color:var(--emerald);">19.9%</td>
+                                    <td class="mono">15.5x</td>
+                                    <td class="mono" style="color:var(--sky); font-weight:700;">67.9</td>
+                                    <td style="color:var(--text-secondary); font-size:0.76rem;">Rank #15 • MCap ₹2,885 Cr • Score 68.5</td>
+                                </tr>
+                                <tr>
+                                    <td style="font-weight:700; color:#fff;">16. Carraro India</td>
+                                    <td style="color:var(--text-secondary);">Others</td>
+                                    <td class="mono" style="color:var(--emerald);">28.2%</td>
+                                    <td class="mono">18.2x</td>
+                                    <td class="mono" style="color:var(--sky); font-weight:700;">72.9</td>
+                                    <td style="color:var(--text-secondary); font-size:0.76rem;">Rank #16 • MCap ₹2,677 Cr • Score 68.4</td>
+                                </tr>
+                                <tr>
+                                    <td style="font-weight:700; color:#fff;">17. Syncom Formul.</td>
+                                    <td style="color:var(--text-secondary);">Others</td>
+                                    <td class="mono" style="color:var(--emerald);">24.8%</td>
+                                    <td class="mono">23.0x</td>
+                                    <td class="mono" style="color:var(--sky); font-weight:700;">72.7</td>
+                                    <td style="color:var(--text-secondary); font-size:0.76rem;">Rank #17 • MCap ₹2,146 Cr • Score 67.9</td>
+                                </tr>
+                                <tr>
+                                    <td style="font-weight:700; color:#fff;">18. Tinna Rubber</td>
+                                    <td style="color:var(--text-secondary);">Others</td>
+                                    <td class="mono" style="color:var(--emerald);">22.5%</td>
+                                    <td class="mono">24.6x</td>
+                                    <td class="mono" style="color:var(--sky); font-weight:700;">67.4</td>
+                                    <td style="color:var(--text-secondary); font-size:0.76rem;">Rank #18 • MCap ₹1,645 Cr • Score 67.2</td>
+                                </tr>
+                                <tr>
+                                    <td style="font-weight:700; color:#fff;">19. Technocraft Ven.</td>
+                                    <td style="color:var(--text-secondary);">Others</td>
+                                    <td class="mono" style="color:var(--emerald);">30.8%</td>
+                                    <td class="mono">42.7x</td>
+                                    <td class="mono" style="color:var(--sky); font-weight:700;">65.5</td>
+                                    <td style="color:var(--text-secondary); font-size:0.76rem;">Rank #19 • MCap ₹2,056 Cr • Score 66.5</td>
+                                </tr>
+                                <tr>
+                                    <td style="font-weight:700; color:#fff;">20. Asian Energy</td>
+                                    <td style="color:var(--text-secondary);">Others</td>
+                                    <td class="mono" style="color:var(--emerald);">16.3%</td>
+                                    <td class="mono">21.9x</td>
+                                    <td class="mono" style="color:var(--sky); font-weight:700;">61.8</td>
+                                    <td style="color:var(--text-secondary); font-size:0.76rem;">Rank #20 • MCap ₹1,749 Cr • Score 66.2</td>
+                                </tr>
+                                <tr>
+                                    <td style="font-weight:700; color:#fff;">21. Ceigall India</td>
+                                    <td style="color:var(--text-secondary);">Others</td>
+                                    <td class="mono" style="color:var(--emerald);">16.9%</td>
+                                    <td class="mono">18.5x</td>
+                                    <td class="mono" style="color:var(--sky); font-weight:700;">66.6</td>
+                                    <td style="color:var(--text-secondary); font-size:0.76rem;">Rank #21 • MCap ₹6,566 Cr • Score 65.8</td>
+                                </tr>
+                                <tr>
+                                    <td style="font-weight:700; color:#fff;">22. Shaily Engineer.</td>
+                                    <td style="color:var(--text-secondary);">Manufacturing</td>
+                                    <td class="mono" style="color:var(--emerald);">30.3%</td>
+                                    <td class="mono">68.5x</td>
+                                    <td class="mono" style="color:var(--sky); font-weight:700;">69.6</td>
+                                    <td style="color:var(--text-secondary); font-size:0.76rem;">🚀 Promoted to Satellite (W10 Swap) • MCap ₹13,965 Cr</td>
+                                </tr>
+                                <tr>
+                                    <td style="font-weight:700; color:#fff;">23. Ajanta Pharma</td>
+                                    <td style="color:var(--text-secondary);">Pharma</td>
+                                    <td class="mono" style="color:var(--emerald);">34.5%</td>
+                                    <td class="mono">32.8x</td>
+                                    <td class="mono" style="color:var(--sky); font-weight:700;">66.1</td>
+                                    <td style="color:var(--text-secondary); font-size:0.76rem;">Rank #23 • MCap ₹41,380 Cr • Score 65.4</td>
+                                </tr>
+                                <tr>
+                                    <td style="font-weight:700; color:#fff;">24. Deep Industries</td>
+                                    <td style="color:var(--text-secondary);">Others</td>
+                                    <td class="mono" style="color:var(--emerald);">16.5%</td>
+                                    <td class="mono">9.6x</td>
+                                    <td class="mono" style="color:var(--sky); font-weight:700;">63.8</td>
+                                    <td style="color:var(--text-secondary); font-size:0.76rem;">Rank #24 • MCap ₹4,067 Cr • Score 65.3</td>
+                                </tr>
+                                <tr>
+                                    <td style="font-weight:700; color:#fff;">25. Jeena Sikho</td>
+                                    <td style="color:var(--text-secondary);">Others</td>
+                                    <td class="mono" style="color:var(--emerald);">64.5%</td>
+                                    <td class="mono">18.7x</td>
+                                    <td class="mono" style="color:var(--sky); font-weight:700;">64.5</td>
+                                    <td style="color:var(--text-secondary); font-size:0.76rem;">Rank #25 • MCap ₹4,002 Cr • Score 65.3</td>
+                                </tr>
+                                <tr>
+                                    <td style="font-weight:700; color:#fff;">26. Kalyan Jewellers</td>
+                                    <td style="color:var(--text-secondary);">Consumer</td>
+                                    <td class="mono" style="color:var(--emerald);">21.1%</td>
+                                    <td class="mono">42.9x</td>
+                                    <td class="mono" style="color:var(--sky); font-weight:700;">71.5</td>
+                                    <td style="color:var(--text-secondary); font-size:0.76rem;">✅ Promoted to v2.0 Portfolio • MCap ₹67,449 Cr</td>
+                                </tr>
+                                <tr>
+                                    <td style="font-weight:700; color:#fff;">27. Refex Industries</td>
+                                    <td style="color:var(--text-secondary);">Services</td>
+                                    <td class="mono" style="color:var(--emerald);">22.7%</td>
+                                    <td class="mono">9.7x</td>
+                                    <td class="mono" style="color:var(--sky); font-weight:700;">63.5</td>
+                                    <td style="color:var(--text-secondary); font-size:0.76rem;">Rank #27 • MCap ₹2,878 Cr • Score 64.9</td>
+                                </tr>
+                                <tr>
+                                    <td style="font-weight:700; color:#fff;">28. Accent Microcell</td>
+                                    <td style="color:var(--text-secondary);">Others</td>
+                                    <td class="mono" style="color:var(--emerald);">24.9%</td>
+                                    <td class="mono">23.5x</td>
+                                    <td class="mono" style="color:var(--sky); font-weight:700;">62.7</td>
+                                    <td style="color:var(--text-secondary); font-size:0.76rem;">Rank #28 • MCap ₹1,338 Cr • Score 64.9</td>
+                                </tr>
+                                <tr>
+                                    <td style="font-weight:700; color:#fff;">29. Action Const.Eq.</td>
+                                    <td style="color:var(--text-secondary);">Others</td>
+                                    <td class="mono" style="color:var(--emerald);">31.6%</td>
+                                    <td class="mono">29.9x</td>
+                                    <td class="mono" style="color:var(--sky); font-weight:700;">67.8</td>
+                                    <td style="color:var(--text-secondary); font-size:0.76rem;">Rank #29 • MCap ₹14,140 Cr • Score 64.8</td>
+                                </tr>
+                                <tr>
+                                    <td style="font-weight:700; color:#fff;">30. Vadilal Inds.</td>
+                                    <td style="color:var(--text-secondary);">Others</td>
+                                    <td class="mono" style="color:var(--emerald);">22.0%</td>
+                                    <td class="mono">20.6x</td>
+                                    <td class="mono" style="color:var(--sky); font-weight:700;">68.0</td>
+                                    <td style="color:var(--text-secondary); font-size:0.76rem;">Rank #30 • MCap ₹4,965 Cr • Score 64.7</td>
+                                </tr>
+                                <tr>
+                                    <td style="font-weight:700; color:#fff;">31. Coforge</td>
+                                    <td style="color:var(--text-secondary);">IT</td>
+                                    <td class="mono" style="color:var(--emerald);">23.5%</td>
+                                    <td class="mono">43.7x</td>
+                                    <td class="mono" style="color:var(--sky); font-weight:700;">69.4</td>
+                                    <td style="color:var(--text-secondary); font-size:0.76rem;">✅ Promoted to v2.0 Portfolio • MCap ₹94,767 Cr</td>
+                                </tr>
+                                <tr>
+                                    <td style="font-weight:700; color:#fff;">32. K.P. Energy</td>
+                                    <td style="color:var(--text-secondary);">Others</td>
+                                    <td class="mono" style="color:var(--emerald);">39.0%</td>
+                                    <td class="mono">6.6x</td>
+                                    <td class="mono" style="color:var(--sky); font-weight:700;">66.3</td>
+                                    <td style="color:var(--text-secondary); font-size:0.76rem;">Rank #32 • MCap ₹1,147 Cr • Score 64.6</td>
+                                </tr>
+                                <tr>
+                                    <td style="font-weight:700; color:#fff;">33. Modern Insulator</td>
+                                    <td style="color:var(--text-secondary);">Others</td>
+                                    <td class="mono" style="color:var(--emerald);">19.3%</td>
+                                    <td class="mono">21.4x</td>
+                                    <td class="mono" style="color:var(--sky); font-weight:700;">58.3</td>
+                                    <td style="color:var(--text-secondary); font-size:0.76rem;">Rank #33 • MCap ₹2,786 Cr • Score 64.5</td>
+                                </tr>
+                                <tr>
+                                    <td style="font-weight:700; color:#fff;">34. Knack Packaging</td>
+                                    <td style="color:var(--text-secondary);">Others</td>
+                                    <td class="mono" style="color:var(--emerald);">30.1%</td>
+                                    <td class="mono">26.4x</td>
+                                    <td class="mono" style="color:var(--sky); font-weight:700;">66.4</td>
+                                    <td style="color:var(--text-secondary); font-size:0.76rem;">Rank #34 • MCap ₹2,528 Cr • Score 64.5</td>
+                                </tr>
+                                <tr>
+                                    <td style="font-weight:700; color:#fff;">35. GNG Electronics</td>
+                                    <td style="color:var(--text-secondary);">Others</td>
+                                    <td class="mono" style="color:var(--emerald);">20.2%</td>
+                                    <td class="mono">33.3x</td>
+                                    <td class="mono" style="color:var(--sky); font-weight:700;">66.3</td>
+                                    <td style="color:var(--text-secondary); font-size:0.76rem;">Rank #35 • MCap ₹5,530 Cr • Score 64.5</td>
+                                </tr>
+                                <tr>
+                                    <td style="font-weight:700; color:#fff;">36. Balmer Law. Inv.</td>
+                                    <td style="color:var(--text-secondary);">Others</td>
+                                    <td class="mono" style="color:var(--emerald);">16.9%</td>
+                                    <td class="mono">7.4x</td>
+                                    <td class="mono" style="color:var(--sky); font-weight:700;">67.3</td>
+                                    <td style="color:var(--text-secondary); font-size:0.76rem;">Rank #36 • MCap ₹1,446 Cr • Score 64.5</td>
+                                </tr>
+                                <tr>
+                                    <td style="font-weight:700; color:#fff;">37. Bhansali Engg.</td>
+                                    <td style="color:var(--text-secondary);">Others</td>
+                                    <td class="mono" style="color:var(--emerald);">23.8%</td>
+                                    <td class="mono">12.2x</td>
+                                    <td class="mono" style="color:var(--sky); font-weight:700;">64.8</td>
+                                    <td style="color:var(--text-secondary); font-size:0.76rem;">Rank #37 • MCap ₹2,719 Cr • Score 64.5</td>
+                                </tr>
+                                <tr>
+                                    <td style="font-weight:700; color:#fff;">38. Polycab India</td>
+                                    <td style="color:var(--text-secondary);">Capital Goods</td>
+                                    <td class="mono" style="color:var(--emerald);">33.2%</td>
+                                    <td class="mono">35.5x</td>
+                                    <td class="mono" style="color:var(--sky); font-weight:700;">65.7</td>
+                                    <td style="color:var(--text-secondary); font-size:0.76rem;">Rank #38 • MCap ₹111,904 Cr • Score 64.3</td>
+                                </tr>
+                                <tr>
+                                    <td style="font-weight:700; color:#fff;">39. 3B Blackbio</td>
+                                    <td style="color:var(--text-secondary);">Others</td>
+                                    <td class="mono" style="color:var(--emerald);">25.5%</td>
+                                    <td class="mono">19.6x</td>
+                                    <td class="mono" style="color:var(--sky); font-weight:700;">66.2</td>
+                                    <td style="color:var(--text-secondary); font-size:0.76rem;">Rank #39 • MCap ₹1,148 Cr • Score 64.2</td>
+                                </tr>
+                                <tr>
+                                    <td style="font-weight:700; color:#fff;">40. Lodha Developers</td>
+                                    <td style="color:var(--text-secondary);">Real Estate</td>
+                                    <td class="mono" style="color:var(--emerald);">16.4%</td>
+                                    <td class="mono">28.1x</td>
+                                    <td class="mono" style="color:var(--sky); font-weight:700;">67.9</td>
+                                    <td style="color:var(--text-secondary); font-size:0.76rem;">Rank #40 • MCap ₹122,310 Cr • Score 64.2</td>
+                                </tr>
                             </tbody>
                         </table>
                     </div>
                 </div>
             </div>
-        
         </section>
 
         <!-- TAB 8: Master Knowledge Log & Artifact Vault -->
