@@ -331,14 +331,19 @@
             background: rgba(10, 15, 29, 0.85);
             border: 1px solid var(--border-subtle);
             border-radius: 12px;
-            padding: 0.3rem;
+            padding: 0.35rem;
             backdrop-filter: blur(16px);
             margin-bottom: 1.5rem;
-            display: flex;
-            gap: 0.25rem;
-            overflow-x: auto;
-            scrollbar-width: none;
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 0.35rem;
             width: 100%;
+        }
+
+        @media (max-width: 1024px) {
+            .tab-bar-wrapper {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
         }
 
         .tab-bar-wrapper::-webkit-scrollbar { display: none; }
@@ -1313,8 +1318,8 @@
             </div>
             <div style="font-size:0.75rem; color:var(--text-muted); margin-bottom:0.4rem;" class="mono">RS-Ratio &gt; 100 • RS-Momentum &gt; 100</div>
             <div style="font-size:0.8rem; color:var(--text-secondary); line-height:1.5;">
-                Secular compounders outperforming Nifty 50 with accelerating momentum. 
-                <br><strong style="color:#fff;">Holdings:</strong> IGI (+38.2%), Groww (+20.2%), Bajaj Auto (+19.4%), BSE (+28.1%), Kalyan Jewellers (+23.5%).
+                Secular compounders outperforming Nifty 50 with accelerating momentum (W10). 
+                <br><strong style="color:#fff;">Holdings:</strong> IGI (+16.0%, WAS 81.8), Shringar House (+23.3%, WAS 81.1), Groww (+11.4%, WAS 76.1), BSE (+9.7%, WAS 75.5), Sky Gold (+9.0%, WAS 77.8), Dynacons (+9.9%, WAS 77.5).
                 <br><span style="color:var(--emerald); font-weight:700;">Action: Full Overweight • Run Profits</span>
             </div>
         </div>
@@ -1326,8 +1331,8 @@
             </div>
             <div style="font-size:0.75rem; color:var(--text-muted); margin-bottom:0.4rem;" class="mono">RS-Ratio &gt; 100 • RS-Momentum &lt; 100</div>
             <div style="font-size:0.8rem; color:var(--text-secondary); line-height:1.5;">
-                Momentum decelerating from peak even as price remains elevated. 
-                <br><strong style="color:#fff;">Holdings:</strong> Sky Gold &amp; Diamonds (cooling after W6 surge), T R I L.
+                Momentum cooling / digesting prior gains while holding above support. 
+                <br><strong style="color:#fff;">Holdings:</strong> Bajaj Auto (-5.8%, WAS 70.4), TVS Holdings (-5.6%, WAS 69.9), Knack Packaging (-5.2%, WAS 66.9).
                 <br><span style="color:var(--amber); font-weight:700;">Action: Tighten Trailing Stop • Harvest Partial Gains</span>
             </div>
         </div>
@@ -1339,8 +1344,8 @@
             </div>
             <div style="font-size:0.75rem; color:var(--text-muted); margin-bottom:0.4rem;" class="mono">RS-Ratio &lt; 100 • RS-Momentum &lt; 100</div>
             <div style="font-size:0.8rem; color:var(--text-secondary); line-height:1.5;">
-                Deteriorating relative strength &amp; commodity margin squeeze.
-                <br><strong style="color:#fff;">Exited:</strong> Fujiyama (-26.5%), Kennametal (-16.1%), Emmvee (-14.8%), Modison (-31.4%).
+                Deteriorating relative strength or -12% stop-loss / governance triggers.
+                <br><strong style="color:#fff;">Exited:</strong> W10: String Metaverse (-13.03% Trail DD); W4–W5: Fujiyama (-26.5%), Kennametal (-16.1%), Emmvee (-14.8%), Modison (-31.4%).
                 <br><span style="color:var(--rose); font-weight:700;">Action: Mandatory Stop-Loss Exit • Zero Averaging Down</span>
             </div>
         </div>
@@ -1352,8 +1357,8 @@
             </div>
             <div style="font-size:0.75rem; color:var(--text-muted); margin-bottom:0.4rem;" class="mono">RS-Ratio &lt; 100 • RS-Momentum &gt; 100</div>
             <div style="font-size:0.8rem; color:var(--text-secondary); line-height:1.5;">
-                Fundamental bottoming; momentum accelerating ahead of benchmark.
-                <br><strong style="color:#fff;">Watchlist Entrants:</strong> Coforge (+17.3%), Krishana Phoschem (+30.7%), Fiem Ind (+16.1%).
+                Fundamental inflection &amp; momentum accelerating ahead of benchmark.
+                <br><strong style="color:#fff;">W10 Promotion &amp; Watchlist:</strong> Shaily Engineering (+13.4%, WAS 76.5 — Promoted to Satellite), MCX (+14.8%, WAS 78.0 — Core Reserve).
                 <br><span style="color:var(--sky); font-weight:700;">Action: Accumulate on Pullbacks • Watchlist Upgrade</span>
             </div>
         </div>
@@ -1566,6 +1571,26 @@
         <td class="text-right font-mono font-bold"><span class="text-green">+2.57%</span></td>
         <td class="text-right font-mono font-bold"><span class="text-red">-10.48%</span></td>
     </tr>
+    <tr>
+        <td class="font-bold text-left">W9 (27-Nov)</td>
+        <td class="text-left text-muted">v2.0 Live Inception Week 1 (No Alerts)</td>
+        <td class="text-right font-mono"><span class="text-green">+1.02%</span></td>
+        <td class="text-right font-mono">₹1,012,288</td>
+        <td class="text-right font-mono"><span class="text-green">+1.23%</span></td>
+        <td class="text-right font-mono font-bold text-indigo">₹1,012,288</td>
+        <td class="text-right font-mono font-bold"><span class="text-green">+1.23%</span></td>
+        <td class="text-right font-mono font-bold"><span class="text-green">+0.21%</span></td>
+    </tr>
+    <tr>
+        <td class="font-bold text-left">W10 (04-Dec)</td>
+        <td class="text-left text-muted">String Metaverse -13.03% Stop → Shaily Engg</td>
+        <td class="text-right font-mono"><span class="text-green">+1.38%</span></td>
+        <td class="text-right font-mono">₹1,034,888</td>
+        <td class="text-right font-mono"><span class="text-green">+3.49%</span></td>
+        <td class="text-right font-mono font-bold text-indigo">₹1,037,084</td>
+        <td class="text-right font-mono font-bold"><span class="text-green">+3.71%</span></td>
+        <td class="text-right font-mono font-bold"><span class="text-green">+2.11%</span></td>
+    </tr>
     
                 </tbody>
             </table>
@@ -1642,16 +1667,36 @@
         </div>
     </div>
     
+
+    <div class="swap-card" style="border-color: rgba(16, 185, 129, 0.45);">
+        <div class="swap-header">
+            <span class="swap-badge" style="background: rgba(16,185,129,0.18); color: #10b981;">W10 (2026-12-04) • Live Satellite Replacement</span>
+        </div>
+        <div class="swap-body">
+            <div class="swap-col exit-col">
+                <div class="swap-label text-red">EXIT HOLDING</div>
+                <div class="swap-desc">String Metaverse @ ₹8.68 (Trail DD: -13.03% | WAS: 55.2)</div>
+            </div>
+            <div class="swap-col enter-col">
+                <div class="swap-label text-green">ENTER WATCHLIST</div>
+                <div class="swap-desc">Shaily Engineering @ ₹3,442.30 (WAS: 76.5 | +13.42%)</div>
+            </div>
+        </div>
+        <div class="swap-reason">
+            <strong>Trigger Rationale:</strong> Breached -12% trailing stop from ₹9.98 peak + governance red flag (25x capital hike &amp; unrelated power/defense foray). Rotated into #1 Satellite Watchlist pick (GLP-1 commercial launch Dec 2026).
         </div>
     </div>
 
-    <!-- Table 2: Core Portfolio WAS Matrix -->
+        </div>
+    </div>
+
+    <!-- Core Portfolio Matrix -->
     <div class="table-card">
         <div class="section-header">
             <div class="section-title">
-                3. Core Portfolio (8 Stocks) — Weekly Action Score (WAS) Matrix
+                3. Core Portfolio (8 Stocks — v2.0 Live) — Weekly Action Score (WAS) Matrix
             </div>
-            <div class="text-sm text-muted">Target Allocation: 60% (₹6,00,000 = ₹75,000 / stock)</div>
+            <div class="text-sm text-muted">Target Allocation: 60% (₹6,00,000 = ₹75,000 / stock) • Updated through W10 (04-Dec-2026)</div>
         </div>
         <div class="table-responsive">
             <table>
@@ -1659,89 +1704,115 @@
                     <tr>
                         <th class="text-left">Stock Name</th>
                         <th class="text-left">Sector</th>
+                        <th class="text-right">Entry (₹)</th>
+                        <th class="text-right">W10 CMP (₹)</th>
                         <th class="text-right">Return (%)</th>
-                        <th>W0</th><th>W1</th><th>W2</th><th>W3</th><th>W4</th><th>W5</th><th>W6</th><th>W7</th><th>W8</th>
+                        <th>W8 (23-Nov)</th><th>W9 (27-Nov)</th><th>W10 (04-Dec)</th>
                         <th class="text-center">Action Verdict</th>
                     </tr>
                 </thead>
                 <tbody>
                     
     <tr>
-        <td class="font-bold text-left">Emmvee Photovol.</td>
-        <td class="text-left text-muted">Solar/Energy</td>
-        <td class="text-right font-mono"><span class="text-red">-14.77%</span></td>
-        <td><span class="score-pill score-midhigh">70</span></td><td><span class="score-pill score-midhigh">70</span></td><td><span class="score-pill score-mid">63</span></td><td><span class="score-pill score-mid">60</span></td><td><span class="score-pill score-mid">56</span></td><td><span class="score-pill score-mid">58</span></td><td><span class="score-pill score-mid">58</span></td><td><span class="score-pill score-mid">56</span></td><td><span class="score-pill score-mid">55</span></td>
-        <td class="text-center"><span class="badge badge-neutral">HOLD / NEUTRAL</span></td>
+        <td class="text-left font-bold">International Gemological Instit</td>
+        <td class="text-left text-muted">Luxury / Certification</td>
+        <td class="text-right font-mono">₹431.10</td>
+        <td class="text-right font-mono">₹500.15</td>
+        <td class="text-right font-mono"><span class="text-green">+16.02%</span></td>
+        <td><span class="score-pill score-high">84.3</span></td>
+        <td><span class="score-pill score-midhigh">74.6</span></td>
+        <td><span class="score-pill score-high">81.8</span></td>
+        <td class="text-center"><span class="badge badge-green">STRONG BUY / ADD</span></td>
     </tr>
-    
     <tr>
-        <td class="font-bold text-left">Lloyds Metals</td>
-        <td class="text-left text-muted">Metals</td>
-        <td class="text-right font-mono"><span class="text-red">-4.32%</span></td>
-        <td><span class="score-pill score-midhigh">69</span></td><td><span class="score-pill score-midhigh">77</span></td><td><span class="score-pill score-midhigh">77</span></td><td><span class="score-pill score-midhigh">74</span></td><td><span class="score-pill score-midhigh">76</span></td><td><span class="score-pill score-midhigh">73</span></td><td><span class="score-pill score-midhigh">70</span></td><td><span class="score-pill score-midhigh">68</span></td><td><span class="score-pill score-midhigh">69</span></td>
-        <td class="text-center"><span class="badge badge-primary">HOLD / ACCUMULATE</span></td>
+        <td class="text-left font-bold">BSE</td>
+        <td class="text-left text-muted">Financial Exchange</td>
+        <td class="text-right font-mono">₹3,757.00</td>
+        <td class="text-right font-mono">₹4,121.40</td>
+        <td class="text-right font-mono"><span class="text-green">+9.70%</span></td>
+        <td><span class="score-pill score-high">81.8</span></td>
+        <td><span class="score-pill score-midhigh">73.9</span></td>
+        <td><span class="score-pill score-midhigh">75.5</span></td>
+        <td class="text-center"><span class="badge badge-blue">HOLD / ACCUMULATE</span></td>
     </tr>
-    
     <tr>
-        <td class="font-bold text-left">Sky Gold & Diam.</td>
-        <td class="text-left text-muted">Jewellery</td>
-        <td class="text-right font-mono"><span class="text-green">+1.09%</span></td>
-        <td><span class="score-pill score-midhigh">68</span></td><td><span class="score-pill score-midhigh">72</span></td><td><span class="score-pill score-midhigh">77</span></td><td><span class="score-pill score-midhigh">77</span></td><td><span class="score-pill score-midhigh">69</span></td><td><span class="score-pill score-midhigh">75</span></td><td><span class="score-pill score-midhigh">75</span></td><td><span class="score-pill score-midhigh">70</span></td><td><span class="score-pill score-midhigh">68</span></td>
-        <td class="text-center"><span class="badge badge-primary">HOLD / ACCUMULATE</span></td>
+        <td class="text-left font-bold">Billionbrains (Groww)</td>
+        <td class="text-left text-muted">Fintech / Wealth</td>
+        <td class="text-right font-mono">₹216.50</td>
+        <td class="text-right font-mono">₹241.09</td>
+        <td class="text-right font-mono"><span class="text-green">+11.36%</span></td>
+        <td><span class="score-pill score-high">80.3</span></td>
+        <td><span class="score-pill score-midhigh">72.4</span></td>
+        <td><span class="score-pill score-midhigh">76.1</span></td>
+        <td class="text-center"><span class="badge badge-blue">HOLD / ACCUMULATE</span></td>
     </tr>
-    
     <tr>
-        <td class="font-bold text-left">Bajaj Auto</td>
-        <td class="text-left text-muted">Auto</td>
-        <td class="text-right font-mono"><span class="text-green">+5.95%</span></td>
-        <td><span class="score-pill score-midhigh">68</span></td><td><span class="score-pill score-midhigh">69</span></td><td><span class="score-pill score-midhigh">77</span></td><td><span class="score-pill score-high">78</span></td><td><span class="score-pill score-high">81</span></td><td><span class="score-pill score-high">81</span></td><td><span class="score-pill score-high">83</span></td><td><span class="score-pill score-high">82</span></td><td><span class="score-pill score-high">81</span></td>
-        <td class="text-center"><span class="badge badge-success">STRONG BUY / ADD</span></td>
+        <td class="text-left font-bold">Bajaj Auto</td>
+        <td class="text-left text-muted">Auto / 2W & EV</td>
+        <td class="text-right font-mono">₹10,643.00</td>
+        <td class="text-right font-mono">₹10,027.00</td>
+        <td class="text-right font-mono"><span class="text-red">-5.79%</span></td>
+        <td><span class="score-pill score-high">81.8</span></td>
+        <td><span class="score-pill score-midhigh">73.2</span></td>
+        <td><span class="score-pill score-midhigh">70.4</span></td>
+        <td class="text-center"><span class="badge badge-blue">HOLD / ACCUMULATE</span></td>
     </tr>
-    
     <tr>
-        <td class="font-bold text-left">International Gemological Instit</td>
-        <td class="text-left text-muted">Luxury/Services</td>
-        <td class="text-right font-mono"><span class="text-green">+38.20%</span></td>
-        <td><span class="score-pill score-midhigh">67</span></td><td><span class="score-pill score-midhigh">66</span></td><td><span class="score-pill score-midhigh">74</span></td><td><span class="score-pill score-midhigh">76</span></td><td><span class="score-pill score-high">83</span></td><td><span class="score-pill score-high">82</span></td><td><span class="score-pill score-high">84</span></td><td><span class="score-pill score-high">84</span></td><td><span class="score-pill score-high">84</span></td>
-        <td class="text-center"><span class="badge badge-success">STRONG BUY / ADD</span></td>
+        <td class="text-left font-bold">GE Vernova T&D</td>
+        <td class="text-left text-muted">Power T&D</td>
+        <td class="text-right font-mono">₹4,195.00</td>
+        <td class="text-right font-mono">₹4,268.00</td>
+        <td class="text-right font-mono"><span class="text-green">+1.74%</span></td>
+        <td><span class="score-pill score-high">79.8</span></td>
+        <td><span class="score-pill score-midhigh">75.5</span></td>
+        <td><span class="score-pill score-midhigh">75.2</span></td>
+        <td class="text-center"><span class="badge badge-blue">HOLD / ACCUMULATE</span></td>
     </tr>
-    
     <tr>
-        <td class="font-bold text-left">GE Vernova T&D</td>
-        <td class="text-left text-muted">Capital Goods</td>
-        <td class="text-right font-mono"><span class="text-red">-1.37%</span></td>
-        <td><span class="score-pill score-midhigh">68</span></td><td><span class="score-pill score-midhigh">71</span></td><td><span class="score-pill score-midhigh">69</span></td><td><span class="score-pill score-midhigh">71</span></td><td><span class="score-pill score-midhigh">76</span></td><td><span class="score-pill score-high">79</span></td><td><span class="score-pill score-high">80</span></td><td><span class="score-pill score-high">82</span></td><td><span class="score-pill score-high">79</span></td>
-        <td class="text-center"><span class="badge badge-success">STRONG BUY / ADD</span></td>
+        <td class="text-left font-bold">Krishana Phosch.</td>
+        <td class="text-left text-muted">Agri Chemicals</td>
+        <td class="text-right font-mono">₹241.30</td>
+        <td class="text-right font-mono">₹244.20</td>
+        <td class="text-right font-mono"><span class="text-green">+1.20%</span></td>
+        <td><span class="score-pill score-high">80.0</span></td>
+        <td><span class="score-pill score-midhigh">73.5</span></td>
+        <td><span class="score-pill score-midhigh">71.5</span></td>
+        <td class="text-center"><span class="badge badge-blue">HOLD / ACCUMULATE</span></td>
     </tr>
-    
     <tr>
-        <td class="font-bold text-left">Sri Lotus</td>
-        <td class="text-left text-muted">Consumer</td>
-        <td class="text-right font-mono"><span class="text-red">-0.11%</span></td>
-        <td><span class="score-pill score-midhigh">65</span></td><td><span class="score-pill score-midhigh">66</span></td><td><span class="score-pill score-midhigh">71</span></td><td><span class="score-pill score-midhigh">70</span></td><td><span class="score-pill score-midhigh">71</span></td><td><span class="score-pill score-midhigh">68</span></td><td><span class="score-pill score-midhigh">68</span></td><td><span class="score-pill score-midhigh">70</span></td><td><span class="score-pill score-midhigh">68</span></td>
-        <td class="text-center"><span class="badge badge-primary">HOLD / ACCUMULATE</span></td>
+        <td class="text-left font-bold">Fiem Industries</td>
+        <td class="text-left text-muted">Auto Ancillary</td>
+        <td class="text-right font-mono">₹2,084.30</td>
+        <td class="text-right font-mono">₹2,044.60</td>
+        <td class="text-right font-mono"><span class="text-red">-1.90%</span></td>
+        <td><span class="score-pill score-midhigh">76.9</span></td>
+        <td><span class="score-pill score-midhigh">70.6</span></td>
+        <td><span class="score-pill score-midhigh">70.5</span></td>
+        <td class="text-center"><span class="badge badge-blue">HOLD / ACCUMULATE</span></td>
     </tr>
-    
     <tr>
-        <td class="font-bold text-left">Billionbrains</td>
-        <td class="text-left text-muted">IT/EdTech</td>
-        <td class="text-right font-mono"><span class="text-green">+20.18%</span></td>
-        <td><span class="score-pill score-midhigh">66</span></td><td><span class="score-pill score-midhigh">72</span></td><td><span class="score-pill score-midhigh">72</span></td><td><span class="score-pill score-midhigh">69</span></td><td><span class="score-pill score-midhigh">75</span></td><td><span class="score-pill score-high">78</span></td><td><span class="score-pill score-high">81</span></td><td><span class="score-pill score-high">81</span></td><td><span class="score-pill score-high">80</span></td>
-        <td class="text-center"><span class="badge badge-success">STRONG BUY / ADD</span></td>
+        <td class="text-left font-bold">T R I L</td>
+        <td class="text-left text-muted">Power Infra</td>
+        <td class="text-right font-mono">₹289.45</td>
+        <td class="text-right font-mono">₹298.90</td>
+        <td class="text-right font-mono"><span class="text-green">+3.26%</span></td>
+        <td><span class="score-pill score-midhigh">74.6</span></td>
+        <td><span class="score-pill score-midhigh">72.7</span></td>
+        <td><span class="score-pill score-midhigh">74.5</span></td>
+        <td class="text-center"><span class="badge badge-blue">HOLD / ACCUMULATE</span></td>
     </tr>
-    
                 </tbody>
             </table>
         </div>
     </div>
 
-    <!-- Table 3: Satellite Portfolio WAS Matrix -->
+    <!-- Satellite Portfolio Matrix -->
     <div class="table-card">
         <div class="section-header">
             <div class="section-title">
-                4. Satellite Portfolio (15 Stocks) — Weekly Action Score (WAS) Matrix
+                4. Satellite Portfolio (15 Stocks — v2.0 Live) — Weekly Action Score (WAS) Matrix
             </div>
-            <div class="text-sm text-muted">Target Allocation: 40% (₹4,00,000 = ₹26,666.67 / stock)</div>
+            <div class="text-sm text-muted">Target Allocation: 40% (₹4,00,000 = ₹26,666.67 / stock) • Updated through W10 (04-Dec-2026)</div>
         </div>
         <div class="table-responsive">
             <table>
@@ -1749,145 +1820,220 @@
                     <tr>
                         <th class="text-left">Stock Name</th>
                         <th class="text-left">Sector</th>
+                        <th class="text-right">Entry (₹)</th>
+                        <th class="text-right">W10 CMP (₹)</th>
                         <th class="text-right">Return (%)</th>
-                        <th>W0</th><th>W1</th><th>W2</th><th>W3</th><th>W4</th><th>W5</th><th>W6</th><th>W7</th><th>W8</th>
+                        <th class="text-right">Trail DD (%)</th>
+                        <th>W8 (23-Nov)</th><th>W9 (27-Nov)</th><th>W10 (04-Dec)</th>
                         <th class="text-center">Action Verdict</th>
                     </tr>
                 </thead>
                 <tbody>
                     
     <tr>
-        <td class="font-bold text-left">Hindustan Zinc</td>
-        <td class="text-left text-muted">Metals</td>
+        <td class="text-left font-bold">Kalyan Jewellers</td>
+        <td class="text-left text-muted">Consumer Retail</td>
+        <td class="text-right font-mono">₹652.90</td>
+        <td class="text-right font-mono">₹677.50</td>
+        <td class="text-right font-mono"><span class="text-green">+3.77%</span></td>
         <td class="text-right font-mono"><span class="text-red">-4.70%</span></td>
-        <td><span class="score-pill score-midhigh">69</span></td><td><span class="score-pill score-midhigh">74</span></td><td><span class="score-pill score-midhigh">75</span></td><td><span class="score-pill score-midhigh">74</span></td><td><span class="score-pill score-midhigh">74</span></td><td><span class="score-pill score-midhigh">76</span></td><td><span class="score-pill score-midhigh">69</span></td><td><span class="score-pill score-midhigh">67</span></td><td><span class="score-pill score-midhigh">68</span></td>
-        <td class="text-center"><span class="badge badge-primary">HOLD / ACCUMULATE</span></td>
+        <td><span class="score-pill score-high">81.3</span></td>
+        <td><span class="score-pill score-low">69.5</span></td>
+        <td><span class="score-pill score-midhigh">70.4</span></td>
+        <td class="text-center"><span class="badge badge-blue">HOLD / ACCUMULATE</span></td>
     </tr>
-    
     <tr>
-        <td class="font-bold text-left">Sandur Manganese</td>
-        <td class="text-left text-muted">Metals</td>
-        <td class="text-right font-mono"><span class="text-red">-6.66%</span></td>
-        <td><span class="score-pill score-midhigh">68</span></td><td><span class="score-pill score-midhigh">75</span></td><td><span class="score-pill score-midhigh">73</span></td><td><span class="score-pill score-midhigh">68</span></td><td><span class="score-pill score-midhigh">71</span></td><td><span class="score-pill score-midhigh">68</span></td><td><span class="score-pill score-midhigh">68</span></td><td><span class="score-pill score-mid">64</span></td><td><span class="score-pill score-midhigh">65</span></td>
-        <td class="text-center"><span class="badge badge-primary">HOLD / ACCUMULATE</span></td>
+        <td class="text-left font-bold">Coforge</td>
+        <td class="text-left text-muted">IT Services</td>
+        <td class="text-right font-mono">₹2,142.30</td>
+        <td class="text-right font-mono">₹2,122.00</td>
+        <td class="text-right font-mono"><span class="text-red">-0.95%</span></td>
+        <td class="text-right font-mono"><span class="text-red">-0.95%</span></td>
+        <td><span class="score-pill score-low">69.7</span></td>
+        <td><span class="score-pill score-low">67.5</span></td>
+        <td><span class="score-pill score-low">69.3</span></td>
+        <td class="text-center"><span class="badge badge-blue">HOLD / ACCUMULATE</span></td>
     </tr>
-    
     <tr>
-        <td class="font-bold text-left">Shringar House</td>
-        <td class="text-left text-muted">Retail</td>
-        <td class="text-right font-mono"><span class="text-green">+5.12%</span></td>
-        <td><span class="score-pill score-midhigh">68</span></td><td><span class="score-pill score-midhigh">68</span></td><td><span class="score-pill score-midhigh">75</span></td><td><span class="score-pill score-midhigh">75</span></td><td><span class="score-pill score-midhigh">76</span></td><td><span class="score-pill score-high">78</span></td><td><span class="score-pill score-high">78</span></td><td><span class="score-pill score-midhigh">69</span></td><td><span class="score-pill score-midhigh">73</span></td>
-        <td class="text-center"><span class="badge badge-primary">HOLD / ACCUMULATE</span></td>
+        <td class="text-left font-bold">TVS Holdings</td>
+        <td class="text-left text-muted">Auto Holding</td>
+        <td class="text-right font-mono">₹13,367.00</td>
+        <td class="text-right font-mono">₹12,620.00</td>
+        <td class="text-right font-mono"><span class="text-red">-5.59%</span></td>
+        <td class="text-right font-mono"><span class="text-red">-6.47%</span></td>
+        <td><span class="score-pill score-high">78.7</span></td>
+        <td><span class="score-pill score-midhigh">72.0</span></td>
+        <td><span class="score-pill score-low">69.9</span></td>
+        <td class="text-center"><span class="badge badge-blue">HOLD / ACCUMULATE</span></td>
     </tr>
-    
     <tr>
-        <td class="font-bold text-left">Natl. Aluminium</td>
-        <td class="text-left text-muted">Metals</td>
-        <td class="text-right font-mono"><span class="text-red">-9.60%</span></td>
-        <td><span class="score-pill score-midhigh">68</span></td><td><span class="score-pill score-midhigh">74</span></td><td><span class="score-pill score-midhigh">76</span></td><td><span class="score-pill score-midhigh">75</span></td><td><span class="score-pill score-high">78</span></td><td><span class="score-pill score-midhigh">69</span></td><td><span class="score-pill score-midhigh">69</span></td><td><span class="score-pill score-mid">64</span></td><td><span class="score-pill score-midhigh">65</span></td>
-        <td class="text-center"><span class="badge badge-primary">HOLD / ACCUMULATE</span></td>
+        <td class="text-left font-bold">Knack Packaging</td>
+        <td class="text-left text-muted">Manufacturing</td>
+        <td class="text-right font-mono">₹206.30</td>
+        <td class="text-right font-mono">₹195.63</td>
+        <td class="text-right font-mono"><span class="text-red">-5.17%</span></td>
+        <td class="text-right font-mono"><span class="text-red">-5.17%</span></td>
+        <td><span class="score-pill score-low">66.1</span></td>
+        <td><span class="score-pill score-low">68.5</span></td>
+        <td><span class="score-pill score-low">66.9</span></td>
+        <td class="text-center"><span class="badge badge-blue">HOLD / ACCUMULATE</span></td>
     </tr>
-    
     <tr>
-        <td class="font-bold text-left">Kernex Microsys.</td>
-        <td class="text-left text-muted">Technology</td>
-        <td class="text-right font-mono"><span class="text-red">-3.40%</span></td>
-        <td><span class="score-pill score-midhigh">68</span></td><td><span class="score-pill score-midhigh">69</span></td><td><span class="score-pill score-midhigh">69</span></td><td><span class="score-pill score-midhigh">67</span></td><td><span class="score-pill score-midhigh">67</span></td><td><span class="score-pill score-midhigh">71</span></td><td><span class="score-pill score-midhigh">69</span></td><td><span class="score-pill score-midhigh">67</span></td><td><span class="score-pill score-midhigh">66</span></td>
-        <td class="text-center"><span class="badge badge-primary">HOLD / ACCUMULATE</span></td>
+        <td class="text-left font-bold">String Metaverse → Shaily Engg (W10 Swap)</td>
+        <td class="text-left text-muted">Emerging Tech</td>
+        <td class="text-right font-mono">₹9.50</td>
+        <td class="text-right font-mono">₹8.68</td>
+        <td class="text-right font-mono"><span class="text-red">-8.63%</span></td>
+        <td class="text-right font-mono"><span class="text-red">-13.03%</span></td>
+        <td><span class="score-pill score-midhigh">72.6</span></td>
+        <td><span class="score-pill score-midhigh">72.2</span></td>
+        <td><span class="score-pill score-danger">55.2</span></td>
+        <td class="text-center"><span class="badge badge-red">EXIT / ROTATE</span></td>
     </tr>
-    
     <tr>
-        <td class="font-bold text-left">Goldiam Intl.</td>
-        <td class="text-left text-muted">Others</td>
-        <td class="text-right font-mono"><span class="text-red">-7.20%</span></td>
-        <td><span class="score-pill score-midhigh">68</span></td><td><span class="score-pill score-midhigh">67</span></td><td><span class="score-pill score-midhigh">68</span></td><td><span class="score-pill score-midhigh">67</span></td><td><span class="score-pill score-midhigh">67</span></td><td><span class="score-pill score-midhigh">70</span></td><td><span class="score-pill score-midhigh">68</span></td><td><span class="score-pill score-midhigh">65</span></td><td><span class="score-pill score-midhigh">66</span></td>
-        <td class="text-center"><span class="badge badge-primary">HOLD / ACCUMULATE</span></td>
+        <td class="text-left font-bold">Lodha Developers</td>
+        <td class="text-left text-muted">Real Estate</td>
+        <td class="text-right font-mono">₹1,219.00</td>
+        <td class="text-right font-mono">₹1,244.00</td>
+        <td class="text-right font-mono"><span class="text-green">+2.05%</span></td>
+        <td class="text-right font-mono"><span class="text-red">-3.70%</span></td>
+        <td><span class="score-pill score-low">65.6</span></td>
+        <td><span class="score-pill score-low">69.8</span></td>
+        <td><span class="score-pill score-low">68.8</span></td>
+        <td class="text-center"><span class="badge badge-blue">HOLD / ACCUMULATE</span></td>
     </tr>
-    
     <tr>
-        <td class="font-bold text-left">Shankara Buildpro</td>
-        <td class="text-left text-muted">Building Materials</td>
-        <td class="text-right font-mono"><span class="text-red">-6.70%</span></td>
-        <td><span class="score-pill score-midhigh">67</span></td><td><span class="score-pill score-mid">64</span></td><td><span class="score-pill score-midhigh">67</span></td><td><span class="score-pill score-midhigh">65</span></td><td><span class="score-pill score-midhigh">67</span></td><td><span class="score-pill score-midhigh">66</span></td><td><span class="score-pill score-midhigh">66</span></td><td><span class="score-pill score-midhigh">65</span></td><td><span class="score-pill score-midhigh">66</span></td>
-        <td class="text-center"><span class="badge badge-primary">HOLD / ACCUMULATE</span></td>
+        <td class="text-left font-bold">Dynacons Sys.</td>
+        <td class="text-left text-muted">IT Infra</td>
+        <td class="text-right font-mono">₹1,029.20</td>
+        <td class="text-right font-mono">₹1,130.90</td>
+        <td class="text-right font-mono"><span class="text-green">+9.88%</span></td>
+        <td class="text-right font-mono"><span class="text-green">+0.00%</span></td>
+        <td><span class="score-pill score-low">68.5</span></td>
+        <td><span class="score-pill score-midhigh">70.6</span></td>
+        <td><span class="score-pill score-midhigh">77.5</span></td>
+        <td class="text-center"><span class="badge badge-blue">HOLD / ACCUMULATE</span></td>
     </tr>
-    
     <tr>
-        <td class="font-bold text-left">Fujiyama Power</td>
-        <td class="text-left text-muted">Capital Goods</td>
-        <td class="text-right font-mono"><span class="text-red">-26.50%</span></td>
-        <td><span class="score-pill score-midhigh">69</span></td><td><span class="score-pill score-midhigh">70</span></td><td><span class="score-pill score-mid">64</span></td><td><span class="score-pill score-mid">61</span></td><td><span class="score-pill score-mid">56</span></td><td><span class="score-pill score-mid">56</span></td><td><span class="score-pill score-mid">53</span></td><td><span class="score-pill score-low">50</span></td><td><span class="score-pill score-low">51</span></td>
-        <td class="text-center"><span class="badge badge-warning">WATCH / TRIM</span></td>
+        <td class="text-left font-bold">Shringar House</td>
+        <td class="text-left text-muted">Retail Consumer</td>
+        <td class="text-right font-mono">₹232.60</td>
+        <td class="text-right font-mono">₹286.85</td>
+        <td class="text-right font-mono"><span class="text-green">+23.32%</span></td>
+        <td class="text-right font-mono"><span class="text-green">+0.00%</span></td>
+        <td><span class="score-pill score-midhigh">73.1</span></td>
+        <td><span class="score-pill score-midhigh">77.6</span></td>
+        <td><span class="score-pill score-high">81.1</span></td>
+        <td class="text-center"><span class="badge badge-green">STRONG BUY / ADD</span></td>
     </tr>
-    
     <tr>
-        <td class="font-bold text-left">Gokul Agro</td>
-        <td class="text-left text-muted">Agri/FMCG</td>
-        <td class="text-right font-mono"><span class="text-red">-2.76%</span></td>
-        <td><span class="score-pill score-midhigh">67</span></td><td><span class="score-pill score-midhigh">66</span></td><td><span class="score-pill score-midhigh">70</span></td><td><span class="score-pill score-midhigh">67</span></td><td><span class="score-pill score-midhigh">71</span></td><td><span class="score-pill score-midhigh">69</span></td><td><span class="score-pill score-midhigh">69</span></td><td><span class="score-pill score-midhigh">66</span></td><td><span class="score-pill score-midhigh">65</span></td>
-        <td class="text-center"><span class="badge badge-primary">HOLD / ACCUMULATE</span></td>
+        <td class="text-left font-bold">BLS Internat.</td>
+        <td class="text-left text-muted">Tech Visa Services</td>
+        <td class="text-right font-mono">₹220.40</td>
+        <td class="text-right font-mono">₹233.22</td>
+        <td class="text-right font-mono"><span class="text-green">+5.82%</span></td>
+        <td class="text-right font-mono"><span class="text-green">+0.00%</span></td>
+        <td><span class="score-pill score-low">66.9</span></td>
+        <td><span class="score-pill score-midhigh">71.7</span></td>
+        <td><span class="score-pill score-midhigh">75.1</span></td>
+        <td class="text-center"><span class="badge badge-blue">HOLD / ACCUMULATE</span></td>
     </tr>
-    
     <tr>
-        <td class="font-bold text-left">BLS Internat.</td>
-        <td class="text-left text-muted">Services</td>
-        <td class="text-right font-mono"><span class="text-green">+1.82%</span></td>
-        <td><span class="score-pill score-midhigh">67</span></td><td><span class="score-pill score-midhigh">67</span></td><td><span class="score-pill score-midhigh">69</span></td><td><span class="score-pill score-midhigh">66</span></td><td><span class="score-pill score-midhigh">67</span></td><td><span class="score-pill score-midhigh">68</span></td><td><span class="score-pill score-midhigh">68</span></td><td><span class="score-pill score-midhigh">68</span></td><td><span class="score-pill score-midhigh">66</span></td>
-        <td class="text-center"><span class="badge badge-primary">HOLD / ACCUMULATE</span></td>
+        <td class="text-left font-bold">Sky Gold & Diam.</td>
+        <td class="text-left text-muted">Jewellery B2B</td>
+        <td class="text-right font-mono">₹819.45</td>
+        <td class="text-right font-mono">₹893.45</td>
+        <td class="text-right font-mono"><span class="text-green">+9.03%</span></td>
+        <td class="text-right font-mono"><span class="text-red">-5.99%</span></td>
+        <td><span class="score-pill score-low">68.1</span></td>
+        <td><span class="score-pill score-midhigh">75.7</span></td>
+        <td><span class="score-pill score-midhigh">77.8</span></td>
+        <td class="text-center"><span class="badge badge-blue">HOLD / ACCUMULATE</span></td>
     </tr>
-    
     <tr>
-        <td class="font-bold text-left">Premier Energies</td>
-        <td class="text-left text-muted">Solar/Energy</td>
-        <td class="text-right font-mono"><span class="text-red">-7.72%</span></td>
-        <td><span class="score-pill score-midhigh">67</span></td><td><span class="score-pill score-midhigh">67</span></td><td><span class="score-pill score-midhigh">70</span></td><td><span class="score-pill score-midhigh">67</span></td><td><span class="score-pill score-midhigh">66</span></td><td><span class="score-pill score-midhigh">66</span></td><td><span class="score-pill score-midhigh">66</span></td><td><span class="score-pill score-mid">63</span></td><td><span class="score-pill score-mid">64</span></td>
-        <td class="text-center"><span class="badge badge-neutral">HOLD / NEUTRAL</span></td>
+        <td class="text-left font-bold">V-Marc India</td>
+        <td class="text-left text-muted">Power Cables</td>
+        <td class="text-right font-mono">₹276.50</td>
+        <td class="text-right font-mono">₹273.15</td>
+        <td class="text-right font-mono"><span class="text-red">-1.21%</span></td>
+        <td class="text-right font-mono"><span class="text-red">-1.21%</span></td>
+        <td><span class="score-pill score-midhigh">70.5</span></td>
+        <td><span class="score-pill score-midhigh">73.0</span></td>
+        <td><span class="score-pill score-midhigh">72.5</span></td>
+        <td class="text-center"><span class="badge badge-blue">HOLD / ACCUMULATE</span></td>
     </tr>
-    
     <tr>
-        <td class="font-bold text-left">Kennametal India</td>
-        <td class="text-left text-muted">Industrial</td>
-        <td class="text-right font-mono"><span class="text-red">-16.05%</span></td>
-        <td><span class="score-pill score-midhigh">67</span></td><td><span class="score-pill score-midhigh">65</span></td><td><span class="score-pill score-midhigh">65</span></td><td><span class="score-pill score-mid">58</span></td><td><span class="score-pill score-mid">57</span></td><td><span class="score-pill score-mid">58</span></td><td><span class="score-pill score-low">50</span></td><td><span class="score-pill score-mid">55</span></td><td><span class="score-pill score-low">51</span></td>
-        <td class="text-center"><span class="badge badge-warning">WATCH / TRIM</span></td>
+        <td class="text-left font-bold">Monarch Networth</td>
+        <td class="text-left text-muted">Capital Markets</td>
+        <td class="text-right font-mono">₹335.50</td>
+        <td class="text-right font-mono">₹332.95</td>
+        <td class="text-right font-mono"><span class="text-red">-0.76%</span></td>
+        <td class="text-right font-mono"><span class="text-red">-0.77%</span></td>
+        <td><span class="score-pill score-midhigh">73.4</span></td>
+        <td><span class="score-pill score-midhigh">73.0</span></td>
+        <td><span class="score-pill score-midhigh">72.8</span></td>
+        <td class="text-center"><span class="badge badge-blue">HOLD / ACCUMULATE</span></td>
     </tr>
-    
     <tr>
-        <td class="font-bold text-left">TVS Holdings</td>
-        <td class="text-left text-muted">Diversified</td>
-        <td class="text-right font-mono"><span class="text-green">+12.46%</span></td>
-        <td><span class="score-pill score-midhigh">67</span></td><td><span class="score-pill score-midhigh">65</span></td><td><span class="score-pill score-midhigh">69</span></td><td><span class="score-pill score-midhigh">68</span></td><td><span class="score-pill score-midhigh">76</span></td><td><span class="score-pill score-midhigh">76</span></td><td><span class="score-pill score-high">78</span></td><td><span class="score-pill score-high">80</span></td><td><span class="score-pill score-high">78</span></td>
-        <td class="text-center"><span class="badge badge-success">STRONG BUY / ADD</span></td>
+        <td class="text-left font-bold">Gokul Agro</td>
+        <td class="text-left text-muted">Agri Processing</td>
+        <td class="text-right font-mono">₹204.30</td>
+        <td class="text-right font-mono">₹203.67</td>
+        <td class="text-right font-mono"><span class="text-red">-0.31%</span></td>
+        <td class="text-right font-mono"><span class="text-red">-0.86%</span></td>
+        <td><span class="score-pill score-low">65.5</span></td>
+        <td><span class="score-pill score-midhigh">72.4</span></td>
+        <td><span class="score-pill score-midhigh">72.3</span></td>
+        <td class="text-center"><span class="badge badge-blue">HOLD / ACCUMULATE</span></td>
     </tr>
-    
     <tr>
-        <td class="font-bold text-left">Monarch Networth</td>
-        <td class="text-left text-muted">Financial Services</td>
-        <td class="text-right font-mono"><span class="text-red">-2.09%</span></td>
-        <td><span class="score-pill score-midhigh">69</span></td><td><span class="score-pill score-midhigh">67</span></td><td><span class="score-pill score-midhigh">69</span></td><td><span class="score-pill score-midhigh">70</span></td><td><span class="score-pill score-midhigh">73</span></td><td><span class="score-pill score-midhigh">74</span></td><td><span class="score-pill score-midhigh">74</span></td><td><span class="score-pill score-midhigh">73</span></td><td><span class="score-pill score-midhigh">73</span></td>
-        <td class="text-center"><span class="badge badge-primary">HOLD / ACCUMULATE</span></td>
+        <td class="text-left font-bold">Kernex Microsys.</td>
+        <td class="text-left text-muted">Railways</td>
+        <td class="text-right font-mono">₹1,587.60</td>
+        <td class="text-right font-mono">₹1,552.00</td>
+        <td class="text-right font-mono"><span class="text-red">-2.24%</span></td>
+        <td class="text-right font-mono"><span class="text-red">-3.15%</span></td>
+        <td><span class="score-pill score-low">66.6</span></td>
+        <td><span class="score-pill score-midhigh">73.7</span></td>
+        <td><span class="score-pill score-midhigh">72.3</span></td>
+        <td class="text-center"><span class="badge badge-blue">HOLD / ACCUMULATE</span></td>
     </tr>
-    
     <tr>
-        <td class="font-bold text-left">V-Marc India</td>
-        <td class="text-left text-muted">Capital Goods</td>
-        <td class="text-right font-mono"><span>0.00%</span></td>
-        <td><span class="score-pill score-midhigh">69</span></td><td><span class="score-pill score-midhigh">69</span></td><td><span class="score-pill score-midhigh">69</span></td><td><span class="score-pill score-midhigh">71</span></td><td><span class="score-pill score-midhigh">71</span></td><td><span class="score-pill score-midhigh">71</span></td><td><span class="score-pill score-midhigh">70</span></td><td><span class="score-pill score-midhigh">70</span></td><td><span class="score-pill score-midhigh">70</span></td>
-        <td class="text-center"><span class="badge badge-primary">HOLD / ACCUMULATE</span></td>
+        <td class="text-left font-bold">Hindustan Zinc</td>
+        <td class="text-left text-muted">Silver & Metals</td>
+        <td class="text-right font-mono">₹528.95</td>
+        <td class="text-right font-mono">₹538.10</td>
+        <td class="text-right font-mono"><span class="text-green">+1.73%</span></td>
+        <td class="text-right font-mono"><span class="text-red">-1.55%</span></td>
+        <td><span class="score-pill score-low">68.8</span></td>
+        <td><span class="score-pill score-midhigh">73.2</span></td>
+        <td><span class="score-pill score-midhigh">71.9</span></td>
+        <td class="text-center"><span class="badge badge-blue">HOLD / ACCUMULATE</span></td>
     </tr>
-    
+    <tr style="background: rgba(16,185,129,0.06);">
+        <td class="text-left font-bold" style="color: var(--emerald);">Shaily Engineering (W10 Replacement Entry)</td>
+        <td class="text-left text-muted">Healthcare / Precision Mfg</td>
+        <td class="text-right font-mono">₹3,442.30</td>
+        <td class="text-right font-mono">₹3,442.30</td>
+        <td class="text-right font-mono"><span class="text-green">+13.42% (W8-W10)</span></td>
+        <td class="text-right font-mono"><span class="text-green">0.00%</span></td>
+        <td><span class="score-pill score-low">63.6</span></td>
+        <td><span class="score-pill score-midhigh">72.4</span></td>
+        <td><span class="score-pill score-midhigh">76.5</span></td>
+        <td class="text-center"><span class="badge badge-green">NEW ENTRY (W10)</span></td>
+    </tr>
                 </tbody>
             </table>
         </div>
     </div>
 
-    <!-- Table 4: Key Watchlist Candidates -->
+    <!-- Watchlist Surveillance -->
     <div class="table-card">
         <div class="section-header">
             <div class="section-title">
-                5. Watchlist Surveillance & Scoring Movement
+                5. Watchlist Surveillance &amp; Scoring Movement (W8–W10)
             </div>
-            <div class="text-sm text-muted">Top replacements & landmines filtered out by the screening engine</div>
+            <div class="text-sm text-muted">Active replacement candidates &amp; W10 promotions</div>
         </div>
         <div class="table-responsive">
             <table>
@@ -1896,103 +2042,73 @@
                         <th class="text-left">Candidate Name</th>
                         <th class="text-left">Watchlist Tier</th>
                         <th class="text-left">Sector</th>
-                        <th class="text-right">Period Return</th>
-                        <th>W0</th><th>W2</th><th>W4</th><th>W6</th><th>W8</th>
-                        <th class="text-left">Role in Strategy & Backtest Outcome</th>
+                        <th class="text-right">W8–W10 Return</th>
+                        <th>W8 (23-Nov)</th><th>W9 (27-Nov)</th><th>W10 (04-Dec)</th>
+                        <th class="text-left">Role in Strategy</th>
                     </tr>
                 </thead>
                 <tbody>
                     
-        <tr>
-            <td class="font-bold text-left">BSE</td>
-            <td class="text-left text-muted"><span class="tag-subtle">Core Watchlist</span></td>
-            <td class="text-left text-muted">Financial Services</td>
-            <td class="text-right font-mono"><span class="text-green">+23.34%</span></td>
-            <td><span class="score-pill score-midhigh">66</span></td><td><span class="score-pill score-midhigh">73</span></td><td><span class="score-pill score-high">80</span></td><td><span class="score-pill score-high">83</span></td><td><span class="score-pill score-high">81</span></td>
-            <td class="text-left text-sm">Swapped into Core at W5 (replacing Emmvee)</td>
-        </tr>
-        
-        <tr>
-            <td class="font-bold text-left">Krishana Phosch.</td>
-            <td class="text-left text-muted"><span class="tag-subtle">Core Watchlist</span></td>
-            <td class="text-left text-muted">Chemicals</td>
-            <td class="text-right font-mono"><span class="text-green">+30.70%</span></td>
-            <td><span class="score-pill score-midhigh">66</span></td><td><span class="score-pill score-midhigh">75</span></td><td><span class="score-pill score-midhigh">75</span></td><td><span class="score-pill score-high">79</span></td><td><span class="score-pill score-high">80</span></td>
-            <td class="text-left text-sm">Top Fertilizer performer (+30.7%)</td>
-        </tr>
-        
-        <tr>
-            <td class="font-bold text-left">Fiem Industries</td>
-            <td class="text-left text-muted"><span class="tag-subtle">Core Watchlist</span></td>
-            <td class="text-left text-muted">Auto Ancillary</td>
-            <td class="text-right font-mono"><span class="text-green">+16.13%</span></td>
-            <td><span class="score-pill score-midhigh">66</span></td><td><span class="score-pill score-midhigh">74</span></td><td><span class="score-pill score-midhigh">74</span></td><td><span class="score-pill score-midhigh">77</span></td><td><span class="score-pill score-midhigh">76</span></td>
-            <td class="text-left text-sm">Strong 2W LED demand (+16.1%)</td>
-        </tr>
-        
-        <tr>
-            <td class="font-bold text-left">T R I L</td>
-            <td class="text-left text-muted"><span class="tag-subtle">Core Watchlist</span></td>
-            <td class="text-left text-muted">Infra</td>
-            <td class="text-right font-mono"><span class="text-green">+3.08%</span></td>
-            <td><span class="score-pill score-midhigh">69</span></td><td><span class="score-pill score-midhigh">77</span></td><td><span class="score-pill score-midhigh">74</span></td><td><span class="score-pill score-midhigh">77</span></td><td><span class="score-pill score-midhigh">74</span></td>
-            <td class="text-left text-sm">Power transformer export backlog steady (+3.1%)</td>
-        </tr>
-        
-        <tr>
-            <td class="font-bold text-left">Kalyan Jewellers</td>
-            <td class="text-left text-muted"><span class="tag-subtle">Satellite Watchlist</span></td>
-            <td class="text-left text-muted">Consumer</td>
-            <td class="text-right font-mono"><span class="text-green">+23.54%</span></td>
-            <td><span class="score-pill score-mid">64</span></td><td><span class="score-pill score-midhigh">72</span></td><td><span class="score-pill score-midhigh">75</span></td><td><span class="score-pill score-high">83</span></td><td><span class="score-pill score-high">81</span></td>
-            <td class="text-left text-sm">Swapped into Sat at W4 (replacing Fujiyama)</td>
-        </tr>
-        
-        <tr>
-            <td class="font-bold text-left">Coforge</td>
-            <td class="text-left text-muted"><span class="tag-subtle">Satellite Watchlist</span></td>
-            <td class="text-left text-muted">IT</td>
-            <td class="text-right font-mono"><span class="text-green">+17.32%</span></td>
-            <td><span class="score-pill score-midhigh">65</span></td><td><span class="score-pill score-midhigh">68</span></td><td><span class="score-pill score-midhigh">67</span></td><td><span class="score-pill score-midhigh">67</span></td><td><span class="score-pill score-midhigh">69</span></td>
-            <td class="text-left text-sm">Swapped into Sat at W5 (replacing Kennametal)</td>
-        </tr>
-        
-        <tr>
-            <td class="font-bold text-left">String Metaverse</td>
-            <td class="text-left text-muted"><span class="tag-subtle">Satellite Watchlist</span></td>
-            <td class="text-left text-muted">Others</td>
-            <td class="text-right font-mono"><span class="text-green">+30.10%</span></td>
-            <td><span class="score-pill score-midhigh">67</span></td><td><span class="score-pill score-midhigh">67</span></td><td><span class="score-pill score-midhigh">66</span></td><td><span class="score-pill score-midhigh">65</span></td><td><span class="score-pill score-midhigh">72</span></td>
-            <td class="text-left text-sm">High momentum smallcap (+30.1%)</td>
-        </tr>
-        
-        <tr>
-            <td class="font-bold text-left">Knack Packaging</td>
-            <td class="text-left text-muted"><span class="tag-subtle">Satellite Watchlist</span></td>
-            <td class="text-left text-muted">Others</td>
-            <td class="text-right font-mono"><span class="text-green">+14.16%</span></td>
-            <td><span class="score-pill score-mid">63</span></td><td><span class="score-pill score-midhigh">66</span></td><td><span class="score-pill score-mid">63</span></td><td><span class="score-pill score-midhigh">67</span></td><td><span class="score-pill score-midhigh">66</span></td>
-            <td class="text-left text-sm">Solid volume growth in BOPP packaging (+14.2%)</td>
-        </tr>
-        
-        <tr>
-            <td class="font-bold text-left">R R Kabel</td>
-            <td class="text-left text-muted"><span class="tag-subtle">Core Watchlist</span></td>
-            <td class="text-left text-muted">Capital Goods</td>
-            <td class="text-right font-mono"><span class="text-red">-27.38%</span></td>
-            <td><span class="score-pill score-midhigh">68</span></td><td><span class="score-pill score-midhigh">68</span></td><td><span class="score-pill score-mid">58</span></td><td><span class="score-pill score-mid">52</span></td><td><span class="score-pill score-mid">52</span></td>
-            <td class="text-left text-sm">Filter Shielded: Avoided in Core (fell -27.4% on raw mat)</td>
-        </tr>
-        
-        <tr>
-            <td class="font-bold text-left">Modison</td>
-            <td class="text-left text-muted"><span class="tag-subtle">Satellite Watchlist</span></td>
-            <td class="text-left text-muted">Metals</td>
-            <td class="text-right font-mono"><span class="text-red">-31.36%</span></td>
-            <td><span class="score-pill score-midhigh">67</span></td><td><span class="score-pill score-midhigh">75</span></td><td><span class="score-pill score-mid">54</span></td><td><span class="score-pill score-low">48</span></td><td><span class="score-pill score-low">47</span></td>
-            <td class="text-left text-sm">Filter Shielded: Avoided in Sat (fell -31.4% on silver)</td>
-        </tr>
-        
+    <tr>
+        <td class="text-left font-bold">Hero MotoCorp</td>
+        <td class="text-left text-muted">Core Watchlist</td>
+        <td class="text-left text-muted">Auto</td>
+        <td class="text-right font-mono"><span class="text-red">-2.20%</span></td>
+        <td><span class="score-pill score-low">69.6</span></td>
+        <td><span class="score-pill score-midhigh">72.8</span></td>
+        <td><span class="score-pill score-midhigh">70.0</span></td>
+        <td class="text-left text-muted">Core Watchlist Auto Reserve (35.2% RoCE, 18.2x P/E)</td>
+    </tr>
+    <tr>
+        <td class="text-left font-bold">Multi Commodity Exchange (MCX)</td>
+        <td class="text-left text-muted">Core Watchlist</td>
+        <td class="text-left text-muted">Financials</td>
+        <td class="text-right font-mono"><span class="text-green">+14.82%</span></td>
+        <td><span class="score-pill score-low">68.3</span></td>
+        <td><span class="score-pill score-midhigh">76.0</span></td>
+        <td><span class="score-pill score-high">78.0</span></td>
+        <td class="text-left text-muted">🔥 Core Watchlist Leader: Crossed ₹1L Cr mcap & ₹4,000/sh</td>
+    </tr>
+    <tr>
+        <td class="text-left font-bold">Lumax Auto Tech</td>
+        <td class="text-left text-muted">Core Watchlist</td>
+        <td class="text-left text-muted">Auto Ancillary</td>
+        <td class="text-right font-mono"><span class="text-green">+0.56%</span></td>
+        <td><span class="score-pill score-low">66.9</span></td>
+        <td><span class="score-pill score-low">69.4</span></td>
+        <td><span class="score-pill score-low">69.6</span></td>
+        <td class="text-left text-muted">Auto Ancillary Watchlist Reserve</td>
+    </tr>
+    <tr>
+        <td class="text-left font-bold">Shaily Engineering</td>
+        <td class="text-left text-muted">Satellite Watchlist</td>
+        <td class="text-left text-muted">Manufacturing</td>
+        <td class="text-right font-mono"><span class="text-green">+13.42%</span></td>
+        <td><span class="score-pill score-low">63.6</span></td>
+        <td><span class="score-pill score-midhigh">74.9</span></td>
+        <td><span class="score-pill score-midhigh">76.5</span></td>
+        <td class="text-left text-muted">🚀 PROMOTED TO SATELLITE (W10 Swap Entry @ ₹3,442.30)</td>
+    </tr>
+    <tr>
+        <td class="text-left font-bold">Ceigall India</td>
+        <td class="text-left text-muted">Satellite Watchlist</td>
+        <td class="text-left text-muted">Infra</td>
+        <td class="text-right font-mono"><span class="text-green">+0.09%</span></td>
+        <td><span class="score-pill score-low">63.8</span></td>
+        <td><span class="score-pill score-low">69.5</span></td>
+        <td><span class="score-pill score-low">69.2</span></td>
+        <td class="text-left text-muted">Highway EPC Watchlist Reserve (18.0x P/E)</td>
+    </tr>
+    <tr>
+        <td class="text-left font-bold">Goldiam International</td>
+        <td class="text-left text-muted">Satellite Watchlist</td>
+        <td class="text-left text-muted">LGD Jewellery</td>
+        <td class="text-right font-mono"><span class="text-red">-1.90%</span></td>
+        <td><span class="score-pill score-low">65.0</span></td>
+        <td><span class="score-pill score-midhigh">70.5</span></td>
+        <td><span class="score-pill score-low">69.0</span></td>
+        <td class="text-left text-muted">LGD Jewellery Export Watchlist Reserve</td>
+    </tr>
                 </tbody>
             </table>
         </div>
@@ -2911,11 +3027,11 @@
                 window.perfChartInstance = new Chart(ctx.getContext('2d'), {
                     type: 'line',
                     data: {
-                        labels: ["W0 (01-Oct)", "W1 (08-Oct)", "W2 (15-Oct)", "W3 (22-Oct)", "W4 (29-Oct)", "W5 (05-Nov)", "W6 (12-Nov)", "W7 (19-Nov)", "W8 (23-Nov)"],
+                        labels: ["W0 (01-Oct)", "W1 (08-Oct)", "W2 (15-Oct)", "W3 (22-Oct)", "W4 (29-Oct)", "W5 (05-Nov)", "W6 (12-Nov)", "W7 (19-Nov)", "W8 (23-Nov)", "W9 (27-Nov)", "W10 (04-Dec)"],
                         datasets: [
                             {
                                 label: 'Active Strategy (WAS Dynamic Swaps)',
-                                data: [-0.0, 0.06, 3.16, 0.61, 2.2, 6.37, 8.77, 5.32, 2.57],
+                                data: [-0.0, 0.06, 3.16, 0.61, 2.2, 6.37, 8.77, 5.32, 2.57, 3.83, 6.38],
                                 borderColor: '#10b981',
                                 backgroundColor: 'rgba(16, 185, 129, 0.1)',
                                 borderWidth: 3,
@@ -2926,7 +3042,7 @@
                             },
                             {
                                 label: 'Passive Portfolio (Buy & Hold)',
-                                data: [0.0, 0.06, 3.16, 0.61, 2.2, 6.19, 7.69, 4.54, 1.39],
+                                data: [0.0, 0.06, 3.16, 0.61, 2.2, 6.19, 7.69, 4.54, 1.39, 2.64, 4.93],
                                 borderColor: '#94a3b8',
                                 backgroundColor: 'transparent',
                                 borderWidth: 2,
@@ -2938,7 +3054,7 @@
                             },
                             {
                                 label: 'Nifty 50 Benchmark',
-                                data: [0.0, -0.85, 2.57, 1.19, 2.3, 9.43, 12.83, 13.79, 13.06],
+                                data: [0.0, -0.85, 2.57, 1.19, 2.3, 9.43, 12.83, 13.79, 13.06, 14.21, 14.62],
                                 borderColor: '#38bdf8',
                                 backgroundColor: 'transparent',
                                 borderWidth: 2,
