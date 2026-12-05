@@ -1,5 +1,5 @@
 {
-  "generated_at_ist": "2026-12-06 02:44:53 IST",
+  "generated_at_ist": "2026-12-06 02:56:37 IST",
   "ledger_policy": "Append-Only Mon-Fri Lossless Ingestion + Time Decay (1.0x W0 / 0.5x W-1 / 0.25x W-2)",
   "summary": {
     "total_events": 59,
@@ -2067,7 +2067,7 @@
   ],
   "events": [
     {
-      "event_id": "84b1b3083329",
+      "event_id": "f06ee5245b28",
       "date": "2026-12-05",
       "week_label": "2026-W49 (30 Nov\u201304 Dec)",
       "category": "Macro / Commodity",
@@ -2260,7 +2260,7 @@
       ]
     },
     {
-      "event_id": "2729bb51a196",
+      "event_id": "b4b98f92f6e5",
       "date": "2026-12-04",
       "week_label": "2026-W49 (30 Nov\u201304 Dec)",
       "category": "Macro / Commodity",
@@ -2296,7 +2296,7 @@
       "source": "Yahoo Finance Daily OHLC Bar"
     },
     {
-      "event_id": "0d4cf1fc5ba4",
+      "event_id": "019c0fd23736",
       "date": "2026-12-04",
       "week_label": "2026-W49 (30 Nov\u201304 Dec)",
       "category": "Macro / Commodity",
@@ -2403,7 +2403,7 @@
       "source": "NSE/BSE Daily Close Scan"
     },
     {
-      "event_id": "6be10defdca0",
+      "event_id": "5c38ffdc22e9",
       "date": "2026-12-03",
       "week_label": "2026-W49 (30 Nov\u201304 Dec)",
       "category": "Macro / Commodity",
@@ -2427,7 +2427,7 @@
       "source": "Yahoo Finance Daily OHLC Bar"
     },
     {
-      "event_id": "8162d850d8d8",
+      "event_id": "f879e1aec412",
       "date": "2026-12-03",
       "week_label": "2026-W49 (30 Nov\u201304 Dec)",
       "category": "Macro / Commodity",
@@ -2460,7 +2460,7 @@
       "source": "Yahoo Finance Daily OHLC Bar"
     },
     {
-      "event_id": "0e44615fc03f",
+      "event_id": "6d3c845c71c9",
       "date": "2026-12-03",
       "week_label": "2026-W49 (30 Nov\u201304 Dec)",
       "category": "Macro / Commodity",
@@ -2495,7 +2495,7 @@
       "source": "Yahoo Finance Daily OHLC Bar"
     },
     {
-      "event_id": "a5248d0ce78d",
+      "event_id": "d940611d6445",
       "date": "2026-12-03",
       "week_label": "2026-W49 (30 Nov\u201304 Dec)",
       "category": "Macro / Commodity",
@@ -2554,7 +2554,7 @@
       "source": "NSE/BSE Daily Close Scan"
     },
     {
-      "event_id": "03b5f9307882",
+      "event_id": "2a270ac14272",
       "date": "2026-12-02",
       "week_label": "2026-W49 (30 Nov\u201304 Dec)",
       "category": "Macro / Commodity",
@@ -2578,7 +2578,7 @@
       "source": "Yahoo Finance Daily OHLC Bar"
     },
     {
-      "event_id": "9b1eeb21339f",
+      "event_id": "ffef1a2c3bed",
       "date": "2026-12-02",
       "week_label": "2026-W49 (30 Nov\u201304 Dec)",
       "category": "Macro / Commodity",
@@ -2811,7 +2811,7 @@
       ]
     },
     {
-      "event_id": "d7c2a4569e4f",
+      "event_id": "af663bbd5e18",
       "date": "2026-12-01",
       "week_label": "2026-W49 (30 Nov\u201304 Dec)",
       "category": "Macro / Commodity",
@@ -2990,7 +2990,7 @@
       "source": "NSE/BSE Daily Close Scan"
     },
     {
-      "event_id": "3c07bc51c0de",
+      "event_id": "c27a2380e1b5",
       "date": "2026-11-30",
       "week_label": "2026-W49 (30 Nov\u201304 Dec)",
       "category": "Macro / Commodity",
@@ -3026,7 +3026,7 @@
       "source": "Yahoo Finance Daily OHLC Bar"
     },
     {
-      "event_id": "5c21c70cb31c",
+      "event_id": "4962c37922dc",
       "date": "2026-11-30",
       "week_label": "2026-W49 (30 Nov\u201304 Dec)",
       "category": "Macro / Commodity",
@@ -3181,7 +3181,7 @@
       "source": "NSE/BSE Daily Close Scan"
     },
     {
-      "event_id": "8ef82243a4d4",
+      "event_id": "9da8e37a77a1",
       "date": "2026-11-27",
       "week_label": "2026-W48 (23 Nov\u201327 Nov)",
       "category": "Macro / Commodity",
@@ -3205,7 +3205,7 @@
       "source": "Yahoo Finance Daily OHLC Bar"
     },
     {
-      "event_id": "60e40a9881fa",
+      "event_id": "0fad69120060",
       "date": "2026-11-27",
       "week_label": "2026-W48 (23 Nov\u201327 Nov)",
       "category": "Macro / Commodity",
@@ -3384,7 +3384,7 @@
       "source": "NSE/BSE Daily Close Scan"
     },
     {
-      "event_id": "d58c6cb44056",
+      "event_id": "3b2d5f88c9e3",
       "date": "2026-11-26",
       "week_label": "2026-W48 (23 Nov\u201327 Nov)",
       "category": "Macro / Commodity",
@@ -3515,7 +3515,7 @@
       "source": "NSE/BSE Daily Close Scan"
     },
     {
-      "event_id": "dd71ff6f39ef",
+      "event_id": "90dd15793bc7",
       "date": "2026-11-25",
       "week_label": "2026-W48 (23 Nov\u201327 Nov)",
       "category": "Macro / Commodity",
@@ -3548,7 +3548,7 @@
       "source": "Yahoo Finance Daily OHLC Bar"
     },
     {
-      "event_id": "f2f405e9905e",
+      "event_id": "442d267fec9c",
       "date": "2026-11-25",
       "week_label": "2026-W48 (23 Nov\u201327 Nov)",
       "category": "Macro / Commodity",
@@ -3584,7 +3584,7 @@
       "source": "Yahoo Finance Daily OHLC Bar"
     },
     {
-      "event_id": "31084d8052c9",
+      "event_id": "024163ea612c",
       "date": "2026-11-24",
       "week_label": "2026-W48 (23 Nov\u201327 Nov)",
       "category": "Macro / Commodity",
@@ -3608,7 +3608,7 @@
       "source": "Yahoo Finance Daily OHLC Bar"
     },
     {
-      "event_id": "e6cb2f41665a",
+      "event_id": "e0b0c801e474",
       "date": "2026-11-24",
       "week_label": "2026-W48 (23 Nov\u201327 Nov)",
       "category": "Macro / Commodity",
@@ -3641,7 +3641,7 @@
       "source": "Yahoo Finance Daily OHLC Bar"
     },
     {
-      "event_id": "9226b91bf25f",
+      "event_id": "26eaa73bd8fb",
       "date": "2026-11-24",
       "week_label": "2026-W48 (23 Nov\u201327 Nov)",
       "category": "Macro / Commodity",
