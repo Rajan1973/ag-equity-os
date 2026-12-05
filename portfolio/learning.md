@@ -120,3 +120,40 @@ Applying all calibrated rules to our vetted universe produced **Fresh Portfolio 
 1. **Before Running Analysis:** Read Sections 3 and 4 to verify that any proposed portfolio change complies with the **Gross Margin Gate**, **Sector Concentration Cap (20%)**, and **Watchlist Replacement Rule**.
 2. **After Running Analysis:** Append a new summary under Section 2 documenting the date, actions taken, WAS scores, and key outcomes.
 3. **If a Mistake Occurs:** Record the root cause under Section 3 and translate it into a preventative rule under Section 4.
+
+---
+
+### Weekly WAS Audit Run: W9 (2026-11-27) & W10 (2026-12-04) — Rebalancing Executed
+- **W9 (Week Ending 27-Nov-2026):**
+  - **Portfolio NAV:** ₹10,12,288 (**+1.23%** vs v2.0 base) vs Nifty 50 `25,607.20` (**+1.02%**) $\to$ **+0.21% Alpha**.
+  - **Core NAV:** ₹6,08,229 (+1.37%) | **Satellite NAV:** ₹4,04,059 (+1.01%).
+  - **Risk Triggers:** 0 alerts. All positions safe above `-12%` trailing stop.
+- **W10 (Week Ending 04-Dec-2026):**
+  - **Portfolio NAV:** ₹10,34,888 (**+3.49%** vs v2.0 base) vs Nifty 50 `25,698.90` (**+1.38%**) $\to$ **+2.11% Alpha**.
+  - **Core NAV:** ₹6,26,691 (+4.45%) led by **IGI (+16.02%, WAS 81.8)**, **Groww (+11.36%, WAS 76.1)**, and **BSE (+9.70%, WAS 75.5)**.
+  - **Satellite NAV:** ₹4,08,197 (+2.05%) led by **Shringar House (+23.32%, WAS 81.1)**, **Dynacons (+9.88%, WAS 77.5)**, and **Sky Gold (+9.03%, WAS 77.8)**.
+  - **🚨 Stop-Loss & Governance Trigger:** **String Metaverse (`META.BO`)** peaked at ₹9.98 (25-Nov) and dropped to ₹8.27 (03-Dec) / ₹8.68 (04-Dec), hitting a **-13.03% trailing drawdown** (breaching the `-12%` rule). Simultaneously, the company issued a postal ballot to hike authorized capital 25x (₹200 Cr $\to$ ₹5,000 Cr), diversify into unrelated power/defense/data centers, and issue ₹1,000 Cr NCDs.
+  - **Executed Swap (W10 Close / W11 Open):** **EXIT String Metaverse (`META.BO`)** @ ₹8.68 (`WAS 55.2`) $\to$ **ENTER Shaily Engineering (`SHAILY.NS`)** @ ₹3,442.30 (`WAS 76.5`, `#1 Satellite Watchlist` candidate, +13.42% W8–W10 on Dec 2026 GLP-1 pen injector commercial launch).
+  - **Full Briefs:** `weekly_briefs/WAS_Weekly_Brief_2026-11-27.md` & `weekly_briefs/WAS_Weekly_Brief_2026-12-04.md`.
+
+### Strategic Calibration (06-Dec-2026): Nifty 500 Audit & Asymmetric Daily/Weekly Architecture
+- **Nov 2026 Top-100 Audit:** 79 of Nov's top 100 Nifty 500 gainers never entered the 7-CSV Screener Universe (22 Financial Services blocked by RoCE/D:E paradox, 12 Auto, 9 Realty blocked by IND-AS 115 revenue lag, 12 Chemicals/CapGoods turnarounds). Another 13 qualified but were cut off by `sw_pool[:40]` + `P/E > 50` penalties.
+- **Walk-Forward Simulation (`W0–W10`):** Pure weekly momentum chasing lost `-4.97%` (`106` swaps). Removing the `P/E` penalty (`PEG`), adding a 3-Track BFSI sleeve + cyclical caps, and using smooth 4W RS (`60% Quality + 40% RS`, Scenario 5) achieved **`+14.79%`** (`Sharpe 3.77`, `MaxDD -3.14%`, `4` swaps) vs. Nifty 50 **`+14.61%`**.
+- **Confirmed Asymmetric Daily/Weekly Rule:**
+  1. **Daily Incident Radar = Asymmetric Defense & Queue:** Negative headwinds/governance/stop-loss incidents trigger **immediate next-day exit** (proven to save `+5% to +7.6%` on *META.BO* and *WABAG.NS*). Positive Reg 30 order wins promote stocks to Watchlist/Queue only—**no Day-1 gap chasing** (*GRSE*, *DIACABS*, *PREMEXPLN* stalled after Day-1 pops).
+  2. **Weekly Saturday WAS = Execution Gate (`25%` Slow / `75%` Dynamic):** Structure WAS as `Structural Anchor (25) + Time-Decaying Catalyst & Live Target Upside (25) + Live Macro/Commodity Spreads (15) + Real-Time Valuation Margin-of-Safety (10: CMP_t / Quarterly EPS & BVPS) + Smooth 4W/8W RRG Trend (25)`. Prevents a `55%` static anchor from stagnating while actively penalizing over-extended parabolic multiples.
+
+### Out-of-Sample Validation (`21-Nov-2026` Cutoff $\to$ `04-Dec-2026`, Zero Look-Ahead)
+- **Strict Cutoff Construct (`<= 20-Nov` close):** `10 Core` (incl. *MAHABANK*, *ICICIBANK*, *HDFCBANK*, *SIGNATURE*, *KALYANKJIL*, *ASAHIINDIA*, *DEEPAKFERT*, *SKYGOLD*, *AJANTPHARM*, *RRKABEL*) + `15 Satellite` (incl. *SYNCOMF*, *DSSL*, *SOLARINDS*, *FIEMIND*, *AXISBANK*, *M&M*).
+- **2-Week Forward Performance:**
+  - **W1 (`27-Nov`):** `₹9,94,758` (`-0.52%`) vs. Nifty `-0.75%` (**`+0.23%` Alpha**).
+  - **W2 (`04-Dec`, post-RBI `+50 bps` hike to `6.00%`):** **`₹10,14,444` (`+1.44%`)** vs. Nifty `-0.39%` (**`+1.84%` Alpha**; Peak `₹10,27,325` on `02-Dec`; MaxDD `-1.11%`; `0` stops hit; *SYNCOMF* `+36.43%`, *DSSL* `+9.40%`, *SOLARINDS* `+7.11%`, *KALYANKJIL* `+6.07%`, *DEEPAKFERT* `+5.87%`).
+- **Artifacts Created:** `Portfolio-Construct-21Nov-2Week-Validation-Report.md` & `Mandatory-Daily-And-Weekly-Trigger-Checklist.md`.
+
+### Simultaneous Dual V2 + V3 Forward Architecture (06-Dec-2026)
+- **Dual-Track Execution:** V2 (`23` stocks: `8 Core + 15 Sat + 60 WL`, `24-Nov` base, static anchor + `-12%` stop) and V3 (`25` stocks: `10 Core incl. Tier-1 BFSI + 15 Sat + 90 WL`, `21-Nov` zero-lookahead base, `25/25/15/10/25` dynamic WAS + Asymmetric Daily/Weekly triggers) now run simultaneously with independent rules and rebalances.
+- **Orchestration Scripts:**
+  - `weekly_was_engine.py`: Master Saturday runner executing both `weekly_was_engine_v2.py` (`V2 NAV: ₹10,37,614 | +3.76% | 0 alerts`) and `weekly_was_engine_v3.py` (`V3 NAV: ₹10,14,040 | +1.40% | +1.80% Alpha vs Nifty 20-Nov | 0 alerts`).
+  - `daily_incident_radar.py`: Scans V2 (`83` tickers) and V3 (`115` tickers) every weekday at `18:30 IST` for negative exit alerts and queues positive catalysts for Saturday WAS.
+  - `sync_live_quotes.py`: Updates both `portfolio/data/live_quotes.json` (V2) and `portfolio-v3/data/live_quotes.json` (V3).
+- **Separate Live Web Apps:** Deployed V3 at `https://rajan1973.github.io/ag-equity-os/portfolio-v3/` alongside V2 at `https://rajan1973.github.io/ag-equity-os/portfolio/`, sharing identical full-width UI, slim single-row executive header, and 2-line `4×2` tab grid with mutual topbar switcher buttons and dual links on the root `ag-equity-os` hub.

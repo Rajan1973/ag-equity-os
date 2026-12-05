@@ -1,25 +1,26 @@
 {
-  "last_updated": "05-Dec-2026 03:37:25 IST",
+  "last_updated": "06-Dec-2026 02:19:25 IST",
+  "portfolio_version": "V2.0 (24-Nov Base)",
   "source": "Yahoo Finance / NSE Live Feed",
   "nifty": {
     "name": "NIFTY 50",
     "tier": "Benchmark",
     "price": 25698.9,
-    "prevClose": 25670.0,
-    "changePct": 0.11,
+    "prevClose": 25648.5,
+    "changePct": 0.2,
     "basePrice": 25349.65
   },
   "quotes": {
     "IGIL.NS": {
-      "name": "International Gemological Instit (IGI)",
+      "name": "International Gemological Instit",
       "tier": "Core",
-      "price": 500.15,
+      "price": 501.95,
       "prevClose": 500.15,
-      "changePct": 0.0,
+      "changePct": 0.36,
       "basePrice": 431.1
     },
     "BSE.NS": {
-      "name": "BSE Ltd",
+      "name": "BSE",
       "tier": "Core",
       "price": 4121.4,
       "prevClose": 4078.6,
@@ -29,9 +30,9 @@
     "GROWW.NS": {
       "name": "Billionbrains (Groww)",
       "tier": "Core",
-      "price": 241.09,
+      "price": 240.76,
       "prevClose": 229.57,
-      "changePct": 5.02,
+      "changePct": 4.87,
       "basePrice": 216.5
     },
     "BAJAJ-AUTO.NS": {
@@ -43,7 +44,7 @@
       "basePrice": 10643.0
     },
     "GVT&D.NS": {
-      "name": "GE Vernova T&D India",
+      "name": "GE Vernova T&D",
       "tier": "Core",
       "price": 4268.0,
       "prevClose": 4395.0,
@@ -51,27 +52,27 @@
       "basePrice": 4195.0
     },
     "KRISHANA.NS": {
-      "name": "Krishana Phoschem",
+      "name": "Krishana Phosch.",
       "tier": "Core",
-      "price": 244.2,
+      "price": 245.1,
       "prevClose": 244.77,
-      "changePct": -0.23,
+      "changePct": 0.13,
       "basePrice": 241.3
     },
     "FIEMIND.NS": {
       "name": "Fiem Industries",
       "tier": "Core",
-      "price": 2044.6,
+      "price": 2042.5,
       "prevClose": 2042.0,
-      "changePct": 0.13,
+      "changePct": 0.02,
       "basePrice": 2084.3
     },
     "TARIL.NS": {
-      "name": "T R I L (TARIL)",
+      "name": "T R I L",
       "tier": "Core",
-      "price": 298.9,
+      "price": 299.5,
       "prevClose": 302.75,
-      "changePct": -1.27,
+      "changePct": -1.07,
       "basePrice": 289.45
     },
     "KALYANKJIL.NS": {
@@ -93,37 +94,29 @@
     "TVSHLTD.NS": {
       "name": "TVS Holdings",
       "tier": "Satellite",
-      "price": 12620.0,
+      "price": 12613.0,
       "prevClose": 12688.0,
-      "changePct": -0.54,
+      "changePct": -0.59,
       "basePrice": 13367.0
     },
     "KNACK.NS": {
       "name": "Knack Packaging",
       "tier": "Satellite",
-      "price": 195.63,
+      "price": 195.75,
       "prevClose": 199.08,
-      "changePct": -1.73,
+      "changePct": -1.67,
       "basePrice": 206.3
     },
     "SHAILY.NS": {
       "name": "Shaily Engineering",
       "tier": "Satellite",
-      "price": 3442.3,
+      "price": 3450.0,
       "prevClose": 3457.3,
-      "changePct": -0.43,
+      "changePct": -0.21,
       "basePrice": 3442.3
     },
-    "META.BO": {
-      "name": "String Metaverse (Exited W10)",
-      "tier": "Exited",
-      "price": 8.68,
-      "prevClose": 8.27,
-      "changePct": 4.96,
-      "basePrice": 9.5
-    },
     "LODHA.NS": {
-      "name": "Lodha Developers (Macrotech)",
+      "name": "Lodha Developers",
       "tier": "Satellite",
       "price": 1244.0,
       "prevClose": 1245.0,
@@ -131,67 +124,67 @@
       "basePrice": 1219.0
     },
     "DSSL.NS": {
-      "name": "Dynacons Systems",
+      "name": "Dynacons Sys.",
       "tier": "Satellite",
-      "price": 1130.9,
+      "price": 1129.0,
       "prevClose": 1087.5,
-      "changePct": 3.99,
+      "changePct": 3.82,
       "basePrice": 1029.2
     },
     "SHRINGARMS.NS": {
-      "name": "Shringar House of Fashion",
+      "name": "Shringar House",
       "tier": "Satellite",
-      "price": 286.85,
+      "price": 289.2,
       "prevClose": 275.45,
-      "changePct": 4.14,
+      "changePct": 4.99,
       "basePrice": 232.6
     },
     "BLS.NS": {
-      "name": "BLS International",
+      "name": "BLS Internat.",
       "tier": "Satellite",
-      "price": 233.22,
+      "price": 231.2,
       "prevClose": 229.04,
-      "changePct": 1.83,
+      "changePct": 0.94,
       "basePrice": 220.4
     },
     "SKYGOLD.NS": {
-      "name": "Sky Gold & Diamonds",
+      "name": "Sky Gold & Diam.",
       "tier": "Satellite",
-      "price": 893.45,
+      "price": 894.8,
       "prevClose": 930.25,
-      "changePct": -3.96,
+      "changePct": -3.81,
       "basePrice": 819.45
     },
     "VMARCIND-SM.NS": {
       "name": "V-Marc India",
       "tier": "Satellite",
-      "price": 273.15,
+      "price": 272.05,
       "prevClose": 279.3,
-      "changePct": -2.2,
+      "changePct": -2.6,
       "basePrice": 276.5
     },
     "MONARCH.NS": {
       "name": "Monarch Networth",
       "tier": "Satellite",
-      "price": 332.95,
+      "price": 331.85,
       "prevClose": 329.25,
-      "changePct": 1.12,
+      "changePct": 0.79,
       "basePrice": 335.5
     },
     "GOKULAGRO.NS": {
-      "name": "Gokul Agro Resources",
+      "name": "Gokul Agro",
       "tier": "Satellite",
-      "price": 203.67,
+      "price": 203.0,
       "prevClose": 202.52,
-      "changePct": 0.57,
+      "changePct": 0.24,
       "basePrice": 204.3
     },
     "KERNEX.NS": {
-      "name": "Kernex Microsystems",
+      "name": "Kernex Microsys.",
       "tier": "Satellite",
-      "price": 1552.0,
+      "price": 1555.9,
       "prevClose": 1545.1,
-      "changePct": 0.45,
+      "changePct": 0.7,
       "basePrice": 1587.6
     },
     "HINDZINC.NS": {
@@ -206,8 +199,8 @@
       "name": "NIFTY 50",
       "tier": "Benchmark",
       "price": 25698.9,
-      "prevClose": 25670.0,
-      "changePct": 0.11,
+      "prevClose": 25648.5,
+      "changePct": 0.2,
       "basePrice": 25349.65
     }
   }

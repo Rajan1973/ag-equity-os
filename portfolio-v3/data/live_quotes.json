@@ -1,0 +1,223 @@
+{
+  "last_updated": "06-Dec-2026 02:19:25 IST",
+  "portfolio_version": "V3.0 (21-Nov Zero-Lookahead Base)",
+  "source": "Yahoo Finance / NSE Live Feed",
+  "nifty": {
+    "name": "NIFTY 50",
+    "tier": "Benchmark",
+    "price": 25698.9,
+    "prevClose": 25648.5,
+    "changePct": 0.2,
+    "basePrice": 25800.6
+  },
+  "quotes": {
+    "MAHABANK.NS": {
+      "name": "Bank of Maharashtra",
+      "tier": "Core",
+      "price": 99.99,
+      "prevClose": 97.67,
+      "changePct": 2.38,
+      "basePrice": 99.45
+    },
+    "ICICIBANK.NS": {
+      "name": "ICICI Bank Ltd.",
+      "tier": "Core",
+      "price": 1663.0,
+      "prevClose": 1643.0,
+      "changePct": 1.22,
+      "basePrice": 1640.0
+    },
+    "HDFCBANK.NS": {
+      "name": "HDFC Bank Ltd.",
+      "tier": "Core",
+      "price": 862.1,
+      "prevClose": 862.0,
+      "changePct": 0.01,
+      "basePrice": 846.0
+    },
+    "SIGNATURE.NS": {
+      "name": "Signatureglobal (India) Ltd.",
+      "tier": "Core",
+      "price": 865.0,
+      "prevClose": 858.8,
+      "changePct": 0.72,
+      "basePrice": 859.4
+    },
+    "KALYANKJIL.NS": {
+      "name": "Kalyan Jewellers",
+      "tier": "Core",
+      "price": 677.5,
+      "prevClose": 690.0,
+      "changePct": -1.81,
+      "basePrice": 638.7
+    },
+    "ASAHIINDIA.NS": {
+      "name": "Asahi India Glass Ltd.",
+      "tier": "Core",
+      "price": 1156.2,
+      "prevClose": 1170.4,
+      "changePct": -1.21,
+      "basePrice": 1163.6
+    },
+    "DEEPAKFERT.NS": {
+      "name": "Deepak Fertilisers & Petrochemicals Corp. Ltd.",
+      "tier": "Core",
+      "price": 1525.0,
+      "prevClose": 1512.8,
+      "changePct": 0.81,
+      "basePrice": 1437.2
+    },
+    "SKYGOLD.NS": {
+      "name": "Sky Gold & Diam.",
+      "tier": "Core",
+      "price": 894.8,
+      "prevClose": 930.25,
+      "changePct": -3.81,
+      "basePrice": 874.9
+    },
+    "AJANTPHARM.NS": {
+      "name": "Ajanta Pharma",
+      "tier": "Core",
+      "price": 3309.0,
+      "prevClose": 3350.9,
+      "changePct": -1.25,
+      "basePrice": 3317.7
+    },
+    "RRKABEL.NS": {
+      "name": "R R Kabel",
+      "tier": "Core",
+      "price": 1655.9,
+      "prevClose": 1705.5,
+      "changePct": -2.91,
+      "basePrice": 1810.2
+    },
+    "KANOHAR.NS": {
+      "name": "Kanohar Elect.",
+      "tier": "Satellite",
+      "price": 1021.0,
+      "prevClose": 1051.0,
+      "changePct": -2.85,
+      "basePrice": 1034.15
+    },
+    "FIEMIND.NS": {
+      "name": "Fiem Industries",
+      "tier": "Satellite",
+      "price": 2042.5,
+      "prevClose": 2042.0,
+      "changePct": 0.02,
+      "basePrice": 2137.2
+    },
+    "AXISBANK.NS": {
+      "name": "Axis Bank Ltd.",
+      "tier": "Satellite",
+      "price": 1443.0,
+      "prevClose": 1407.5,
+      "changePct": 2.52,
+      "basePrice": 1446.0
+    },
+    "HUDCO.NS": {
+      "name": "Housing & Urban Development Corporation Ltd.",
+      "tier": "Satellite",
+      "price": 151.0,
+      "prevClose": 151.25,
+      "changePct": -0.17,
+      "basePrice": 162.91
+    },
+    "M&M.NS": {
+      "name": "Mahindra & Mahindra Ltd.",
+      "tier": "Satellite",
+      "price": 3385.0,
+      "prevClose": 3391.0,
+      "changePct": -0.18,
+      "basePrice": 3545.0
+    },
+    "GULFOILLUB.NS": {
+      "name": "Gulf Oil Lubric.",
+      "tier": "Satellite",
+      "price": 1075.0,
+      "prevClose": 1102.3,
+      "changePct": -2.48,
+      "basePrice": 1149.3
+    },
+    "SOLARINDS.NS": {
+      "name": "Solar Industries",
+      "tier": "Satellite",
+      "price": 20040.0,
+      "prevClose": 20550.0,
+      "changePct": -2.48,
+      "basePrice": 18710.0
+    },
+    "WAAREEENER.NS": {
+      "name": "Waaree Energies",
+      "tier": "Satellite",
+      "price": 2326.0,
+      "prevClose": 2356.7,
+      "changePct": -1.3,
+      "basePrice": 2461.0
+    },
+    "KHAZANCHI.BO": {
+      "name": "Khazanchi Jewell",
+      "tier": "Satellite",
+      "price": 715.2,
+      "prevClose": 712.45,
+      "changePct": 0.39,
+      "basePrice": 707.45
+    },
+    "DSSL.NS": {
+      "name": "Dynacons Sys.",
+      "tier": "Satellite",
+      "price": 1129.0,
+      "prevClose": 1087.5,
+      "changePct": 3.82,
+      "basePrice": 1033.75
+    },
+    "VADILALIND.NS": {
+      "name": "Vadilal Inds.",
+      "tier": "Satellite",
+      "price": 7306.5,
+      "prevClose": 7241.0,
+      "changePct": 0.9,
+      "basePrice": 6978.0
+    },
+    "RSL.NS": {
+      "name": "Rajputana Stain.",
+      "tier": "Satellite",
+      "price": 167.0,
+      "prevClose": 173.79,
+      "changePct": -3.91,
+      "basePrice": 159.01
+    },
+    "SYNCOMF.BO": {
+      "name": "Syncom Formul.",
+      "tier": "Satellite",
+      "price": 29.96,
+      "prevClose": 26.83,
+      "changePct": 11.67,
+      "basePrice": 21.96
+    },
+    "BEPL.NS": {
+      "name": "Bhansali Engg.",
+      "tier": "Satellite",
+      "price": 109.21,
+      "prevClose": 110.56,
+      "changePct": -1.22,
+      "basePrice": 110.04
+    },
+    "KNACK.NS": {
+      "name": "Knack Packaging",
+      "tier": "Satellite",
+      "price": 195.75,
+      "prevClose": 199.08,
+      "changePct": -1.67,
+      "basePrice": 199.64
+    },
+    "^NSEI": {
+      "name": "NIFTY 50",
+      "tier": "Benchmark",
+      "price": 25698.9,
+      "prevClose": 25648.5,
+      "changePct": 0.2,
+      "basePrice": 25800.6
+    }
+  }
+}
