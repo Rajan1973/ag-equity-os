@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Project Documentation, Scoring Architecture &amp; Visual Changelog | Rajan Equity OS</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #070a10;
+    --surface: #0f141e;
+    --surface-2: #151c2a;
+    --border: rgba(148,163,184,0.16);
+    --text: #f1f5f9;
+    --muted: #94a3b8;
+    --emerald: #10b981;
+    --emerald-bg: rgba(16,185,129,0.12);
+    --sky: #38bdf8;
+    --sky-bg: rgba(56,189,248,0.12);
+    --amber: #f59e0b;
+    --amber-bg: rgba(245,158,11,0.12);
+    --rose: #f43f5e;
+    --rose-bg: rgba(244,63,94,0.12);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.58;
+    padding: 1.25rem 1.8rem 3.5rem;
+  }
+  .mono { font-family: 'JetBrains Mono', monospace; }
+  .topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    padding: 0.9rem 1.25rem;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    margin-bottom: 1.25rem;
+  }
+  .brand h1 { font-size: 1.08rem; font-weight: 800; color: #fff; letter-spacing: 0.01em; }
+  .brand p { font-size: 0.72rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.08em; margin-top: 2px; }
+  .nav-links { display: flex; gap: 0.55rem; flex-wrap: wrap; }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 0.42rem 0.8rem;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: var(--surface-2);
+    color: var(--text);
+    font-size: 0.76rem;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    transition: 0.15s ease;
+  }
+  .btn:hover { border-color: var(--sky); color: #fff; }
+  .btn-em { background: var(--emerald-bg); border-color: rgba(16,185,129,0.35); color: var(--emerald); }
+  .btn-sky { background: var(--sky-bg); border-color: rgba(56,189,248,0.35); color: var(--sky); }
+  .btn-amb { background: var(--amber-bg); border-color: rgba(245,158,11,0.35); color: var(--amber); }
+
+  .hero {
+    background: linear-gradient(135deg, rgba(16,185,129,0.08), rgba(56,189,248,0.06));
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 1.35rem 1.5rem;
+    margin-bottom: 1.25rem;
+  }
+  .hero h2 { font-size: 1.35rem; font-weight: 800; color: #fff; margin-bottom: 0.45rem; }
+  .hero p { color: #cbd5e1; font-size: 0.88rem; max-width: 105ch; }
+
+  .tab-bar {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    gap: 0.55rem;
+    margin-bottom: 1.25rem;
+  }
+  .tab-btn {
+    padding: 0.65rem 0.9rem;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--muted);
+    font-weight: 700;
+    font-size: 0.79rem;
+    cursor: pointer;
+    text-align: left;
+    transition: 0.15s ease;
+  }
+  .tab-btn.active {
+    background: linear-gradient(135deg, rgba(16,185,129,0.16), rgba(56,189,248,0.12));
+    border-color: var(--emerald);
+    color: #fff;
+  }
+
+  .panel {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 1.25rem;
+    margin-bottom: 1.15rem;
+  }
+  .panel h3 { font-size: 1.05rem; font-weight: 800; color: #fff; margin-bottom: 0.6rem; }
+  .panel p { font-size: 0.84rem; color: #cbd5e1; }
+  .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 1rem; }
+  .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1rem; }
+  .card {
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1rem;
+  }
+  .card h4 { font-size: 0.88rem; font-weight: 700; color: #fff; margin-bottom: 0.35rem; }
+  .card p, .card li { font-size: 0.79rem; color: var(--muted); }
+  .card ul { padding-left: 1.1rem; margin-top: 0.35rem; }
+  .card li { margin-bottom: 0.25rem; }
+
+  .flow-strip {
+    display: flex;
+    align-items: stretch;
+    gap: 0.65rem;
+    flex-wrap: wrap;
+    margin-top: 0.9rem;
+  }
+  .flow-step {
+    flex: 1 1 180px;
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-top: 3px solid var(--sky);
+    border-radius: 10px;
+    padding: 0.8rem;
+  }
+  .flow-step.em { border-top-color: var(--emerald); }
+  .flow-step.amb { border-top-color: var(--amber); }
+  .flow-num { font-size: 0.68rem; font-weight: 800; color: var(--sky); letter-spacing: 0.08em; text-transform: uppercase; }
+  .flow-title { font-size: 0.85rem; font-weight: 700; color: #fff; margin: 3px 0; }
+  .flow-desc { font-size: 0.74rem; color: var(--muted); }
+
+  table { width: 100%; border-collapse: collapse; font-size: 0.79rem; margin-top: 0.5rem; }
+  th { text-align: left; padding: 0.55rem 0.65rem; border-bottom: 1px solid var(--border); color: var(--muted); font-size: 0.69rem; text-transform: uppercase; letter-spacing: 0.06em; }
+  td { padding: 0.6rem 0.65rem; border-bottom: 1px solid rgba(148,163,184,0.08); vertical-align: top; color: #e2e8f0; }
+
+  code {
+    background: rgba(15,23,42,0.9);
+    border: 1px solid var(--border);
+    padding: 0.1rem 0.35rem;
+    border-radius: 5px;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.75rem;
+    color: var(--sky);
+  }
+  pre {
+    background: #05070c;
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    padding: 0.85rem 1rem;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.75rem;
+    color: #e2e8f0;
+    overflow-x: auto;
+    margin-top: 0.5rem;
+  }
+
+  .badge {
+    display: inline-block;
+    padding: 0.16rem 0.5rem;
+    border-radius: 999px;
+    font-size: 0.68rem;
+    font-weight: 700;
+  }
+  .b-emerald { background: var(--emerald-bg); color: var(--emerald); border: 1px solid rgba(16,185,129,0.3); }
+  .b-sky { background: var(--sky-bg); color: var(--sky); border: 1px solid rgba(56,189,248,0.3); }
+  .b-amber { background: var(--amber-bg); color: var(--amber); border: 1px solid rgba(245,158,11,0.3); }
+  .b-rose { background: var(--rose-bg); color: var(--rose); border: 1px solid rgba(244,63,94,0.3); }
+
+  /* Visual Changelog Timeline */
+  .cl-controls {
+    display: flex;
+    gap: 0.6rem;
+    flex-wrap: wrap;
+    margin-bottom: 1rem;
+    align-items: center;
+  }
+  .cl-controls input, .cl-controls select {
+    padding: 0.48rem 0.7rem;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: var(--surface-2);
+    color: var(--text);
+    font-size: 0.79rem;
+  }
+  .timeline {
+    position: relative;
+    padding-left: 1.75rem;
+    border-left: 2px solid rgba(56,189,248,0.28);
+    margin-left: 0.5rem;
+  }
+  .tl-item {
+    position: relative;
+    margin-bottom: 1.15rem;
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: 11px;
+    padding: 0.95rem 1.1rem;
+  }
+  .tl-dot {
+    position: absolute;
+    left: -2.28rem;
+    top: 1.05rem;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    border: 3px solid var(--bg);
+    background: var(--emerald);
+  }
+  .tl-dot.sky { background: var(--sky); }
+  .tl-dot.amber { background: var(--amber); }
+  .tl-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin-bottom: 0.35rem;
+  }
+  .tl-title { font-size: 0.94rem; font-weight: 800; color: #fff; margin-bottom: 0.35rem; }
+  .tl-impact {
+    margin-top: 0.5rem;
+    padding: 0.45rem 0.7rem;
+    border-radius: 7px;
+    background: rgba(16,185,129,0.08);
+    border-left: 3px solid var(--emerald);
+    font-size: 0.76rem;
+    color: #d1fae5;
+  }
+  .hidden { display: none; }
+</style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <h1>RAJAN // EQUITY OS — PROJECT DOCUMENTATION &amp; VISUAL CHANGELOG</h1>
+      <p>Dual-Track Quantitative Portfolio Operating System (V2 + V3) • User Guide, Scoring &amp; Automation Spec</p>
+    </div>
+    <div class="nav-links">
+      <a href="../../" class="btn">🏠 EquityOS Hub</a>
+      <a href="../" class="btn btn-em">⚡ V2 Portfolio</a>
+      <a href="../../portfolio-v3/" class="btn btn-sky">🚀 V3 Portfolio</a>
+      <a href="Catalyst-And-Trigger-Audit-Log.html" class="btn btn-amb">🔍 Catalyst Audit Log</a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <h2>What Is Rajan Equity Portfolio OS?</h2>
+    <p>
+      An institutional-grade, rules-driven Indian equity portfolio cockpit built on GitHub Pages that runs <strong>two live ₹10,00,000 forward-testing portfolios simultaneously</strong>—<strong>V2</strong> (24-Nov calibrated quality construct across 23 stocks + 60 watchlist) and <strong>V3</strong> (strict 21-Nov zero-lookahead 3-Track construct across 25 stocks incl. Tier-1 BFSI + 90 watchlist)—backed by an append-only weekday catalyst radar, dynamic Weekly Action Scoring (WAS), and automated Windows Task Scheduler publishing.
+    </p>
+    <div class="flow-strip">
+      <div class="flow-step">
+        <div class="flow-num">Step 1 • Screen</div>
+        <div class="flow-title">Nifty 500 3-Track Funnel</div>
+        <div class="flow-desc">Separates Secular Compounders, BFSI/Exchanges (RoA + P/BV), and Realty/Turnarounds into Core + Satellite Watchlists.</div>
+      </div>
+      <div class="flow-step em">
+        <div class="flow-num">Step 2 • Allocate</div>
+        <div class="flow-title">60:40 Barbell + 70:30 GTT</div>
+        <div class="flow-desc">₹6L Core Moats + ₹4L High-Beta Satellite deployed 70% at CMP and 30% on dip GTTs, capped at 20% per sector.</div>
+      </div>
+      <div class="flow-step amb">
+        <div class="flow-num">Step 3 • Mon–Fri 18:30</div>
+        <div class="flow-title">Lossless Daily Radar</div>
+        <div class="flow-desc">Scans 6 macro drivers, 105 equities &amp; RSS headlines; hashes events into <code>catalyst_ledger.json</code> so zero triggers are lost.</div>
+      </div>
+      <div class="flow-step">
+        <div class="flow-num">Step 4 • Sat 18:00</div>
+        <div class="flow-title">Dual V2 + V3 WAS Audit</div>
+        <div class="flow-desc">Audits -12% stops, updates dynamic WAS scores &amp; RRG quadrants, and checks watchlist promotions without Day-1 chasing.</div>
+      </div>
+      <div class="flow-step em">
+        <div class="flow-num">Step 5 • Auto-Push</div>
+        <div class="flow-title">GitHub Pages Live Publish</div>
+        <div class="flow-desc">Windows Task Scheduler runs PowerShell wrappers &amp; auto-pushes live JSON + interactive HTML audit reports to <code>main</code>.</div>
+      </div>
+    </div>
+  </section>
+
+  <nav class="tab-bar">
+    <button class="tab-btn active" id="tb-guide" onclick="showTab('guide')">📘 1. How to Use This System</button>
+    <button class="tab-btn" id="tb-auto" onclick="showTab('auto')">⚙️ 2. Automations &amp; Lossless Radar</button>
+    <button class="tab-btn" id="tb-rules" onclick="showTab('rules')">🛡️ 3. Screening, V2 vs V3 &amp; Risk</button>
+    <button class="tab-btn" id="tb-scores" onclick="showTab('scores')">🧮 4. WAS Math &amp; Catalyst Formulas</button>
+    <button class="tab-btn" id="tb-log" onclick="showTab('log')">🕒 5. Visual Changelog (M1–M10)</button>
+  </nav>
+
+  <!-- TAB 1: HOW TO USE -->
+  <section id="pane-guide">
+    <div class="panel">
+      <h3>How to Navigate the Live Web Cockpits (V2 &amp; V3)</h3>
+      <p>Both <strong>V2 Portfolio</strong> (<code>/portfolio/</code>) and <strong>V3 Portfolio</strong> (<code>/portfolio-v3/</code>) share an identical 8-tab 4x2 executive layout so you can compare strategies side by side using the topbar switcher buttons.</p>
+      <div class="grid-2" style="margin-top:0.85rem;">
+        <div class="card">
+          <h4>Top Strip &amp; Tabs 1–4 (Performance &amp; Strategy)</h4>
+          <ul>
+            <li><strong>Compact KPI Cockpit:</strong> Shows live Portfolio NAV, Total Return %, Benchmark Alpha vs Nifty 50, Trailing Drawdown, and Sharpe.</li>
+            <li><strong>Tab 1 (Holdings Matrix):</strong> Filter Core vs Satellite, view entry vs CMP, click any stock row to slide open its broker target, concall &amp; support-zone dossier.</li>
+            <li><strong>Tab 2 (Backtest / Walk-Forward + RRG):</strong> Tracks week-by-week NAV curves, swaps, RRG quadrant mapping, and includes the <strong>🔍 Why Score Changed?</strong> link.</li>
+            <li><strong>Tab 3 &amp; 4 (Origins &amp; Calibrations):</strong> Explains why each stock entered the portfolio and scenario backtests vs Nifty 50.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h4>Tabs 5–8 (Execution, Watchlists &amp; Audit Reports)</h4>
+          <ul>
+            <li><strong>Tab 5 (Analyst / Pillar Cards):</strong> Per-stock conviction, PEG valuation, tailwinds, and headwinds across all holdings.</li>
+            <li><strong>Tab 6 (70:30 GTT Execution Sheet):</strong> Exact rupee allocation split between Tranche-1 (70% market) and Tranche-2 (30% limit dip GTT).</li>
+            <li><strong>Tab 7 (Watchlist Reserve Pool):</strong> Ranks pre-vetted backups (60 in V2, 90 in V3) ready to rotate if a holding stops out.</li>
+            <li><strong>Tab 8 (Reports Vault &amp; Checklists):</strong> Direct links to this guide, <strong>Catalyst &amp; Score Audit Log</strong>, raw <code>catalyst_ledger.json</code>, and <code>learning.md</code>.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="panel">
+      <h3>How to Investigate a Score Increase or Decrease</h3>
+      <p>Whenever a holding's Weekly Action Score (WAS) rises or drops on Saturday, open <a href="Catalyst-And-Trigger-Audit-Log.html" style="color:var(--sky); font-weight:700;">Catalyst-And-Trigger-Audit-Log.html</a>:</p>
+      <div class="grid-3" style="margin-top:0.8rem;">
+        <div class="card">
+          <h4>1. Attribution View</h4>
+          <p>Filter by <strong>V2 or V3</strong> and <strong>Increased ▲ / Decreased ▼</strong> to inspect exact <code>Prev WAS → Curr WAS</code> deltas alongside pillar scores and every Mon–Fri trigger affecting that company.</p>
+        </div>
+        <div class="card">
+          <h4>2. Lossless Daily Event Stream</h4>
+          <p>Switch to the <strong>Full Mon–Fri Event Ledger</strong> tab and filter by Commodity (Gold, Brent, Silver, USD/INR, VIX), Week, or Ticker—every threshold breach is stored separately.</p>
+        </div>
+        <div class="card">
+          <h4>3. Manual 1-Click Local Runs</h4>
+          <p>Run <code>run_daily_radar_and_publish.bat</code> for an immediate weekday snapshot + push, or <code>run_weekly_audit_and_publish.bat</code> for a full Dual V2+V3 Saturday audit.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TAB 2: AUTOMATIONS -->
+  <section id="pane-auto" class="hidden">
+    <div class="panel">
+      <h3>Active Automations Inventory (Windows OS + In-App Crons)</h3>
+      <table>
+        <thead>
+          <tr><th>Layer / Schedule</th><th>Task / Script</th><th>What It Executes</th><th>Outputs &amp; Logs</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><span class="badge b-emerald">Windows Task Scheduler</span><div class="mono" style="margin-top:4px;">Mon–Fri 18:30 IST</div></td>
+            <td><code>Rajan_EquityOS_Daily_Radar</code><br><code>run_daily_radar_and_publish.ps1</code></td>
+            <td>1. Syncs V2 &amp; V3 quotes via Yahoo Finance.<br>2. Checks -12% stops &amp; ±4.5% shocks (Asymmetric Policy).<br>3. Appends macro, stock &amp; RSS events to ledger.<br>4. Commits (if changed) &amp; pushes to GitHub <code>main</code>.</td>
+            <td><code>catalyst_ledger.json</code><br><code>Catalyst-And-Trigger-Audit-Log.html</code><br><code>latest_daily_radar.md</code><br><code>logs/daily_radar.log</code></td>
+          </tr>
+          <tr>
+            <td><span class="badge b-sky">Windows Task Scheduler</span><div class="mono" style="margin-top:4px;">Saturday 18:00 IST</div></td>
+            <td><code>Rajan_EquityOS_Saturday_Audit</code><br><code>run_weekly_audit_and_publish.ps1</code></td>
+            <td>1. Runs Dual V2 (<code>weekly_was_engine_v2.py</code>) + V3 (<code>weekly_was_engine_v3.py</code>) via master <code>weekly_was_engine.py</code>.<br>2. Recomputes per-stock WAS deltas &amp; RRG quadrants.<br>3. Rebuilds audit HTML &amp; pushes JSON/HTML to GitHub.</td>
+            <td><code>weekly_briefs/V2_WAS_Brief_*.md</code><br><code>weekly_briefs/V3_WAS_Brief_*.md</code><br><code>logs/weekly_audit.log</code></td>
+          </tr>
+          <tr>
+            <td><span class="badge b-amber">Antigravity Daemons</span><div class="mono" style="margin-top:4px;">In-Session Crons</div></td>
+            <td><code>task-1288</code> (Mon–Fri 18:30)<br><code>task-980</code> (Sat 18:00)</td>
+            <td>Workspace assistant prompts when Antigravity IDE session is open for interactive stop-loss / swap reviews &amp; Markdown narrative updates.</td>
+            <td>Triggers interactive agent brief in IDE chat.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="panel">
+      <h3>How Multi-Trigger &amp; Zero-Duplicate Guarantee Works</h3>
+      <div class="grid-2" style="margin-top:0.65rem;">
+        <div class="card">
+          <h4>1. Why Saturday-Only LLM Runs Fail</h4>
+          <p>Asking an LLM on Saturday "what moved Gold or Crude this week?" causes <strong>recency bias</strong> (Friday crowds out Monday) and <strong>summarization collapse</strong> (3 separate commodity swings get merged into 1 vague sentence).</p>
+        </div>
+        <div class="card">
+          <h4>2. Deterministic SHA-1 Lossless Capture</h4>
+          <p><code>catalyst_ledger_engine.py</code> scans every Mon–Fri OHLC bar across 6 macro drivers + 105 stocks, hashing <code>(date | category | symbol | trigger_rule)</code> into a 12-char SHA-1 <code>event_id</code>. Multiple moves on different days stay separate; same-day manual + cron re-runs cleanly overwrite without duplicates.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TAB 3: SCREENING & RISK -->
+  <section id="pane-rules" class="hidden">
+    <div class="panel">
+      <h3>Portfolio Construct Comparison: V2 vs. V3 Forward Tracks</h3>
+      <table>
+        <thead>
+          <tr><th>Dimension</th><th>V2 Portfolio (<code>/portfolio/</code>)</th><th>V3 Portfolio (<code>/portfolio-v3/</code>)</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Inception Base</strong></td><td><code>24-Nov-2026</code> (Post-Q2 Calibrated)</td><td><code>21-Nov-2026</code> (Strict Zero-Lookahead Cutoff)</td></tr>
+          <tr><td><strong>Holdings Split</strong></td><td>23 Stocks (8 Core @ ₹75k + 15 Sat @ ₹26.67k)</td><td>25 Stocks (10 Core @ ₹60k + 15 Sat @ ₹26.67k)</td></tr>
+          <tr><td><strong>Watchlist Reserve</strong></td><td>60 Stocks (20 Core + 40 Satellite)</td><td>90 Stocks (30 Core incl. 10 BFSI + 60 Satellite)</td></tr>
+          <tr><td><strong>Screener Logic</strong></td><td>Single-funnel quality CSVs (RoCE &gt; 15%, D/E &lt; 0.5x)</td><td><strong>3-Track Native Funnel:</strong> Track 1 Secular (PEG), Track 2 BFSI (RoA + P/BV), Track 3 Realty/Catalyst</td></tr>
+          <tr><td><strong>WAS Weighting</strong></td><td>40% Quality / 30% Action / 15% Macro / 15% Mom</td><td><strong>25/75 Dynamic:</strong> 25% Quality / 25% Catalyst / 15% Macro / 10% Live Val / 25% Smooth RRG</td></tr>
+          <tr><td><strong>Trigger Policy</strong></td><td>Weekly WAS audit + -12% Trailing Stop-Loss</td><td>Asymmetric: Negative/Stops exit next-day; Positive catalysts queue to Sat WAS (no Day-1 chase)</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="panel">
+      <h3>Non-Negotiable Risk Guardrails (Enforced in Both Tracks)</h3>
+      <div class="grid-3" style="margin-top:0.65rem;">
+        <div class="card" style="border-top:3px solid var(--rose);">
+          <h4>-12% Trailing Stop-Loss</h4>
+          <p>Any Satellite position falling ≤ -12% from entry or peak triggers mandatory liquidation (empirically proven on String Metaverse @ -13.03%).</p>
+        </div>
+        <div class="card" style="border-top:3px solid var(--emerald);">
+          <h4>Watchlist-Only Rotation</h4>
+          <p>Exited holdings can only be replaced by the highest-WAS eligible reserve candidate in the active 60/90 Watchlist.</p>
+        </div>
+        <div class="card" style="border-top:3px solid var(--amber);">
+          <h4>20% Cap &amp; Governance Gate</h4>
+          <p>Maximum 20% portfolio weight per cyclical sector; immediate exit flag on speculative dilution, unrelated pivots, or pledge spikes.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TAB 4: WAS MATH -->
+  <section id="pane-scores" class="hidden">
+    <div class="panel">
+      <h3>Inside the V3 Dynamic WAS Engine (25% Anchor / 75% Live-Responsive)</h3>
+      <p>Designed to avoid the "55% Static Score Trap" where quarterly anchors freeze scores for months—75% of V3 WAS responds cleanly every week and day while 25% anchors structural quality:</p>
+      <table>
+        <thead>
+          <tr><th>Pillar</th><th>Max Weight</th><th>Update Cadence</th><th>How It Is Computed</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>1. Structural Quality Anchor</strong></td><td class="mono"><strong>25 pts</strong></td><td>Quarterly</td><td>Track-adjusted RoCE/RoA, CFO/EBITDA &ge; 0.60, low leverage, and promoter pledge check.</td></tr>
+          <tr><td><strong>2. Decaying Catalyst &amp; Live Upside</strong></td><td class="mono"><strong>25 pts</strong></td><td>Weekly + Daily Queue</td><td>Live analyst upside <code>(Target - CMP_t)/CMP_t</code> plus accumulated ledger catalysts decaying <code>1.0x → 0.5x → 0.25x</code> over 3 weeks.</td></tr>
+          <tr><td><strong>3. Live Macro / Commodity Spreads</strong></td><td class="mono"><strong>15 pts</strong></td><td>Daily Bars (Mon–Fri)</td><td>Deterministic thresholds on <code>GC=F</code> (Gold), <code>SI=F</code> (Silver), <code>BZ=F</code> (Brent), <code>USDINR=X</code>, <code>^INDIAVIX</code>, and <code>^NSEBANK</code>.</td></tr>
+          <tr><td><strong>4. Real-Time Valuation Margin</strong></td><td class="mono"><strong>10 pts</strong></td><td>Daily EOD <code>CMP_t</code></td><td>Recomputes dynamic <code>PEG_t</code> and <code>P/BV_t ÷ RoE</code> daily as <code>CMP_t</code> moves against frozen quarterly EPS &amp; BVPS—penalizing parabolic chase.</td></tr>
+          <tr><td><strong>5. Smooth 4W/8W RRG Trend</strong></td><td class="mono"><strong>25 pts</strong></td><td>Weekly Closes</td><td>Blends 4W &amp; 8W relative strength vs Nifty 50 (Leading, Improving, Weakening, Lagging) to stay ahead of institutional rotation without whipsaws.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="panel">
+      <h3>The 5 Universal Catalyst Impact Conversion Formulas</h3>
+      <div class="grid-2" style="margin-top:0.65rem;">
+        <div class="card">
+          <h4>B2B / EPC Orders &amp; Auto Manufacturing</h4>
+          <p><strong>1. B2B LoA Impact:</strong> <code>DeltaRev% = (LoA Value ex-GST / Tenure Yrs) / Base Revenue * 100</code> (Hurdle &ge; 1.5%).</p>
+          <p style="margin-top:0.4rem;"><strong>2. Auto / OEM Volume:</strong> <code>DeltaPAT% = (DeltaVol * ASP * EBITDA% * (1-Tax)) / Base PAT * 100</code>.</p>
+        </div>
+        <div class="card">
+          <h4>Banking Recoveries, FMCG &amp; Specialty Chemicals</h4>
+          <p><strong>3. 100%-Provided NCLT Recovery:</strong> <code>DeltaPAT% = Cash Recovery * (1-Tax) / Base PAT * 100</code>.</p>
+          <p style="margin-top:0.4rem;"><strong>4. RM Deflation:</strong> <code>Savings = DeltaBps * RM_Mix% * Sales / 10000</code>.</p>
+          <p style="margin-top:0.4rem;"><strong>5. HS-Code Chemical Export:</strong> <code>DeltaOpProfit = Volume(Kg) * DeltaPrice(Rs/Kg) * Margin / 1e7</code>.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TAB 5: VISUAL CHANGELOG -->
+  <section id="pane-log" class="hidden">
+    <div class="panel">
+      <h3>Visual Project Changelog (01-Oct-2026 &rarr; 06-Dec-2026)</h3>
+      <div class="cl-controls" style="margin-top:0.75rem;">
+        <input type="text" id="clSearch" placeholder="Search milestone, stock, metric, file..." oninput="renderChangelog()" style="min-width:250px;">
+        <select id="clPhase" onchange="renderChangelog()">
+          <option value="ALL">All Phases (10 Milestones)</option>
+          <option value="Screening & V2 Backtest">Screening &amp; V2 Backtest</option>
+          <option value="Web Apps & UI">Web Apps &amp; UI</option>
+          <option value="V3 Breakthrough">V3 Breakthrough</option>
+          <option value="Lossless Radar & Automation">Lossless Radar &amp; Automation</option>
+        </select>
+        <span id="clBadge" class="badge b-emerald">10 Milestones Shown</span>
+      </div>
+      <div class="timeline" id="tlContainer"></div>
+    </div>
+  </section>
+
+<script>
+const CHANGELOG = [{"id": "M1", "date": "01-Oct-2026", "phase": "Screening & V2 Backtest", "tag": "FOUNDATION", "color": "emerald", "title": "Milestone 1: 7-CSV Screening & 60:40 Portfolio v1.0 Construct", "summary": "Ingested 495 unique equities across 7 screener CSVs (RoCE > 15%, D/E < 0.5x, FII accumulation, 52W-high proximity) and built the \u20b910,00,000 60:40 Core (8 x \u20b975k) + Satellite (15 x \u20b926.67k) barbell alongside 60 Watchlist reserves.", "impact": "495 screened -> 23 active + 60 watchlist | Core Moats 60% / Satellite Growth 40%", "artifacts": ["Rajan-Equity-Portfolio-Framework.md"]}, {"id": "M2", "date": "01-Oct to 23-Nov-2026", "phase": "Screening & V2 Backtest", "tag": "EMPIRICAL BACKTEST", "color": "emerald", "title": "Milestone 2: 8-Week Empirical Backtest (W0\u2013W8) & -12% Stop Calibration", "summary": "Walked all 23 holdings + 60 watchlist candidates across 8 weeks. Exposed capital decay in 4 cyclicals (Fujiyama -26.5%, Modison -31.4%, Kennametal -16.1%, Emmvee -14.8%) and locked in the mandatory -12% Trailing Stop-Loss + Watchlist-Only Swap rules.", "impact": "Calibrated Active Return +13.19% vs -4.7% Max DD (cut drawdown in half) via Coforge, Krishana Phoschem & Fiem swaps", "artifacts": ["Weekly-Portfolio-Backtest-And-Score-Validation-Report.html", "Rajan-Fresh-Equity-Portfolio-Construct-And-Framework-Calibrations.html"]}, {"id": "M3", "date": "24-Nov-2026", "phase": "Screening & V2 Backtest", "tag": "VALUATION & ENTRY", "color": "sky", "title": "Milestone 3: Post-Q2 Earnings Concall Audit & 70:30 Staggered GTT Plan", "summary": "Synthesized Q2 broker consensus targets (Nuvama, Antique, Motilal Oswal, ICICI Direct), operational headwinds, PEG ratios, and technical support zones across all 23 V2 stocks into a 70% CMP / 30% staggered GTT buy plan.", "impact": "V2 Base Locked @ 24-Nov-2026 | \u20b97L Tranche-1 Day-1 CMP + \u20b93L Tranche-2 Dip GTTs", "artifacts": ["Post-Q2-Analyst-Consensus-Valuation-And-Entry-Strategy.html", "learning.md", "timeline.md"]}, {"id": "M4", "date": "24-Nov-2026", "phase": "Web Apps & UI", "tag": "WEB COCKPIT V2", "color": "sky", "title": "Milestone 4: Institutional Dark-Luxury Web Cockpit Deployed to GitHub Pages", "summary": "Built the full-width 100% viewport V2 web cockpit at /portfolio/ with live quotes, 8-tab 4x2 navigation, interactive Stock Dossier Drawer, backtest charts, and EquityOS RRG Graph linkage after stripping bulky banners and moving tickers per user feedback.", "impact": "Live URL: ag-equity-os/portfolio/ | <90px Executive Cockpit | 2-Line 4x2 Tab Grid", "artifacts": ["build_fullwidth_portfolio_app.py", "portfolio/index.html", "portfolio/data/live_quotes.json"]}, {"id": "M5", "date": "25-Nov-2026", "phase": "V3 Breakthrough", "tag": "MULTI-ENGINE TELEMETRY", "color": "amber", "title": "Milestone 5: Non-Order-Book Catalyst Playbook & RoCE/D:E Paradox Discovery", "summary": "Solved why B2B order-book trackers miss >55% of Indian market cap (BFSI, Insurance, Pharma, Consumer) and mapped sector-native telemetry calendars (1st Auto sales, 1st-3rd Ports, 1st-5th Bank pre-Q, 7th IRDAI, 14th-15th Commerce trade + 8-digit HS codes) plus 5 quantitative impact formulas.", "impact": "Mapped 5 Universal PAT/Margin Conversion Formulas across Banks, Auto, Chemicals, FMCG & EPC", "artifacts": ["LLM-Daily-Catalyst-Tracker-Prompt-And-Instructions.md", "Catalyst-Impact-Analysis-And-Scoring-Playbook.md"]}, {"id": "M6", "date": "05-Dec-2026", "phase": "Web Apps & UI", "tag": "LIVE SWAP W9-W10", "color": "emerald", "title": "Milestone 6: W9 & W10 Live Audit + First Live Rebalancing Swap (META.BO -> SHAILY.NS)", "summary": "Audited W9 (+1.23%) and W10 (+3.49%, +2.11% Alpha vs Nifty). String Metaverse breached -13.03% trailing drawdown while proposing a 25x capital hike & unrelated pivot -> executed mandatory exit @ \u20b98.68 and promoted #1 Watchlist pick Shaily Engineering @ \u20b93,442.30 (GLP-1 launch).", "impact": "V2 NAV \u20b910,37,614 (+3.76%) | Live Equity Curve & All 60 Watchlist Matrices Updated (Latest -> W0)", "artifacts": ["weekly_was_engine_v2.py", "w9_w10_calibrated_audit.json"]}, {"id": "M7", "date": "06-Dec-2026", "phase": "V3 Breakthrough", "tag": "NIFTY 500 AUDIT", "color": "amber", "title": "Milestone 7: Top-100 Nifty 500 Blindspot Audit, 5-Scenario Backtest & Dynamic 25/75 WAS", "summary": "Found 79 of Nov 2026's Top 100 Nifty 500 gainers were blocked upstream (22 Financial Services by RoCE/D:E paradox, 9 Realty by IND-AS 115 lumpiness, 13 cut by PE > 50 + Top-40 cap). Scenario 5 (3-Track Funnel + BFSI Sleeve + Smooth 4W-RS) beat Nifty (+14.79% vs +14.61%, Sharpe 3.77). Confirmed Asymmetric Daily/Weekly Policy & Dynamic 25/25/15/10/25 WAS.", "impact": "V3 Framework Master Plan Approved | Solved Dynamic Real-Time Valuation & Static Anchor Problem", "artifacts": ["Framework-v3-Scenario-Analysis-And-Master-Plan.md", "audit_top100_nov2026.py", "simulate_scenarios_v3.py"]}, {"id": "M8", "date": "06-Dec-2026", "phase": "V3 Breakthrough", "tag": "21-NOV ZERO LOOKAHEAD", "color": "sky", "title": "Milestone 8: Strict 21-Nov-2026 V3 Construct (25 Stocks + 90 WL) & 2-Week Forward Test", "summary": "Constructed the 3-Track V3 portfolio (10 Core incl. MAHABANK, ICICIBANK, HDFCBANK + 15 Satellite + 90 Watchlist) strictly on <= 20-Nov prices with zero lookahead, then walked forward across 23-Nov to 04-Dec (absorbing 01-Dec Auto/Port prints and 04-Dec surprise +50 bps RBI repo hike).", "impact": "V3 Out-of-Sample NAV \u20b910,14,444 (+1.44%) vs Nifty -0.39% = +1.84% Alpha | MaxDD -1.11% | 0 Stops Hit", "artifacts": ["score_model_v3.py", "run_21nov_v3_experiment.py", "Mandatory-Daily-And-Weekly-Trigger-Checklist.md", "Portfolio-Construct-21Nov-2Week-Validation-Report.md"]}, {"id": "M9", "date": "06-Dec-2026", "phase": "Web Apps & UI", "tag": "DUAL TRACK LIVE", "color": "sky", "title": "Milestone 9: Simultaneous Dual V2 + V3 Forward Engines & Dedicated /portfolio-v3/ Web App", "summary": "Refactored weekly & daily runners to evaluate V2 (23+60WL) and V3 (25+90WL) independently in parallel, built the mirrored /portfolio-v3/ web cockpit preserving identical layout invariants, and linked V2 & V3 mutual switchers across the EquityOS hub and topbars.", "impact": "2 Parallel Forward Portfolios Live on GitHub Pages (ag-equity-os/portfolio/ & /portfolio-v3/)", "artifacts": ["build_v3_portfolio_app.py", "weekly_was_engine.py", "sync_live_quotes.py", "portfolio-v3/index.html"]}, {"id": "M10", "date": "06-Dec-2026", "phase": "Lossless Radar & Automation", "tag": "OS AUTOMATION + AUDIT", "color": "emerald", "title": "Milestone 10: Lossless Catalyst Ledger JSON, Searchable Score Audit HTML & Windows Task Scheduler", "summary": "Eliminated Saturday LLM recency bias & multi-trigger collapse by capturing every Mon-Fri macro/commodity bar (Gold, Silver, Brent, USD/INR, VIX, Nifty Bank), equity shock, and RSS headline into SHA-1 deduplicated catalyst_ledger.json (59 events) + searchable Catalyst-And-Trigger-Audit-Log.html, automated via PowerShell & Windows Task Scheduler with live GitHub Pages auto-push.", "impact": "LastTaskResult = 0 Verified Live | 100% Zero-Touch Mon-Fri 18:30 & Sat 18:00 Execution + Auto-Push", "artifacts": ["catalyst_ledger_engine.py", "build_catalyst_audit_html.py", "run_daily_radar_and_publish.ps1", "run_weekly_audit_and_publish.ps1", "build_project_docs_html.py"]}];
+
+function showTab(name) {
+  ['guide','auto','rules','scores','log'].forEach(t => {
+    document.getElementById('pane-' + t).classList.toggle('hidden', t !== name);
+    document.getElementById('tb-' + t).classList.toggle('active', t === name);
+  });
+}
+
+function renderChangelog() {
+  const q = (document.getElementById('clSearch').value || '').toLowerCase().trim();
+  const phase = document.getElementById('clPhase').value;
+  const rows = CHANGELOG.filter(item => {
+    if (phase !== 'ALL' && item.phase !== phase) return false;
+    if (q) {
+      const hay = (item.title + ' ' + item.summary + ' ' + item.impact + ' ' + item.phase + ' ' + item.artifacts.join(' ')).toLowerCase();
+      if (!hay.includes(q)) return false;
+    }
+    return true;
+  });
+  document.getElementById('clBadge').textContent = `${rows.length} Milestones Shown`;
+  document.getElementById('tlContainer').innerHTML = rows.slice().reverse().map(item => {
+    const artPills = item.artifacts.map(a => `<code>${a}</code>`).join(' ');
+    return `<div class="tl-item">
+      <div class="tl-dot ${item.color}"></div>
+      <div class="tl-top">
+        <div><span class="badge b-${item.color}">${item.tag}</span> <span class="badge b-sky">${item.phase}</span></div>
+        <span class="mono" style="font-size:0.74rem; color:var(--muted);">${item.date}</span>
+      </div>
+      <div class="tl-title">${item.title}</div>
+      <p style="font-size:0.81rem; color:#cbd5e1;">${item.summary}</p>
+      <div class="tl-impact"><strong>Key Impact:</strong> ${item.impact}</div>
+      <div style="margin-top:0.55rem; font-size:0.74rem; color:var(--muted);">Files / Artifacts: ${artPills}</div>
+    </div>`;
+  }).join('');
+}
+
+renderChangelog();
+</script>
+</body>
+</html>
