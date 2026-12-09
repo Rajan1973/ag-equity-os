@@ -1,5 +1,5 @@
 {
-  "generated_at_ist": "2026-12-09 18:30:47 IST",
+  "generated_at_ist": "2026-12-09 18:31:45 IST",
   "ledger_policy": "Append-Only Mon-Fri Lossless Ingestion + Time Decay (1.0x W0 / 0.5x W-1 / 0.25x W-2)",
   "summary": {
     "total_events": 76,
@@ -183,7 +183,7 @@
       "linked_events": [
         {
           "date": "2026-12-09",
-          "headline": "Brent Crude Oil moved -2.46% on 2026-12-09 (closed 88.52)",
+          "headline": "Brent Crude Oil moved -2.48% on 2026-12-09 (closed 88.50)",
           "impact": "TAILWIND (+)",
           "delta": 1.5,
           "category": "Macro / Commodity"
@@ -923,7 +923,7 @@
       "linked_events": [
         {
           "date": "2026-12-09",
-          "headline": "Brent Crude Oil moved -2.46% on 2026-12-09 (closed 88.52)",
+          "headline": "Brent Crude Oil moved -2.48% on 2026-12-09 (closed 88.50)",
           "impact": "TAILWIND (+)",
           "delta": 1.5,
           "category": "Macro / Commodity"
@@ -1340,7 +1340,7 @@
       "linked_events": [
         {
           "date": "2026-12-09",
-          "headline": "Brent Crude Oil moved -2.46% on 2026-12-09 (closed 88.52)",
+          "headline": "Brent Crude Oil moved -2.48% on 2026-12-09 (closed 88.50)",
           "impact": "TAILWIND (+)",
           "delta": 1.5,
           "category": "Macro / Commodity"
@@ -1407,7 +1407,7 @@
       "linked_events": [
         {
           "date": "2026-12-09",
-          "headline": "Brent Crude Oil moved -2.46% on 2026-12-09 (closed 88.52)",
+          "headline": "Brent Crude Oil moved -2.48% on 2026-12-09 (closed 88.50)",
           "impact": "TAILWIND (+)",
           "delta": 1.5,
           "category": "Macro / Commodity"
@@ -1821,7 +1821,7 @@
       "linked_events": [
         {
           "date": "2026-12-09",
-          "headline": "Brent Crude Oil moved -2.46% on 2026-12-09 (closed 88.52)",
+          "headline": "Brent Crude Oil moved -2.48% on 2026-12-09 (closed 88.50)",
           "impact": "TAILWIND (+)",
           "delta": 1.5,
           "category": "Macro / Commodity"
@@ -2344,10 +2344,10 @@
         "Solar Industries"
       ],
       "trigger_rule": "Brent Crude Oil 1D Move >= 1.75%",
-      "metric_value": "-2.46% (90.75 \u2192 88.52)",
+      "metric_value": "-2.48% (90.75 \u2192 88.50)",
       "impact_direction": "TAILWIND (+)",
       "score_delta_est": 1.5,
-      "headline": "Brent Crude Oil moved -2.46% on 2026-12-09 (closed 88.52)",
+      "headline": "Brent Crude Oil moved -2.48% on 2026-12-09 (closed 88.50)",
       "details": "Lower crude eases feedstock, logistics, and chemical margin spreads.",
       "source": "Yahoo Finance Daily OHLC Bar"
     },
