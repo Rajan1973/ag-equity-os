@@ -57,7 +57,7 @@ Every trading day after market close (`18:30 IST`), `daily_incident_radar.py` + 
 
 ---
 
-## PART 2: MANDATORY WEEKLY CHECKLIST (SATURDAYS @ 18:00 IST — `weekly_was_engine.py`)
+## PART 2: MANDATORY WEEKLY CHECKLIST (SATURDAYS @ 11:00 IST — `weekly_was_engine.py`)
 
 Every Saturday post-market, **BEFORE** generating `WAS_Weekly_Brief_YYYY-MM-DD.md` and pushing to GitHub Pages, the engine MUST execute these **7 mandatory weekly checks**:
 
