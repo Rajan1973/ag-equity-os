@@ -1,13 +1,13 @@
 {
-  "generated_at_ist": "2026-12-10 18:31:48 IST",
+  "generated_at_ist": "2026-12-11 18:30:44 IST",
   "ledger_policy": "Append-Only Mon-Fri Lossless Ingestion + Time Decay (1.0x W0 / 0.5x W-1 / 0.25x W-2)",
   "summary": {
-    "total_events": 77,
-    "macro_commodity_events": 24,
-    "price_volume_events": 48,
+    "total_events": 82,
+    "macro_commodity_events": 27,
+    "price_volume_events": 50,
     "governance_stop_events": 5,
-    "tailwind_count": 51,
-    "headwind_count": 26,
+    "tailwind_count": 52,
+    "headwind_count": 30,
     "weeks_covered": [
       "2026-W50 (07 Dec\u201311 Dec)",
       "2026-W49 (30 Nov\u201304 Dec)",
@@ -24,18 +24,18 @@
       "name": "International Gemological Instit",
       "sector": "Luxury / Certification",
       "entry_price": 431.1,
-      "cmp": 462.7,
-      "ret_pct": 7.33,
-      "wk_chg_pct": -7.49,
+      "cmp": 474.6,
+      "ret_pct": 10.09,
+      "wk_chg_pct": -5.11,
       "prev_was": 74.6,
       "curr_was": 81.8,
       "was_delta": 7.2,
       "pillar_breakdown": {
         "Quality_Anchor": 29.3,
         "Catalyst_Net_Pts": 5.0,
-        "Momentum_RRG": 11.1
+        "Momentum_RRG": 11.5
       },
-      "reason_summary": "Price +7.3% vs entry | Momentum 11.1/15 | Net Ledger Catalyst +5.0 pts (3 triggers)",
+      "reason_summary": "Price +10.1% vs entry | Momentum 11.5/15 | Net Ledger Catalyst +5.0 pts (3 triggers)",
       "linked_events": [
         {
           "date": "2026-12-10",
@@ -67,18 +67,18 @@
       "name": "BSE",
       "sector": "Financial Exchange",
       "entry_price": 3757.0,
-      "cmp": 4039.0,
-      "ret_pct": 7.51,
-      "wk_chg_pct": -0.97,
+      "cmp": 4085.0,
+      "ret_pct": 8.73,
+      "wk_chg_pct": -0.88,
       "prev_was": 73.9,
       "curr_was": 75.5,
       "was_delta": 1.6,
       "pillar_breakdown": {
         "Quality_Anchor": 26.4,
         "Catalyst_Net_Pts": 1.6,
-        "Momentum_RRG": 11.1
+        "Momentum_RRG": 11.3
       },
-      "reason_summary": "Price +7.5% vs entry | Momentum 11.1/15 | Net Ledger Catalyst +1.6 pts (1 triggers)",
+      "reason_summary": "Price +8.7% vs entry | Momentum 11.3/15 | Net Ledger Catalyst +1.6 pts (1 triggers)",
       "linked_events": [
         {
           "date": "2026-11-26",
@@ -96,18 +96,18 @@
       "name": "Billionbrains (Groww)",
       "sector": "Fintech / Wealth",
       "entry_price": 216.5,
-      "cmp": 234.09,
-      "ret_pct": 8.12,
-      "wk_chg_pct": 1.97,
+      "cmp": 236.11,
+      "ret_pct": 9.06,
+      "wk_chg_pct": -2.07,
       "prev_was": 72.4,
       "curr_was": 76.1,
       "was_delta": 3.7,
       "pillar_breakdown": {
         "Quality_Anchor": 26.8,
         "Catalyst_Net_Pts": 2.8,
-        "Momentum_RRG": 11.2
+        "Momentum_RRG": 11.4
       },
-      "reason_summary": "Price +8.1% vs entry | Momentum 11.2/15 | Net Ledger Catalyst +2.8 pts (1 triggers)",
+      "reason_summary": "Price +9.1% vs entry | Momentum 11.4/15 | Net Ledger Catalyst +2.8 pts (1 triggers)",
       "linked_events": [
         {
           "date": "2026-12-04",
@@ -125,18 +125,18 @@
       "name": "Bajaj Auto",
       "sector": "Auto / 2W & EV",
       "entry_price": 10643.0,
-      "cmp": 10225.0,
-      "ret_pct": -3.93,
-      "wk_chg_pct": 0.54,
+      "cmp": 10450.0,
+      "ret_pct": -1.81,
+      "wk_chg_pct": 4.22,
       "prev_was": 73.2,
       "curr_was": 70.4,
       "was_delta": -2.8,
       "pillar_breakdown": {
         "Quality_Anchor": 30.3,
         "Catalyst_Net_Pts": -2.5,
-        "Momentum_RRG": 9.4
+        "Momentum_RRG": 9.7
       },
-      "reason_summary": "Price -3.9% vs entry | Momentum 9.4/15 | Net Ledger Catalyst -2.5 pts (1 triggers)",
+      "reason_summary": "Price -1.8% vs entry | Momentum 9.7/15 | Net Ledger Catalyst -2.5 pts (1 triggers)",
       "linked_events": [
         {
           "date": "2026-12-01",
@@ -154,19 +154,27 @@
       "name": "GE Vernova T&D",
       "sector": "Power T&D",
       "entry_price": 4195.0,
-      "cmp": 4330.9,
-      "ret_pct": 3.24,
-      "wk_chg_pct": -1.46,
+      "cmp": 4156.0,
+      "ret_pct": -0.93,
+      "wk_chg_pct": -2.62,
       "prev_was": 75.5,
       "curr_was": 75.2,
       "was_delta": -0.3,
       "pillar_breakdown": {
         "Quality_Anchor": 28.4,
-        "Catalyst_Net_Pts": 0,
-        "Momentum_RRG": 10.5
+        "Catalyst_Net_Pts": -2.4,
+        "Momentum_RRG": 9.9
       },
-      "reason_summary": "Price +3.2% vs entry | Momentum 10.5/15 | Net Ledger Catalyst +0.0 pts (0 triggers)",
-      "linked_events": []
+      "reason_summary": "Price -0.9% vs entry | Momentum 9.9/15 | Net Ledger Catalyst -2.4 pts (1 triggers)",
+      "linked_events": [
+        {
+          "date": "2026-12-11",
+          "headline": "GE Vernova T&D fell -4.04% on 2026-12-11 to \u20b94156.00",
+          "impact": "HEADWIND (-)",
+          "delta": -2.4,
+          "category": "Price / Volume Shock"
+        }
+      ]
     },
     {
       "portfolio": "V2",
@@ -175,19 +183,26 @@
       "name": "Krishana Phosch.",
       "sector": "Agri Chemicals",
       "entry_price": 241.3,
-      "cmp": 249.72,
-      "ret_pct": 3.49,
-      "wk_chg_pct": 2.02,
+      "cmp": 248.28,
+      "ret_pct": 2.89,
+      "wk_chg_pct": 1.67,
       "prev_was": 73.5,
       "curr_was": 71.5,
       "was_delta": -2.0,
       "pillar_breakdown": {
         "Quality_Anchor": 28.4,
-        "Catalyst_Net_Pts": 0.6,
-        "Momentum_RRG": 10.5
+        "Catalyst_Net_Pts": 2.1,
+        "Momentum_RRG": 10.4
       },
-      "reason_summary": "Price +3.5% vs entry | Momentum 10.5/15 | Net Ledger Catalyst +0.6 pts (6 triggers)",
+      "reason_summary": "Price +2.9% vs entry | Momentum 10.4/15 | Net Ledger Catalyst +2.1 pts (7 triggers)",
       "linked_events": [
+        {
+          "date": "2026-12-11",
+          "headline": "Brent Crude Oil moved -7.13% on 2026-12-11 (closed 83.75)",
+          "impact": "TAILWIND (+)",
+          "delta": 1.5,
+          "category": "Macro / Commodity"
+        },
         {
           "date": "2026-12-09",
           "headline": "Brent Crude Oil moved -2.48% on 2026-12-09 (closed 88.50)",
@@ -239,18 +254,18 @@
       "name": "Fiem Industries",
       "sector": "Auto Ancillary",
       "entry_price": 2084.3,
-      "cmp": 2135.1,
-      "ret_pct": 2.44,
-      "wk_chg_pct": 4.56,
+      "cmp": 2107.2,
+      "ret_pct": 1.1,
+      "wk_chg_pct": 3.06,
       "prev_was": 70.6,
       "curr_was": 70.5,
       "was_delta": -0.1,
       "pillar_breakdown": {
         "Quality_Anchor": 28.5,
         "Catalyst_Net_Pts": -2.5,
-        "Momentum_RRG": 10.4
+        "Momentum_RRG": 10.2
       },
-      "reason_summary": "Price +2.4% vs entry | Momentum 10.4/15 | Net Ledger Catalyst -2.5 pts (1 triggers)",
+      "reason_summary": "Price +1.1% vs entry | Momentum 10.2/15 | Net Ledger Catalyst -2.5 pts (1 triggers)",
       "linked_events": [
         {
           "date": "2026-12-01",
@@ -268,18 +283,18 @@
       "name": "T R I L",
       "sector": "Power Infra",
       "entry_price": 289.45,
-      "cmp": 292.65,
-      "ret_pct": 1.11,
-      "wk_chg_pct": -3.34,
+      "cmp": 289.9,
+      "ret_pct": 0.16,
+      "wk_chg_pct": -3.01,
       "prev_was": 72.7,
       "curr_was": 74.5,
       "was_delta": 1.8,
       "pillar_breakdown": {
         "Quality_Anchor": 28.9,
         "Catalyst_Net_Pts": 0,
-        "Momentum_RRG": 10.2
+        "Momentum_RRG": 10.0
       },
-      "reason_summary": "Price +1.1% vs entry | Momentum 10.2/15 | Net Ledger Catalyst +0.0 pts (0 triggers)",
+      "reason_summary": "Price +0.2% vs entry | Momentum 10.0/15 | Net Ledger Catalyst +0.0 pts (0 triggers)",
       "linked_events": []
     },
     {
@@ -289,19 +304,26 @@
       "name": "Kalyan Jewellers",
       "sector": "Consumer Retail",
       "entry_price": 652.9,
-      "cmp": 710.6,
-      "ret_pct": 8.84,
-      "wk_chg_pct": 2.99,
+      "cmp": 689.4,
+      "ret_pct": 5.59,
+      "wk_chg_pct": 1.76,
       "prev_was": 69.5,
       "curr_was": 70.4,
       "was_delta": 0.9,
       "pillar_breakdown": {
         "Quality_Anchor": 26.1,
-        "Catalyst_Net_Pts": 6.0,
-        "Momentum_RRG": 11.3
+        "Catalyst_Net_Pts": 4.8,
+        "Momentum_RRG": 10.8
       },
-      "reason_summary": "Price +8.8% vs entry | Momentum 11.3/15 | Net Ledger Catalyst +6.0 pts (5 triggers)",
+      "reason_summary": "Price +5.6% vs entry | Momentum 10.8/15 | Net Ledger Catalyst +4.8 pts (6 triggers)",
       "linked_events": [
+        {
+          "date": "2026-12-10",
+          "headline": "COMEX Gold Futures moved -1.47% on 2026-12-10 (closed 3745.80)",
+          "impact": "HEADWIND (-)",
+          "delta": -1.2,
+          "category": "Macro / Commodity"
+        },
         {
           "date": "2026-12-03",
           "headline": "COMEX Gold Futures moved +2.48% on 2026-12-03 (closed 3770.90)",
@@ -346,18 +368,18 @@
       "name": "Coforge",
       "sector": "IT Services",
       "entry_price": 2142.3,
-      "cmp": 2235.0,
-      "ret_pct": 4.33,
-      "wk_chg_pct": 8.23,
+      "cmp": 2269.0,
+      "ret_pct": 5.91,
+      "wk_chg_pct": 6.93,
       "prev_was": 67.5,
       "curr_was": 69.3,
       "was_delta": 1.8,
       "pillar_breakdown": {
         "Quality_Anchor": 25.8,
         "Catalyst_Net_Pts": 4.2,
-        "Momentum_RRG": 10.6
+        "Momentum_RRG": 10.9
       },
-      "reason_summary": "Price +4.3% vs entry | Momentum 10.6/15 | Net Ledger Catalyst +4.2 pts (9 triggers)",
+      "reason_summary": "Price +5.9% vs entry | Momentum 10.9/15 | Net Ledger Catalyst +4.2 pts (9 triggers)",
       "linked_events": [
         {
           "date": "2026-12-07",
@@ -424,9 +446,9 @@
       "name": "TVS Holdings",
       "sector": "Auto Holding",
       "entry_price": 13367.0,
-      "cmp": 12215.0,
-      "ret_pct": -8.62,
-      "wk_chg_pct": -3.73,
+      "cmp": 12252.0,
+      "ret_pct": -8.34,
+      "wk_chg_pct": -2.92,
       "prev_was": 72.0,
       "curr_was": 69.9,
       "was_delta": -2.1,
@@ -435,7 +457,7 @@
         "Catalyst_Net_Pts": -2.5,
         "Momentum_RRG": 8.7
       },
-      "reason_summary": "Price -8.6% vs entry | Momentum 8.7/15 | Net Ledger Catalyst -2.5 pts (1 triggers)",
+      "reason_summary": "Price -8.3% vs entry | Momentum 8.7/15 | Net Ledger Catalyst -2.5 pts (1 triggers)",
       "linked_events": [
         {
           "date": "2026-12-01",
@@ -453,18 +475,18 @@
       "name": "Knack Packaging",
       "sector": "Manufacturing",
       "entry_price": 206.3,
-      "cmp": 196.88,
-      "ret_pct": -4.57,
-      "wk_chg_pct": -1.11,
+      "cmp": 194.77,
+      "ret_pct": -5.59,
+      "wk_chg_pct": -0.44,
       "prev_was": 68.5,
       "curr_was": 66.9,
       "was_delta": -1.6,
       "pillar_breakdown": {
         "Quality_Anchor": 25.8,
         "Catalyst_Net_Pts": 0,
-        "Momentum_RRG": 9.3
+        "Momentum_RRG": 9.2
       },
-      "reason_summary": "Price -4.6% vs entry | Momentum 9.3/15 | Net Ledger Catalyst +0.0 pts (0 triggers)",
+      "reason_summary": "Price -5.6% vs entry | Momentum 9.2/15 | Net Ledger Catalyst +0.0 pts (0 triggers)",
       "linked_events": []
     },
     {
@@ -474,18 +496,18 @@
       "name": "Shaily Engineering",
       "sector": "Healthcare / Precision Mfg",
       "entry_price": 3442.3,
-      "cmp": 3585.6,
-      "ret_pct": 4.16,
-      "wk_chg_pct": 3.71,
+      "cmp": 3525.8,
+      "ret_pct": 2.43,
+      "wk_chg_pct": 2.43,
       "prev_was": 65.7,
       "curr_was": 76.5,
       "was_delta": 10.8,
       "pillar_breakdown": {
         "Quality_Anchor": 26.3,
         "Catalyst_Net_Pts": 8.0,
-        "Momentum_RRG": 10.6
+        "Momentum_RRG": 10.4
       },
-      "reason_summary": "Price +4.2% vs entry | Momentum 10.6/15 | Net Ledger Catalyst +8.0 pts (10 triggers)",
+      "reason_summary": "Price +2.4% vs entry | Momentum 10.4/15 | Net Ledger Catalyst +8.0 pts (10 triggers)",
       "linked_events": [
         {
           "date": "2026-12-07",
@@ -552,18 +574,18 @@
       "name": "Lodha Developers",
       "sector": "Real Estate",
       "entry_price": 1219.0,
-      "cmp": 1173.9,
-      "ret_pct": -3.7,
-      "wk_chg_pct": -5.71,
+      "cmp": 1205.7,
+      "ret_pct": -1.09,
+      "wk_chg_pct": -3.08,
       "prev_was": 69.8,
       "curr_was": 68.8,
       "was_delta": -1.0,
       "pillar_breakdown": {
         "Quality_Anchor": 25.7,
         "Catalyst_Net_Pts": -0.6,
-        "Momentum_RRG": 9.4
+        "Momentum_RRG": 9.8
       },
-      "reason_summary": "Price -3.7% vs entry | Momentum 9.4/15 | Net Ledger Catalyst -0.6 pts (2 triggers)",
+      "reason_summary": "Price -1.1% vs entry | Momentum 9.8/15 | Net Ledger Catalyst -0.6 pts (2 triggers)",
       "linked_events": [
         {
           "date": "2026-12-04",
@@ -588,18 +610,18 @@
       "name": "Dynacons Sys.",
       "sector": "IT Infra",
       "entry_price": 1029.2,
-      "cmp": 1224.8,
-      "ret_pct": 19.01,
-      "wk_chg_pct": 12.63,
+      "cmp": 1202.2,
+      "ret_pct": 16.81,
+      "wk_chg_pct": 6.3,
       "prev_was": 70.6,
       "curr_was": 77.5,
       "was_delta": 6.9,
       "pillar_breakdown": {
         "Quality_Anchor": 28.6,
         "Catalyst_Net_Pts": 8.0,
-        "Momentum_RRG": 12.9
+        "Momentum_RRG": 12.5
       },
-      "reason_summary": "Price +19.0% vs entry | Momentum 12.9/15 | Net Ledger Catalyst +8.0 pts (8 triggers)",
+      "reason_summary": "Price +16.8% vs entry | Momentum 12.5/15 | Net Ledger Catalyst +8.0 pts (8 triggers)",
       "linked_events": [
         {
           "date": "2026-12-09",
@@ -666,19 +688,26 @@
       "name": "Shringar House",
       "sector": "Retail Consumer",
       "entry_price": 232.6,
-      "cmp": 267.55,
-      "ret_pct": 15.03,
-      "wk_chg_pct": -2.87,
+      "cmp": 271.9,
+      "ret_pct": 16.9,
+      "wk_chg_pct": -5.21,
       "prev_was": 77.6,
       "curr_was": 81.1,
       "was_delta": 3.5,
       "pillar_breakdown": {
         "Quality_Anchor": 30.6,
-        "Catalyst_Net_Pts": -0.5,
-        "Momentum_RRG": 12.3
+        "Catalyst_Net_Pts": -1.7,
+        "Momentum_RRG": 12.5
       },
-      "reason_summary": "Price +15.0% vs entry | Momentum 12.3/15 | Net Ledger Catalyst -0.5 pts (6 triggers)",
+      "reason_summary": "Price +16.9% vs entry | Momentum 12.5/15 | Net Ledger Catalyst -1.7 pts (7 triggers)",
       "linked_events": [
+        {
+          "date": "2026-12-10",
+          "headline": "COMEX Gold Futures moved -1.47% on 2026-12-10 (closed 3745.80)",
+          "impact": "HEADWIND (-)",
+          "delta": -1.2,
+          "category": "Macro / Commodity"
+        },
         {
           "date": "2026-12-09",
           "headline": "Shringar House fell -7.20% on 2026-12-09 to \u20b9259.75",
@@ -730,18 +759,18 @@
       "name": "BLS Internat.",
       "sector": "Tech Visa Services",
       "entry_price": 220.4,
-      "cmp": 234.43,
-      "ret_pct": 6.37,
-      "wk_chg_pct": 2.35,
+      "cmp": 236.97,
+      "ret_pct": 7.52,
+      "wk_chg_pct": 1.61,
       "prev_was": 71.7,
       "curr_was": 75.1,
       "was_delta": 3.4,
       "pillar_breakdown": {
         "Quality_Anchor": 29.3,
         "Catalyst_Net_Pts": 2.0,
-        "Momentum_RRG": 11.0
+        "Momentum_RRG": 11.1
       },
-      "reason_summary": "Price +6.4% vs entry | Momentum 11.0/15 | Net Ledger Catalyst +2.0 pts (7 triggers)",
+      "reason_summary": "Price +7.5% vs entry | Momentum 11.1/15 | Net Ledger Catalyst +2.0 pts (7 triggers)",
       "linked_events": [
         {
           "date": "2026-12-07",
@@ -801,19 +830,33 @@
       "name": "Sky Gold & Diam.",
       "sector": "Jewellery B2B",
       "entry_price": 819.45,
-      "cmp": 921.85,
-      "ret_pct": 12.5,
-      "wk_chg_pct": -0.9,
+      "cmp": 886.8,
+      "ret_pct": 8.22,
+      "wk_chg_pct": -0.74,
       "prev_was": 75.7,
       "curr_was": 77.8,
       "was_delta": 2.1,
       "pillar_breakdown": {
         "Quality_Anchor": 30.8,
-        "Catalyst_Net_Pts": 3.4,
-        "Momentum_RRG": 11.9
+        "Catalyst_Net_Pts": -0.1,
+        "Momentum_RRG": 11.2
       },
-      "reason_summary": "Price +12.5% vs entry | Momentum 11.9/15 | Net Ledger Catalyst +3.4 pts (6 triggers)",
+      "reason_summary": "Price +8.2% vs entry | Momentum 11.2/15 | Net Ledger Catalyst -0.1 pts (8 triggers)",
       "linked_events": [
+        {
+          "date": "2026-12-11",
+          "headline": "Sky Gold & Diam. fell -3.80% on 2026-12-11 to \u20b9886.80",
+          "impact": "HEADWIND (-)",
+          "delta": -2.3,
+          "category": "Price / Volume Shock"
+        },
+        {
+          "date": "2026-12-10",
+          "headline": "COMEX Gold Futures moved -1.47% on 2026-12-10 (closed 3745.80)",
+          "impact": "HEADWIND (-)",
+          "delta": -1.2,
+          "category": "Macro / Commodity"
+        },
         {
           "date": "2026-12-04",
           "headline": "Sky Gold & Diam. fell -3.96% on 2026-12-04 to \u20b9893.45",
@@ -865,8 +908,8 @@
       "name": "V-Marc India",
       "sector": "Power Cables",
       "entry_price": 276.5,
-      "cmp": 209.25,
-      "ret_pct": -24.32,
+      "cmp": 212.45,
+      "ret_pct": -23.16,
       "wk_chg_pct": 0.0,
       "prev_was": 73.0,
       "curr_was": 72.5,
@@ -874,9 +917,9 @@
       "pillar_breakdown": {
         "Quality_Anchor": 29.0,
         "Catalyst_Net_Pts": 0,
-        "Momentum_RRG": 6.4
+        "Momentum_RRG": 6.5
       },
-      "reason_summary": "Price -24.3% vs entry | Momentum 6.4/15 | Net Ledger Catalyst +0.0 pts (0 triggers)",
+      "reason_summary": "Price -23.2% vs entry | Momentum 6.5/15 | Net Ledger Catalyst +0.0 pts (0 triggers)",
       "linked_events": []
     },
     {
@@ -886,18 +929,18 @@
       "name": "Monarch Networth",
       "sector": "Capital Markets",
       "entry_price": 335.5,
-      "cmp": 314.35,
-      "ret_pct": -6.3,
-      "wk_chg_pct": -4.53,
+      "cmp": 311.9,
+      "ret_pct": -7.03,
+      "wk_chg_pct": -6.32,
       "prev_was": 73.0,
       "curr_was": 72.8,
       "was_delta": -0.2,
       "pillar_breakdown": {
         "Quality_Anchor": 29.0,
         "Catalyst_Net_Pts": -2.3,
-        "Momentum_RRG": 9.1
+        "Momentum_RRG": 8.9
       },
-      "reason_summary": "Price -6.3% vs entry | Momentum 9.1/15 | Net Ledger Catalyst -2.3 pts (1 triggers)",
+      "reason_summary": "Price -7.0% vs entry | Momentum 8.9/15 | Net Ledger Catalyst -2.3 pts (1 triggers)",
       "linked_events": [
         {
           "date": "2026-12-08",
@@ -915,19 +958,26 @@
       "name": "Gokul Agro",
       "sector": "Agri Processing",
       "entry_price": 204.3,
-      "cmp": 200.84,
-      "ret_pct": -1.69,
-      "wk_chg_pct": -0.83,
+      "cmp": 198.79,
+      "ret_pct": -2.7,
+      "wk_chg_pct": -2.4,
       "prev_was": 72.4,
       "curr_was": 72.3,
       "was_delta": -0.1,
       "pillar_breakdown": {
         "Quality_Anchor": 29.4,
-        "Catalyst_Net_Pts": 3.0,
-        "Momentum_RRG": 9.7
+        "Catalyst_Net_Pts": 4.5,
+        "Momentum_RRG": 9.6
       },
-      "reason_summary": "Price -1.7% vs entry | Momentum 9.7/15 | Net Ledger Catalyst +3.0 pts (5 triggers)",
+      "reason_summary": "Price -2.7% vs entry | Momentum 9.6/15 | Net Ledger Catalyst +4.5 pts (6 triggers)",
       "linked_events": [
+        {
+          "date": "2026-12-11",
+          "headline": "Brent Crude Oil moved -7.13% on 2026-12-11 (closed 83.75)",
+          "impact": "TAILWIND (+)",
+          "delta": 1.5,
+          "category": "Macro / Commodity"
+        },
         {
           "date": "2026-12-09",
           "headline": "Brent Crude Oil moved -2.48% on 2026-12-09 (closed 88.50)",
@@ -972,18 +1022,18 @@
       "name": "Kernex Microsys.",
       "sector": "Railways",
       "entry_price": 1587.6,
-      "cmp": 1522.2,
-      "ret_pct": -4.12,
-      "wk_chg_pct": -1.48,
+      "cmp": 1532.2,
+      "ret_pct": -3.49,
+      "wk_chg_pct": -1.28,
       "prev_was": 73.7,
       "curr_was": 72.3,
       "was_delta": -1.4,
       "pillar_breakdown": {
         "Quality_Anchor": 30.4,
         "Catalyst_Net_Pts": 0,
-        "Momentum_RRG": 9.4
+        "Momentum_RRG": 9.5
       },
-      "reason_summary": "Price -4.1% vs entry | Momentum 9.4/15 | Net Ledger Catalyst +0.0 pts (0 triggers)",
+      "reason_summary": "Price -3.5% vs entry | Momentum 9.5/15 | Net Ledger Catalyst +0.0 pts (0 triggers)",
       "linked_events": []
     },
     {
@@ -993,19 +1043,26 @@
       "name": "Hindustan Zinc",
       "sector": "Silver & Metals",
       "entry_price": 528.95,
-      "cmp": 541.0,
-      "ret_pct": 2.28,
-      "wk_chg_pct": -1.02,
+      "cmp": 540.95,
+      "ret_pct": 2.27,
+      "wk_chg_pct": 0.53,
       "prev_was": 73.2,
       "curr_was": 71.9,
       "was_delta": -1.3,
       "pillar_breakdown": {
         "Quality_Anchor": 31.0,
-        "Catalyst_Net_Pts": 1.8,
+        "Catalyst_Net_Pts": 0.0,
         "Momentum_RRG": 10.3
       },
-      "reason_summary": "Price +2.3% vs entry | Momentum 10.3/15 | Net Ledger Catalyst +1.8 pts (5 triggers)",
+      "reason_summary": "Price +2.3% vs entry | Momentum 10.3/15 | Net Ledger Catalyst +0.0 pts (6 triggers)",
       "linked_events": [
+        {
+          "date": "2026-12-10",
+          "headline": "COMEX Silver Futures moved -3.44% on 2026-12-10 (closed 43.90)",
+          "impact": "HEADWIND (-)",
+          "delta": -1.8,
+          "category": "Macro / Commodity"
+        },
         {
           "date": "2026-12-07",
           "headline": "COMEX Silver Futures moved -2.30% on 2026-12-07 (closed 44.63)",
@@ -1051,9 +1108,9 @@
       "sector": "Financial Services",
       "track": "Track 2",
       "entry_price": 99.45,
-      "cmp": 105.44,
-      "ret_pct": 6.02,
-      "wk_chg_pct": 7.96,
+      "cmp": 107.16,
+      "ret_pct": 7.75,
+      "wk_chg_pct": 7.17,
       "prev_was": 75.7,
       "curr_was": 77.6,
       "was_delta": 1.9,
@@ -1118,9 +1175,9 @@
       "sector": "Financial Services",
       "track": "Track 2",
       "entry_price": 1640.0,
-      "cmp": 1660.0,
-      "ret_pct": 1.22,
-      "wk_chg_pct": 1.03,
+      "cmp": 1674.0,
+      "ret_pct": 2.07,
+      "wk_chg_pct": 0.66,
       "prev_was": 74.2,
       "curr_was": 75.2,
       "was_delta": 1.0,
@@ -1178,9 +1235,9 @@
       "sector": "Financial Services",
       "track": "Track 2",
       "entry_price": 846.0,
-      "cmp": 854.0,
-      "ret_pct": 0.95,
-      "wk_chg_pct": -0.93,
+      "cmp": 867.65,
+      "ret_pct": 2.56,
+      "wk_chg_pct": 0.64,
       "prev_was": 73.2,
       "curr_was": 72.4,
       "was_delta": -0.8,
@@ -1231,9 +1288,9 @@
       "sector": "Realty",
       "track": "Track 3",
       "entry_price": 859.4,
-      "cmp": 895.25,
-      "ret_pct": 4.17,
-      "wk_chg_pct": 4.24,
+      "cmp": 873.8,
+      "ret_pct": 1.68,
+      "wk_chg_pct": 0.72,
       "prev_was": 82.1,
       "curr_was": 81.3,
       "was_delta": -0.8,
@@ -1270,9 +1327,9 @@
       "sector": "Consumer Durables",
       "track": "Track 1",
       "entry_price": 638.7,
-      "cmp": 710.6,
-      "ret_pct": 11.26,
-      "wk_chg_pct": 2.99,
+      "cmp": 689.4,
+      "ret_pct": 7.94,
+      "wk_chg_pct": 1.76,
       "prev_was": 79.4,
       "curr_was": 78.6,
       "was_delta": -0.8,
@@ -1283,8 +1340,15 @@
         "Valuation_10": 9.1,
         "RRG_25": 19.0
       },
-      "reason_summary": "W1\u2192W2 \u0394 -0.8 | Cat=20.9/25 | RRG=19.0/25 (Weakening) | 5 Ledger Triggers",
+      "reason_summary": "W1\u2192W2 \u0394 -0.8 | Cat=20.9/25 | RRG=19.0/25 (Weakening) | 6 Ledger Triggers",
       "linked_events": [
+        {
+          "date": "2026-12-10",
+          "headline": "COMEX Gold Futures moved -1.47% on 2026-12-10 (closed 3745.80)",
+          "impact": "HEADWIND (-)",
+          "delta": -1.2,
+          "category": "Macro / Commodity"
+        },
         {
           "date": "2026-12-03",
           "headline": "COMEX Gold Futures moved +2.48% on 2026-12-03 (closed 3770.90)",
@@ -1330,9 +1394,9 @@
       "sector": "Automobile and Auto Components",
       "track": "Track 1",
       "entry_price": 1163.6,
-      "cmp": 1208.4,
-      "ret_pct": 3.85,
-      "wk_chg_pct": 3.25,
+      "cmp": 1222.1,
+      "ret_pct": 5.03,
+      "wk_chg_pct": 4.92,
       "prev_was": 72.5,
       "curr_was": 70.9,
       "was_delta": -1.6,
@@ -1343,8 +1407,15 @@
         "Valuation_10": 9.9,
         "RRG_25": 17.2
       },
-      "reason_summary": "W1\u2192W2 \u0394 -1.6 | Cat=18.5/25 | RRG=17.2/25 (Weakening) | 6 Ledger Triggers",
+      "reason_summary": "W1\u2192W2 \u0394 -1.6 | Cat=18.5/25 | RRG=17.2/25 (Weakening) | 7 Ledger Triggers",
       "linked_events": [
+        {
+          "date": "2026-12-11",
+          "headline": "Brent Crude Oil moved -7.13% on 2026-12-11 (closed 83.75)",
+          "impact": "TAILWIND (+)",
+          "delta": 1.5,
+          "category": "Macro / Commodity"
+        },
         {
           "date": "2026-12-09",
           "headline": "Brent Crude Oil moved -2.48% on 2026-12-09 (closed 88.50)",
@@ -1397,9 +1468,9 @@
       "sector": "Chemicals",
       "track": "Track 3",
       "entry_price": 1437.2,
-      "cmp": 1450.7,
-      "ret_pct": 0.94,
-      "wk_chg_pct": -4.1,
+      "cmp": 1459.8,
+      "ret_pct": 1.57,
+      "wk_chg_pct": -4.06,
       "prev_was": 74.2,
       "curr_was": 70.1,
       "was_delta": -4.1,
@@ -1410,8 +1481,15 @@
         "Valuation_10": 10.0,
         "RRG_25": 16.0
       },
-      "reason_summary": "W1\u2192W2 \u0394 -4.1 | Cat=19.4/25 | RRG=16.0/25 (Lagging) | 5 Ledger Triggers",
+      "reason_summary": "W1\u2192W2 \u0394 -4.1 | Cat=19.4/25 | RRG=16.0/25 (Lagging) | 6 Ledger Triggers",
       "linked_events": [
+        {
+          "date": "2026-12-11",
+          "headline": "Brent Crude Oil moved -7.13% on 2026-12-11 (closed 83.75)",
+          "impact": "TAILWIND (+)",
+          "delta": 1.5,
+          "category": "Macro / Commodity"
+        },
         {
           "date": "2026-12-09",
           "headline": "Brent Crude Oil moved -2.48% on 2026-12-09 (closed 88.50)",
@@ -1457,9 +1535,9 @@
       "sector": "Luxury Goods",
       "track": "Track 1",
       "entry_price": 874.9,
-      "cmp": 921.85,
-      "ret_pct": 5.37,
-      "wk_chg_pct": -0.9,
+      "cmp": 886.8,
+      "ret_pct": 1.36,
+      "wk_chg_pct": -0.74,
       "prev_was": 64.5,
       "curr_was": 70.9,
       "was_delta": 6.4,
@@ -1470,8 +1548,22 @@
         "Valuation_10": 9.7,
         "RRG_25": 11.0
       },
-      "reason_summary": "W1\u2192W2 \u0394 +6.4 | Cat=18.5/25 | RRG=11.0/25 (Improving) | 6 Ledger Triggers",
+      "reason_summary": "W1\u2192W2 \u0394 +6.4 | Cat=18.5/25 | RRG=11.0/25 (Improving) | 8 Ledger Triggers",
       "linked_events": [
+        {
+          "date": "2026-12-11",
+          "headline": "Sky Gold & Diam. fell -3.80% on 2026-12-11 to \u20b9886.80",
+          "impact": "HEADWIND (-)",
+          "delta": -2.3,
+          "category": "Price / Volume Shock"
+        },
+        {
+          "date": "2026-12-10",
+          "headline": "COMEX Gold Futures moved -1.47% on 2026-12-10 (closed 3745.80)",
+          "impact": "HEADWIND (-)",
+          "delta": -1.2,
+          "category": "Macro / Commodity"
+        },
         {
           "date": "2026-12-04",
           "headline": "Sky Gold & Diam. fell -3.96% on 2026-12-04 to \u20b9893.45",
@@ -1524,9 +1616,9 @@
       "sector": "Healthcare",
       "track": "Track 1",
       "entry_price": 3317.7,
-      "cmp": 3315.9,
-      "ret_pct": -0.05,
-      "wk_chg_pct": -1.04,
+      "cmp": 3306.1,
+      "ret_pct": -0.35,
+      "wk_chg_pct": 0.01,
       "prev_was": 69.1,
       "curr_was": 69.1,
       "was_delta": 0.0,
@@ -1598,9 +1690,9 @@
       "sector": "Capital Goods",
       "track": "Track 1",
       "entry_price": 1810.2,
-      "cmp": 1678.3,
-      "ret_pct": -7.29,
-      "wk_chg_pct": -1.59,
+      "cmp": 1639.1,
+      "ret_pct": -9.45,
+      "wk_chg_pct": -1.23,
       "prev_was": 69.4,
       "curr_was": 69.0,
       "was_delta": -0.4,
@@ -1630,9 +1722,9 @@
       "sector": "Electrical Equipment & Parts",
       "track": "Track 1",
       "entry_price": 1034.15,
-      "cmp": 982.9,
-      "ret_pct": -4.96,
-      "wk_chg_pct": -6.48,
+      "cmp": 964.2,
+      "ret_pct": -6.76,
+      "wk_chg_pct": -5.28,
       "prev_was": 77.5,
       "curr_was": 75.9,
       "was_delta": -1.6,
@@ -1654,9 +1746,9 @@
       "sector": "Auto Parts",
       "track": "Track 1",
       "entry_price": 2137.2,
-      "cmp": 2135.1,
-      "ret_pct": -0.1,
-      "wk_chg_pct": 4.56,
+      "cmp": 2107.2,
+      "ret_pct": -1.4,
+      "wk_chg_pct": 3.06,
       "prev_was": 70.9,
       "curr_was": 70.6,
       "was_delta": -0.3,
@@ -1686,9 +1778,9 @@
       "sector": "Financial Services",
       "track": "Track 2",
       "entry_price": 1446.0,
-      "cmp": 1424.0,
-      "ret_pct": -1.52,
-      "wk_chg_pct": 1.17,
+      "cmp": 1467.5,
+      "ret_pct": 1.49,
+      "wk_chg_pct": 1.7,
       "prev_was": 75.5,
       "curr_was": 71.1,
       "was_delta": -4.4,
@@ -1739,9 +1831,9 @@
       "sector": "Financial Services",
       "track": "Track 2",
       "entry_price": 162.91,
-      "cmp": 149.49,
-      "ret_pct": -8.24,
-      "wk_chg_pct": -1.16,
+      "cmp": 149.98,
+      "ret_pct": -7.94,
+      "wk_chg_pct": -0.77,
       "prev_was": 68.6,
       "curr_was": 68.2,
       "was_delta": -0.4,
@@ -1763,9 +1855,9 @@
       "sector": "Automobile and Auto Components",
       "track": "Track 1",
       "entry_price": 3545.0,
-      "cmp": 3406.0,
-      "ret_pct": -3.92,
-      "wk_chg_pct": 0.44,
+      "cmp": 3480.0,
+      "ret_pct": -1.83,
+      "wk_chg_pct": 2.81,
       "prev_was": 69.2,
       "curr_was": 69.6,
       "was_delta": 0.4,
@@ -1787,9 +1879,9 @@
       "sector": "Specialty Chemicals",
       "track": "Track 1",
       "entry_price": 1149.3,
-      "cmp": 1094.5,
-      "ret_pct": -4.77,
-      "wk_chg_pct": -0.71,
+      "cmp": 1113.7,
+      "ret_pct": -3.1,
+      "wk_chg_pct": 3.37,
       "prev_was": 70.1,
       "curr_was": 61.1,
       "was_delta": -9.0,
@@ -1811,9 +1903,9 @@
       "sector": "Chemicals",
       "track": "Track 1",
       "entry_price": 18710.0,
-      "cmp": 20105.0,
-      "ret_pct": 7.46,
-      "wk_chg_pct": -2.17,
+      "cmp": 20025.0,
+      "ret_pct": 7.03,
+      "wk_chg_pct": -0.07,
       "prev_was": 70.3,
       "curr_was": 70.5,
       "was_delta": 0.2,
@@ -1824,8 +1916,15 @@
         "Valuation_10": 8.5,
         "RRG_25": 12.7
       },
-      "reason_summary": "W1\u2192W2 \u0394 +0.2 | Cat=16.9/25 | RRG=12.7/25 (Improving) | 6 Ledger Triggers",
+      "reason_summary": "W1\u2192W2 \u0394 +0.2 | Cat=16.9/25 | RRG=12.7/25 (Improving) | 7 Ledger Triggers",
       "linked_events": [
+        {
+          "date": "2026-12-11",
+          "headline": "Brent Crude Oil moved -7.13% on 2026-12-11 (closed 83.75)",
+          "impact": "TAILWIND (+)",
+          "delta": 1.5,
+          "category": "Macro / Commodity"
+        },
         {
           "date": "2026-12-09",
           "headline": "Brent Crude Oil moved -2.48% on 2026-12-09 (closed 88.50)",
@@ -1878,9 +1977,9 @@
       "sector": "Capital Goods",
       "track": "Track 1",
       "entry_price": 2461.0,
-      "cmp": 2384.0,
-      "ret_pct": -3.13,
-      "wk_chg_pct": 1.16,
+      "cmp": 2379.3,
+      "ret_pct": -3.32,
+      "wk_chg_pct": 2.29,
       "prev_was": 64.4,
       "curr_was": 70.6,
       "was_delta": 6.2,
@@ -1910,9 +2009,9 @@
       "sector": "Luxury Goods",
       "track": "Track 1",
       "entry_price": 707.45,
-      "cmp": 709.35,
-      "ret_pct": 0.27,
-      "wk_chg_pct": -0.44,
+      "cmp": 705.8,
+      "ret_pct": -0.23,
+      "wk_chg_pct": -0.89,
       "prev_was": 70.6,
       "curr_was": 70.6,
       "was_delta": 0.0,
@@ -1923,8 +2022,15 @@
         "Valuation_10": 9.1,
         "RRG_25": 11.8
       },
-      "reason_summary": "W1\u2192W2 \u0394 +0.0 | Cat=17.4/25 | RRG=11.8/25 (Improving) | 4 Ledger Triggers",
+      "reason_summary": "W1\u2192W2 \u0394 +0.0 | Cat=17.4/25 | RRG=11.8/25 (Improving) | 5 Ledger Triggers",
       "linked_events": [
+        {
+          "date": "2026-12-10",
+          "headline": "COMEX Gold Futures moved -1.47% on 2026-12-10 (closed 3745.80)",
+          "impact": "HEADWIND (-)",
+          "delta": -1.2,
+          "category": "Macro / Commodity"
+        },
         {
           "date": "2026-12-03",
           "headline": "COMEX Gold Futures moved +2.48% on 2026-12-03 (closed 3770.90)",
@@ -1963,9 +2069,9 @@
       "sector": "Information Technology Services",
       "track": "Track 1",
       "entry_price": 1033.75,
-      "cmp": 1224.8,
-      "ret_pct": 18.48,
-      "wk_chg_pct": 12.63,
+      "cmp": 1202.2,
+      "ret_pct": 16.3,
+      "wk_chg_pct": 6.3,
       "prev_was": 62.6,
       "curr_was": 74.1,
       "was_delta": 11.5,
@@ -2044,9 +2150,9 @@
       "sector": "Packaged Foods",
       "track": "Track 1",
       "entry_price": 6978.0,
-      "cmp": 7193.0,
-      "ret_pct": 3.08,
-      "wk_chg_pct": -0.66,
+      "cmp": 7164.5,
+      "ret_pct": 2.67,
+      "wk_chg_pct": -2.02,
       "prev_was": 68.5,
       "curr_was": 66.9,
       "was_delta": -1.6,
@@ -2090,9 +2196,9 @@
       "sector": "Steel",
       "track": "Track 1",
       "entry_price": 159.01,
-      "cmp": 161.85,
-      "ret_pct": 1.79,
-      "wk_chg_pct": -6.87,
+      "cmp": 160.53,
+      "ret_pct": 0.96,
+      "wk_chg_pct": -3.83,
       "prev_was": 67.9,
       "curr_was": 66.1,
       "was_delta": -1.8,
@@ -2129,9 +2235,9 @@
       "sector": "Drug Manufacturers - Specialty & Generic",
       "track": "Track 1",
       "entry_price": 21.96,
-      "cmp": 27.26,
-      "ret_pct": 24.13,
-      "wk_chg_pct": 1.6,
+      "cmp": 27.51,
+      "ret_pct": 25.27,
+      "wk_chg_pct": -8.18,
       "prev_was": 73.8,
       "curr_was": 79.7,
       "was_delta": 5.9,
@@ -2210,9 +2316,9 @@
       "sector": "Chemicals",
       "track": "Track 1",
       "entry_price": 110.04,
-      "cmp": 111.25,
-      "ret_pct": 1.1,
-      "wk_chg_pct": 0.62,
+      "cmp": 110.41,
+      "ret_pct": 0.34,
+      "wk_chg_pct": 1.07,
       "prev_was": 66.5,
       "curr_was": 65.8,
       "was_delta": -0.7,
@@ -2234,9 +2340,9 @@
       "sector": "Packaging & Containers",
       "track": "Track 1",
       "entry_price": 199.64,
-      "cmp": 196.88,
-      "ret_pct": -1.38,
-      "wk_chg_pct": -1.11,
+      "cmp": 194.77,
+      "ret_pct": -2.44,
+      "wk_chg_pct": -0.44,
       "prev_was": 68.4,
       "curr_was": 59.9,
       "was_delta": -8.5,
@@ -2252,6 +2358,88 @@
     }
   ],
   "events": [
+    {
+      "event_id": "85657c4343cf",
+      "date": "2026-12-11",
+      "week_label": "2026-W50 (07 Dec\u201311 Dec)",
+      "category": "Price / Volume Shock",
+      "symbol": "GVT&D.NS",
+      "asset": "GE Vernova T&D (GVT&D.NS)",
+      "portfolio_scope": [
+        "V2"
+      ],
+      "affected_symbols": [
+        "GVT&D.NS"
+      ],
+      "affected_names": [
+        "GE Vernova T&D"
+      ],
+      "trigger_rule": "Single-Day Headwind Drop <= -3.8%",
+      "metric_value": "-4.04% (\u20b94330.90 \u2192 \u20b94156.00)",
+      "impact_direction": "HEADWIND (-)",
+      "score_delta_est": -2.4,
+      "headline": "GE Vernova T&D fell -4.04% on 2026-12-11 to \u20b94156.00",
+      "details": "Abnormal 1D drawdown flags potential institutional supply or filing risk; drags short-term RRG RS momentum & Pillar 2 penalty.",
+      "source": "NSE/BSE Daily Close Scan"
+    },
+    {
+      "event_id": "dbfc18a68d33",
+      "date": "2026-12-11",
+      "week_label": "2026-W50 (07 Dec\u201311 Dec)",
+      "category": "Price / Volume Shock",
+      "symbol": "SKYGOLD.NS",
+      "asset": "Sky Gold & Diam. (SKYGOLD.NS)",
+      "portfolio_scope": [
+        "V2",
+        "V3"
+      ],
+      "affected_symbols": [
+        "SKYGOLD.NS"
+      ],
+      "affected_names": [
+        "Sky Gold & Diam."
+      ],
+      "trigger_rule": "Single-Day Headwind Drop <= -3.8%",
+      "metric_value": "-3.80% (\u20b9921.85 \u2192 \u20b9886.80)",
+      "impact_direction": "HEADWIND (-)",
+      "score_delta_est": -2.3,
+      "headline": "Sky Gold & Diam. fell -3.80% on 2026-12-11 to \u20b9886.80",
+      "details": "Abnormal 1D drawdown flags potential institutional supply or filing risk; drags short-term RRG RS momentum & Pillar 2 penalty.",
+      "source": "NSE/BSE Daily Close Scan"
+    },
+    {
+      "event_id": "344797e89679",
+      "date": "2026-12-11",
+      "week_label": "2026-W50 (07 Dec\u201311 Dec)",
+      "category": "Macro / Commodity",
+      "symbol": "BZ=F",
+      "asset": "Brent Crude Oil",
+      "portfolio_scope": [
+        "V2",
+        "V3"
+      ],
+      "affected_symbols": [
+        "ASAHIINDIA.NS",
+        "DEEPAKFERT.NS",
+        "GOKULAGRO.NS",
+        "KRISHANA.NS",
+        "SOLARINDS.NS"
+      ],
+      "affected_names": [
+        "Asahi India Glass Ltd.",
+        "Deepak Fertilisers & Petrochemicals Corp. Ltd.",
+        "Gokul Agro",
+        "Krishana Phosch.",
+        "Solar Industries"
+      ],
+      "trigger_rule": "Brent Crude Oil 1D Move >= 1.75%",
+      "metric_value": "-7.13% (90.18 \u2192 83.75)",
+      "impact_direction": "TAILWIND (+)",
+      "score_delta_est": 1.5,
+      "headline": "Brent Crude Oil moved -7.13% on 2026-12-11 (closed 83.75)",
+      "details": "Lower crude eases feedstock, logistics, and chemical margin spreads.",
+      "source": "Yahoo Finance Daily OHLC Bar"
+    },
     {
       "event_id": "38bbe994c173",
       "date": "2026-12-10",
@@ -2275,6 +2463,65 @@
       "headline": "International Gemological Instit fell -5.06% on 2026-12-10 to \u20b9462.70",
       "details": "Abnormal 1D drawdown flags potential institutional supply or filing risk; drags short-term RRG RS momentum & Pillar 2 penalty.",
       "source": "NSE/BSE Daily Close Scan"
+    },
+    {
+      "event_id": "a2335a483547",
+      "date": "2026-12-10",
+      "week_label": "2026-W50 (07 Dec\u201311 Dec)",
+      "category": "Macro / Commodity",
+      "symbol": "SI=F",
+      "asset": "COMEX Silver Futures",
+      "portfolio_scope": [
+        "V2"
+      ],
+      "affected_symbols": [
+        "HINDZINC.NS"
+      ],
+      "affected_names": [
+        "Hindustan Zinc"
+      ],
+      "trigger_rule": "COMEX Silver Futures 1D Move >= 2.0%",
+      "metric_value": "-3.44% (45.47 \u2192 43.90)",
+      "impact_direction": "HEADWIND (-)",
+      "score_delta_est": -1.8,
+      "headline": "COMEX Silver Futures moved -3.44% on 2026-12-10 (closed 43.90)",
+      "details": "Silver sell-off trims near-term blended zinc/silver realization.",
+      "source": "Yahoo Finance Daily OHLC Bar"
+    },
+    {
+      "event_id": "c5eb72c2362a",
+      "date": "2026-12-10",
+      "week_label": "2026-W50 (07 Dec\u201311 Dec)",
+      "category": "Macro / Commodity",
+      "symbol": "GC=F",
+      "asset": "COMEX Gold Futures",
+      "portfolio_scope": [
+        "V2",
+        "V3"
+      ],
+      "affected_symbols": [
+        "GOLDIAM.NS",
+        "KALYANKJIL.NS",
+        "KHAZANCHI.BO",
+        "PNGJL.NS",
+        "SHRINGARMS.NS",
+        "SKYGOLD.NS"
+      ],
+      "affected_names": [
+        "Goldiam Intl.",
+        "Kalyan Jewellers",
+        "Khazanchi Jewell",
+        "P N Gadgil Jewe.",
+        "Shringar House",
+        "Sky Gold & Diam."
+      ],
+      "trigger_rule": "COMEX Gold Futures 1D Move >= 1.25%",
+      "metric_value": "-1.47% (3801.80 \u2192 3745.80)",
+      "impact_direction": "HEADWIND (-)",
+      "score_delta_est": -1.2,
+      "headline": "COMEX Gold Futures moved -1.47% on 2026-12-10 (closed 3745.80)",
+      "details": "Sharp gold pullback compresses near-term inventory realization / festive sentiment.",
+      "source": "Yahoo Finance Daily OHLC Bar"
     },
     {
       "event_id": "d6f871bef470",
