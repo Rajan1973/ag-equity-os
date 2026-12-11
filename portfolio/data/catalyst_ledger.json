@@ -1,5 +1,5 @@
 {
-  "generated_at_ist": "2026-12-11 18:30:44 IST",
+  "generated_at_ist": "2026-12-11 18:31:41 IST",
   "ledger_policy": "Append-Only Mon-Fri Lossless Ingestion + Time Decay (1.0x W0 / 0.5x W-1 / 0.25x W-2)",
   "summary": {
     "total_events": 82,
