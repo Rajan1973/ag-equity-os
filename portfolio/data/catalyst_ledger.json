@@ -1,5 +1,5 @@
 {
-  "generated_at_ist": "2026-12-18 18:30:56 IST",
+  "generated_at_ist": "2026-12-19 11:00:48 IST",
   "ledger_policy": "Append-Only Mon-Fri Lossless Ingestion + Time Decay (1.0x W0 / 0.5x W-1 / 0.25x W-2)",
   "summary": {
     "total_events": 122,
@@ -25,18 +25,18 @@
       "name": "International Gemological Instit",
       "sector": "Luxury / Certification",
       "entry_price": 431.1,
-      "cmp": 460.6,
-      "ret_pct": 6.84,
-      "wk_chg_pct": -2.95,
+      "cmp": 464.4,
+      "ret_pct": 7.72,
+      "wk_chg_pct": 0.37,
       "prev_was": 74.6,
       "curr_was": 81.8,
       "was_delta": 7.2,
       "pillar_breakdown": {
         "Quality_Anchor": 29.3,
         "Catalyst_Net_Pts": 2.6,
-        "Momentum_RRG": 11.0
+        "Momentum_RRG": 11.2
       },
-      "reason_summary": "Price +6.8% vs entry | Momentum 11.0/15 | Net Ledger Catalyst +2.6 pts (4 triggers)",
+      "reason_summary": "Price +7.7% vs entry | Momentum 11.2/15 | Net Ledger Catalyst +2.6 pts (4 triggers)",
       "linked_events": [
         {
           "date": "2026-12-16",
@@ -205,18 +205,18 @@
       "name": "Krishana Phosch.",
       "sector": "Agri Chemicals",
       "entry_price": 241.3,
-      "cmp": 245.37,
-      "ret_pct": 1.69,
-      "wk_chg_pct": -1.17,
+      "cmp": 245.14,
+      "ret_pct": 1.59,
+      "wk_chg_pct": -1.83,
       "prev_was": 73.5,
       "curr_was": 71.5,
       "was_delta": -2.0,
       "pillar_breakdown": {
         "Quality_Anchor": 28.4,
         "Catalyst_Net_Pts": 2.1,
-        "Momentum_RRG": 10.3
+        "Momentum_RRG": 10.2
       },
-      "reason_summary": "Price +1.7% vs entry | Momentum 10.3/15 | Net Ledger Catalyst +2.1 pts (11 triggers)",
+      "reason_summary": "Price +1.6% vs entry | Momentum 10.2/15 | Net Ledger Catalyst +2.1 pts (11 triggers)",
       "linked_events": [
         {
           "date": "2026-12-18",
@@ -283,18 +283,18 @@
       "name": "Fiem Industries",
       "sector": "Auto Ancillary",
       "entry_price": 2084.3,
-      "cmp": 2028.8,
-      "ret_pct": -2.66,
-      "wk_chg_pct": -3.72,
+      "cmp": 2003.9,
+      "ret_pct": -3.86,
+      "wk_chg_pct": -6.14,
       "prev_was": 70.6,
       "curr_was": 70.5,
       "was_delta": -0.1,
       "pillar_breakdown": {
         "Quality_Anchor": 28.5,
         "Catalyst_Net_Pts": -2.5,
-        "Momentum_RRG": 9.6
+        "Momentum_RRG": 9.4
       },
-      "reason_summary": "Price -2.7% vs entry | Momentum 9.6/15 | Net Ledger Catalyst -2.5 pts (1 triggers)",
+      "reason_summary": "Price -3.9% vs entry | Momentum 9.4/15 | Net Ledger Catalyst -2.5 pts (1 triggers)",
       "linked_events": [
         {
           "date": "2026-12-01",
@@ -348,7 +348,7 @@
       "linked_events": [
         {
           "date": "2026-12-18",
-          "headline": "COMEX Gold Futures moved -1.59% on 2026-12-18 (closed 3675.20)",
+          "headline": "COMEX Gold Futures moved -1.52% on 2026-12-18 (closed 3677.90)",
           "impact": "HEADWIND (-)",
           "delta": -1.2,
           "category": "Macro / Commodity"
@@ -489,18 +489,18 @@
       "name": "TVS Holdings",
       "sector": "Auto Holding",
       "entry_price": 13367.0,
-      "cmp": 11716.0,
-      "ret_pct": -12.35,
-      "wk_chg_pct": -4.37,
+      "cmp": 12119.0,
+      "ret_pct": -9.34,
+      "wk_chg_pct": -0.79,
       "prev_was": 72.0,
       "curr_was": 69.9,
       "was_delta": -2.1,
       "pillar_breakdown": {
         "Quality_Anchor": 29.1,
         "Catalyst_Net_Pts": -2.5,
-        "Momentum_RRG": 8.1
+        "Momentum_RRG": 8.6
       },
-      "reason_summary": "Price -12.4% vs entry | Momentum 8.1/15 | Net Ledger Catalyst -2.5 pts (1 triggers)",
+      "reason_summary": "Price -9.3% vs entry | Momentum 8.6/15 | Net Ledger Catalyst -2.5 pts (1 triggers)",
       "linked_events": [
         {
           "date": "2026-12-01",
@@ -518,18 +518,18 @@
       "name": "Knack Packaging",
       "sector": "Manufacturing",
       "entry_price": 206.3,
-      "cmp": 193.19,
-      "ret_pct": -6.35,
-      "wk_chg_pct": -0.81,
+      "cmp": 194.75,
+      "ret_pct": -5.6,
+      "wk_chg_pct": -1.08,
       "prev_was": 68.5,
       "curr_was": 66.9,
       "was_delta": -1.6,
       "pillar_breakdown": {
         "Quality_Anchor": 25.8,
         "Catalyst_Net_Pts": 0,
-        "Momentum_RRG": 9.0
+        "Momentum_RRG": 9.2
       },
-      "reason_summary": "Price -6.4% vs entry | Momentum 9.0/15 | Net Ledger Catalyst +0.0 pts (0 triggers)",
+      "reason_summary": "Price -5.6% vs entry | Momentum 9.2/15 | Net Ledger Catalyst +0.0 pts (0 triggers)",
       "linked_events": []
     },
     {
@@ -660,18 +660,18 @@
       "name": "Dynacons Sys.",
       "sector": "IT Infra",
       "entry_price": 1029.2,
-      "cmp": 1172.8,
-      "ret_pct": 13.95,
-      "wk_chg_pct": -2.45,
+      "cmp": 1153.6,
+      "ret_pct": 12.09,
+      "wk_chg_pct": -5.81,
       "prev_was": 70.6,
       "curr_was": 77.5,
       "was_delta": 6.9,
       "pillar_breakdown": {
         "Quality_Anchor": 28.6,
         "Catalyst_Net_Pts": 3.2,
-        "Momentum_RRG": 12.1
+        "Momentum_RRG": 11.8
       },
-      "reason_summary": "Price +14.0% vs entry | Momentum 12.1/15 | Net Ledger Catalyst +3.2 pts (12 triggers)",
+      "reason_summary": "Price +12.1% vs entry | Momentum 11.8/15 | Net Ledger Catalyst +3.2 pts (12 triggers)",
       "linked_events": [
         {
           "date": "2026-12-16",
@@ -753,7 +753,7 @@
       "linked_events": [
         {
           "date": "2026-12-18",
-          "headline": "COMEX Gold Futures moved -1.59% on 2026-12-18 (closed 3675.20)",
+          "headline": "COMEX Gold Futures moved -1.52% on 2026-12-18 (closed 3677.90)",
           "impact": "HEADWIND (-)",
           "delta": -1.2,
           "category": "Macro / Commodity"
@@ -909,7 +909,7 @@
       "linked_events": [
         {
           "date": "2026-12-18",
-          "headline": "COMEX Gold Futures moved -1.59% on 2026-12-18 (closed 3675.20)",
+          "headline": "COMEX Gold Futures moved -1.52% on 2026-12-18 (closed 3677.90)",
           "impact": "HEADWIND (-)",
           "delta": -1.2,
           "category": "Macro / Commodity"
@@ -1022,18 +1022,18 @@
       "name": "Gokul Agro",
       "sector": "Agri Processing",
       "entry_price": 204.3,
-      "cmp": 188.05,
-      "ret_pct": -7.95,
-      "wk_chg_pct": -5.4,
+      "cmp": 187.24,
+      "ret_pct": -8.35,
+      "wk_chg_pct": -6.77,
       "prev_was": 72.4,
       "curr_was": 72.3,
       "was_delta": -0.1,
       "pillar_breakdown": {
         "Quality_Anchor": 29.4,
         "Catalyst_Net_Pts": 4.5,
-        "Momentum_RRG": 8.8
+        "Momentum_RRG": 8.7
       },
-      "reason_summary": "Price -8.0% vs entry | Momentum 8.8/15 | Net Ledger Catalyst +4.5 pts (10 triggers)",
+      "reason_summary": "Price -8.4% vs entry | Momentum 8.7/15 | Net Ledger Catalyst +4.5 pts (10 triggers)",
       "linked_events": [
         {
           "date": "2026-12-18",
@@ -1100,18 +1100,18 @@
       "name": "Kernex Microsys.",
       "sector": "Railways",
       "entry_price": 1587.6,
-      "cmp": 1382.8,
-      "ret_pct": -12.9,
-      "wk_chg_pct": -9.75,
+      "cmp": 1416.6,
+      "ret_pct": -10.77,
+      "wk_chg_pct": -6.94,
       "prev_was": 73.7,
       "curr_was": 72.3,
       "was_delta": -1.4,
       "pillar_breakdown": {
         "Quality_Anchor": 30.4,
         "Catalyst_Net_Pts": -3.0,
-        "Momentum_RRG": 8.1
+        "Momentum_RRG": 8.4
       },
-      "reason_summary": "Price -12.9% vs entry | Momentum 8.1/15 | Net Ledger Catalyst -3.0 pts (1 triggers)",
+      "reason_summary": "Price -10.8% vs entry | Momentum 8.4/15 | Net Ledger Catalyst -3.0 pts (1 triggers)",
       "linked_events": [
         {
           "date": "2026-12-16",
@@ -1472,7 +1472,7 @@
       "linked_events": [
         {
           "date": "2026-12-18",
-          "headline": "COMEX Gold Futures moved -1.59% on 2026-12-18 (closed 3675.20)",
+          "headline": "COMEX Gold Futures moved -1.52% on 2026-12-18 (closed 3677.90)",
           "impact": "HEADWIND (-)",
           "delta": -1.2,
           "category": "Macro / Commodity"
@@ -1536,9 +1536,9 @@
       "sector": "Automobile and Auto Components",
       "track": "Track 1",
       "entry_price": 1163.6,
-      "cmp": 1167.2,
-      "ret_pct": 0.31,
-      "wk_chg_pct": -4.49,
+      "cmp": 1170.2,
+      "ret_pct": 0.57,
+      "wk_chg_pct": -3.16,
       "prev_was": 72.5,
       "curr_was": 70.9,
       "was_delta": -1.6,
@@ -1617,9 +1617,9 @@
       "sector": "Chemicals",
       "track": "Track 3",
       "entry_price": 1437.2,
-      "cmp": 1420.7,
-      "ret_pct": -1.15,
-      "wk_chg_pct": -2.68,
+      "cmp": 1407.5,
+      "ret_pct": -2.07,
+      "wk_chg_pct": -2.98,
       "prev_was": 74.2,
       "curr_was": 70.1,
       "was_delta": -4.1,
@@ -1715,7 +1715,7 @@
       "linked_events": [
         {
           "date": "2026-12-18",
-          "headline": "COMEX Gold Futures moved -1.59% on 2026-12-18 (closed 3675.20)",
+          "headline": "COMEX Gold Futures moved -1.52% on 2026-12-18 (closed 3677.90)",
           "impact": "HEADWIND (-)",
           "delta": -1.2,
           "category": "Macro / Commodity"
@@ -1945,9 +1945,9 @@
       "sector": "Auto Parts",
       "track": "Track 1",
       "entry_price": 2137.2,
-      "cmp": 2028.8,
-      "ret_pct": -5.07,
-      "wk_chg_pct": -3.72,
+      "cmp": 2003.9,
+      "ret_pct": -6.24,
+      "wk_chg_pct": -6.14,
       "prev_was": 70.9,
       "curr_was": 70.6,
       "was_delta": -0.3,
@@ -2109,9 +2109,9 @@
       "sector": "Chemicals",
       "track": "Track 1",
       "entry_price": 18710.0,
-      "cmp": 19990.0,
-      "ret_pct": 6.84,
-      "wk_chg_pct": -0.17,
+      "cmp": 19900.0,
+      "ret_pct": 6.36,
+      "wk_chg_pct": -1.02,
       "prev_was": 70.3,
       "curr_was": 70.5,
       "was_delta": 0.2,
@@ -2236,9 +2236,9 @@
       "sector": "Luxury Goods",
       "track": "Track 1",
       "entry_price": 707.45,
-      "cmp": 702.35,
-      "ret_pct": -0.72,
-      "wk_chg_pct": -0.49,
+      "cmp": 708.35,
+      "ret_pct": 0.13,
+      "wk_chg_pct": -0.14,
       "prev_was": 70.6,
       "curr_was": 70.6,
       "was_delta": 0.0,
@@ -2253,7 +2253,7 @@
       "linked_events": [
         {
           "date": "2026-12-18",
-          "headline": "COMEX Gold Futures moved -1.59% on 2026-12-18 (closed 3675.20)",
+          "headline": "COMEX Gold Futures moved -1.52% on 2026-12-18 (closed 3677.90)",
           "impact": "HEADWIND (-)",
           "delta": -1.2,
           "category": "Macro / Commodity"
@@ -2317,9 +2317,9 @@
       "sector": "Information Technology Services",
       "track": "Track 1",
       "entry_price": 1033.75,
-      "cmp": 1172.8,
-      "ret_pct": 13.45,
-      "wk_chg_pct": -2.45,
+      "cmp": 1153.6,
+      "ret_pct": 11.59,
+      "wk_chg_pct": -5.81,
       "prev_was": 62.6,
       "curr_was": 74.1,
       "was_delta": 11.5,
@@ -2398,9 +2398,9 @@
       "sector": "Packaged Foods",
       "track": "Track 1",
       "entry_price": 6978.0,
-      "cmp": 7369.0,
-      "ret_pct": 5.6,
-      "wk_chg_pct": 2.85,
+      "cmp": 7361.0,
+      "ret_pct": 5.49,
+      "wk_chg_pct": 2.34,
       "prev_was": 68.5,
       "curr_was": 66.9,
       "was_delta": -1.6,
@@ -2444,9 +2444,9 @@
       "sector": "Steel",
       "track": "Track 1",
       "entry_price": 159.01,
-      "cmp": 159.64,
-      "ret_pct": 0.4,
-      "wk_chg_pct": -0.55,
+      "cmp": 157.2,
+      "ret_pct": -1.14,
+      "wk_chg_pct": -2.87,
       "prev_was": 67.9,
       "curr_was": 66.1,
       "was_delta": -1.8,
@@ -2483,9 +2483,9 @@
       "sector": "Drug Manufacturers - Specialty & Generic",
       "track": "Track 1",
       "entry_price": 21.96,
-      "cmp": 30.29,
-      "ret_pct": 37.93,
-      "wk_chg_pct": 10.11,
+      "cmp": 31.16,
+      "ret_pct": 41.89,
+      "wk_chg_pct": 14.31,
       "prev_was": 73.8,
       "curr_was": 79.7,
       "was_delta": 5.9,
@@ -2588,9 +2588,9 @@
       "sector": "Packaging & Containers",
       "track": "Track 1",
       "entry_price": 199.64,
-      "cmp": 193.19,
-      "ret_pct": -3.23,
-      "wk_chg_pct": -0.81,
+      "cmp": 194.75,
+      "ret_pct": -2.45,
+      "wk_chg_pct": -1.08,
       "prev_was": 68.4,
       "curr_was": 59.9,
       "was_delta": -8.5,
@@ -2859,10 +2859,10 @@
         "Sky Gold & Diam."
       ],
       "trigger_rule": "COMEX Gold Futures 1D Move >= 1.25%",
-      "metric_value": "-1.59% (3734.60 \u2192 3675.20)",
+      "metric_value": "-1.52% (3734.60 \u2192 3677.90)",
       "impact_direction": "HEADWIND (-)",
       "score_delta_est": -1.2,
-      "headline": "COMEX Gold Futures moved -1.59% on 2026-12-18 (closed 3675.20)",
+      "headline": "COMEX Gold Futures moved -1.52% on 2026-12-18 (closed 3677.90)",
       "details": "Sharp gold pullback compresses near-term inventory realization / festive sentiment.",
       "source": "Yahoo Finance Daily OHLC Bar"
     },

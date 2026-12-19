@@ -1,5 +1,5 @@
 {
-  "last_updated": "18-Dec-2026 18:30:05 IST",
+  "last_updated": "19-Dec-2026 11:00:06 IST",
   "portfolio_version": "V3.0 (21-Nov Zero-Lookahead Base)",
   "source": "Yahoo Finance / NSE Live Feed",
   "nifty": {
@@ -55,16 +55,16 @@
       "name": "Asahi India Glass Ltd.",
       "tier": "Core",
       "price": 1167.2,
-      "prevClose": 1170.2,
-      "changePct": -0.26,
+      "prevClose": 1215.1,
+      "changePct": -3.94,
       "basePrice": 1163.6
     },
     "DEEPAKFERT.NS": {
       "name": "Deepak Fertilisers & Petrochemicals Corp. Ltd.",
       "tier": "Core",
       "price": 1420.7,
-      "prevClose": 1407.5,
-      "changePct": 0.94,
+      "prevClose": 1399.5,
+      "changePct": 1.51,
       "basePrice": 1437.2
     },
     "SKYGOLD.NS": {
@@ -103,8 +103,8 @@
       "name": "Fiem Industries",
       "tier": "Satellite",
       "price": 2028.8,
-      "prevClose": 2003.9,
-      "changePct": 1.24,
+      "prevClose": 2038.0,
+      "changePct": -0.45,
       "basePrice": 2137.2
     },
     "AXISBANK.NS": {
@@ -143,8 +143,8 @@
       "name": "Solar Industries",
       "tier": "Satellite",
       "price": 19990.0,
-      "prevClose": 19900.0,
-      "changePct": 0.45,
+      "prevClose": 19985.0,
+      "changePct": 0.03,
       "basePrice": 18710.0
     },
     "WAAREEENER.NS": {
@@ -159,40 +159,40 @@
       "name": "Khazanchi Jewell",
       "tier": "Satellite",
       "price": 702.35,
-      "prevClose": 708.35,
-      "changePct": -0.85,
+      "prevClose": 700.1,
+      "changePct": 0.32,
       "basePrice": 707.45
     },
     "DSSL.NS": {
       "name": "Dynacons Sys.",
       "tier": "Satellite",
       "price": 1172.8,
-      "prevClose": 1153.6,
-      "changePct": 1.66,
+      "prevClose": 1162.4,
+      "changePct": 0.89,
       "basePrice": 1033.75
     },
     "VADILALIND.NS": {
       "name": "Vadilal Inds.",
       "tier": "Satellite",
       "price": 7369.0,
-      "prevClose": 7361.0,
-      "changePct": 0.11,
+      "prevClose": 7235.0,
+      "changePct": 1.85,
       "basePrice": 6978.0
     },
     "RSL.NS": {
       "name": "Rajputana Stain.",
       "tier": "Satellite",
       "price": 159.64,
-      "prevClose": 157.2,
-      "changePct": 1.55,
+      "prevClose": 156.35,
+      "changePct": 2.1,
       "basePrice": 159.01
     },
     "SYNCOMF.BO": {
       "name": "Syncom Formul.",
       "tier": "Satellite",
       "price": 30.29,
-      "prevClose": 31.16,
-      "changePct": -2.79,
+      "prevClose": 29.93,
+      "changePct": 1.2,
       "basePrice": 21.96
     },
     "BEPL.NS": {
@@ -207,8 +207,8 @@
       "name": "Knack Packaging",
       "tier": "Satellite",
       "price": 193.19,
-      "prevClose": 194.75,
-      "changePct": -0.8,
+      "prevClose": 194.52,
+      "changePct": -0.68,
       "basePrice": 199.64
     },
     "^NSEI": {

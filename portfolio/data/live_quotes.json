@@ -1,5 +1,5 @@
 {
-  "last_updated": "18-Dec-2026 18:30:05 IST",
+  "last_updated": "19-Dec-2026 11:00:06 IST",
   "portfolio_version": "V2.0 (24-Nov Base)",
   "source": "Yahoo Finance / NSE Live Feed",
   "nifty": {
@@ -15,8 +15,8 @@
       "name": "International Gemological Instit",
       "tier": "Core",
       "price": 460.6,
-      "prevClose": 464.4,
-      "changePct": -0.82,
+      "prevClose": 448.85,
+      "changePct": 2.62,
       "basePrice": 431.1
     },
     "BSE.NS": {
@@ -55,16 +55,16 @@
       "name": "Krishana Phosch.",
       "tier": "Core",
       "price": 245.37,
-      "prevClose": 245.14,
-      "changePct": 0.09,
+      "prevClose": 244.47,
+      "changePct": 0.37,
       "basePrice": 241.3
     },
     "FIEMIND.NS": {
       "name": "Fiem Industries",
       "tier": "Core",
       "price": 2028.8,
-      "prevClose": 2003.9,
-      "changePct": 1.24,
+      "prevClose": 2038.0,
+      "changePct": -0.45,
       "basePrice": 2084.3
     },
     "TARIL.NS": {
@@ -95,16 +95,16 @@
       "name": "TVS Holdings",
       "tier": "Satellite",
       "price": 11716.0,
-      "prevClose": 12119.0,
-      "changePct": -3.33,
+      "prevClose": 12345.0,
+      "changePct": -5.1,
       "basePrice": 13367.0
     },
     "KNACK.NS": {
       "name": "Knack Packaging",
       "tier": "Satellite",
       "price": 193.19,
-      "prevClose": 194.75,
-      "changePct": -0.8,
+      "prevClose": 194.52,
+      "changePct": -0.68,
       "basePrice": 206.3
     },
     "SHAILY.NS": {
@@ -127,8 +127,8 @@
       "name": "Dynacons Sys.",
       "tier": "Satellite",
       "price": 1172.8,
-      "prevClose": 1153.6,
-      "changePct": 1.66,
+      "prevClose": 1162.4,
+      "changePct": 0.89,
       "basePrice": 1029.2
     },
     "SHRINGARMS.NS": {
@@ -175,16 +175,16 @@
       "name": "Gokul Agro",
       "tier": "Satellite",
       "price": 188.05,
-      "prevClose": 187.24,
-      "changePct": 0.43,
+      "prevClose": 190.58,
+      "changePct": -1.33,
       "basePrice": 204.3
     },
     "KERNEX.NS": {
       "name": "Kernex Microsys.",
       "tier": "Satellite",
       "price": 1382.8,
-      "prevClose": 1416.6,
-      "changePct": -2.39,
+      "prevClose": 1443.8,
+      "changePct": -4.22,
       "basePrice": 1587.6
     },
     "HINDZINC.NS": {
