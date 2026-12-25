@@ -1,5 +1,5 @@
 {
-  "generated_at_ist": "2026-12-24 18:30:47 IST",
+  "generated_at_ist": "2026-12-25 18:31:03 IST",
   "ledger_policy": "Append-Only Mon-Fri Lossless Ingestion + Time Decay (1.0x W0 / 0.5x W-1 / 0.25x W-2)",
   "summary": {
     "total_events": 165,
@@ -1181,7 +1181,7 @@
       "linked_events": [
         {
           "date": "2026-12-24",
-          "headline": "COMEX Silver Futures moved +2.77% on 2026-12-24 (closed 42.61)",
+          "headline": "COMEX Silver Futures moved +2.32% on 2026-12-24 (closed 42.42)",
           "impact": "TAILWIND (+)",
           "delta": 1.8,
           "category": "Macro / Commodity"
@@ -2948,10 +2948,10 @@
         "Hindustan Zinc"
       ],
       "trigger_rule": "COMEX Silver Futures 1D Move >= 2.0%",
-      "metric_value": "+2.77% (41.46 \u2192 42.61)",
+      "metric_value": "+2.32% (41.46 \u2192 42.42)",
       "impact_direction": "TAILWIND (+)",
       "score_delta_est": 1.8,
-      "headline": "COMEX Silver Futures moved +2.77% on 2026-12-24 (closed 42.61)",
+      "headline": "COMEX Silver Futures moved +2.32% on 2026-12-24 (closed 42.42)",
       "details": "Silver rally expands Hindustan Zinc high-margin precious-metal EBITDA contribution.",
       "source": "Yahoo Finance Daily OHLC Bar"
     },
