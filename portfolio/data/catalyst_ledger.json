@@ -1,13 +1,13 @@
 {
-  "generated_at_ist": "2026-12-29 18:30:55 IST",
+  "generated_at_ist": "2026-12-30 18:34:41 IST",
   "ledger_policy": "Append-Only Mon-Fri Lossless Ingestion + Time Decay (1.0x W0 / 0.5x W-1 / 0.25x W-2)",
   "summary": {
-    "total_events": 184,
-    "macro_commodity_events": 59,
-    "price_volume_events": 94,
-    "governance_stop_events": 31,
-    "tailwind_count": 87,
-    "headwind_count": 97,
+    "total_events": 206,
+    "macro_commodity_events": 60,
+    "price_volume_events": 111,
+    "governance_stop_events": 35,
+    "tailwind_count": 88,
+    "headwind_count": 118,
     "weeks_covered": [
       "2026-W53 (28 Dec\u201301 Jan)",
       "2026-W52 (21 Dec\u201325 Dec)",
@@ -27,18 +27,18 @@
       "name": "International Gemological Instit",
       "sector": "Luxury / Certification",
       "entry_price": 431.1,
-      "cmp": 458.75,
-      "ret_pct": 6.41,
-      "wk_chg_pct": -0.46,
+      "cmp": 444.7,
+      "ret_pct": 3.15,
+      "wk_chg_pct": -6.33,
       "prev_was": 74.6,
       "curr_was": 81.8,
       "was_delta": 7.2,
       "pillar_breakdown": {
         "Quality_Anchor": 29.3,
         "Catalyst_Net_Pts": 2.6,
-        "Momentum_RRG": 11.0
+        "Momentum_RRG": 10.5
       },
-      "reason_summary": "Price +6.4% vs entry | Momentum 11.0/15 | Net Ledger Catalyst +2.6 pts (4 triggers)",
+      "reason_summary": "Price +3.2% vs entry | Momentum 10.5/15 | Net Ledger Catalyst +2.6 pts (4 triggers)",
       "linked_events": [
         {
           "date": "2026-12-16",
@@ -77,18 +77,18 @@
       "name": "BSE",
       "sector": "Financial Exchange",
       "entry_price": 3757.0,
-      "cmp": 4232.7,
-      "ret_pct": 12.66,
-      "wk_chg_pct": -1.29,
+      "cmp": 3757.0,
+      "ret_pct": 0.0,
+      "wk_chg_pct": 0.0,
       "prev_was": 73.9,
       "curr_was": 75.5,
       "was_delta": 1.6,
       "pillar_breakdown": {
         "Quality_Anchor": 26.4,
         "Catalyst_Net_Pts": 6.6,
-        "Momentum_RRG": 11.9
+        "Momentum_RRG": 10.0
       },
-      "reason_summary": "Price +12.7% vs entry | Momentum 11.9/15 | Net Ledger Catalyst +6.6 pts (2 triggers)",
+      "reason_summary": "Price +0.0% vs entry | Momentum 10.0/15 | Net Ledger Catalyst +6.6 pts (2 triggers)",
       "linked_events": [
         {
           "date": "2026-12-18",
@@ -113,18 +113,18 @@
       "name": "Billionbrains (Groww)",
       "sector": "Fintech / Wealth",
       "entry_price": 216.5,
-      "cmp": 245.31,
-      "ret_pct": 13.31,
-      "wk_chg_pct": 1.8,
+      "cmp": 253.88,
+      "ret_pct": 17.27,
+      "wk_chg_pct": 7.86,
       "prev_was": 72.4,
       "curr_was": 76.1,
       "was_delta": 3.7,
       "pillar_breakdown": {
         "Quality_Anchor": 26.8,
         "Catalyst_Net_Pts": 5.2,
-        "Momentum_RRG": 12.0
+        "Momentum_RRG": 12.6
       },
-      "reason_summary": "Price +13.3% vs entry | Momentum 12.0/15 | Net Ledger Catalyst +5.2 pts (2 triggers)",
+      "reason_summary": "Price +17.3% vs entry | Momentum 12.6/15 | Net Ledger Catalyst +5.2 pts (2 triggers)",
       "linked_events": [
         {
           "date": "2026-12-18",
@@ -149,9 +149,9 @@
       "name": "Bajaj Auto",
       "sector": "Auto / 2W & EV",
       "entry_price": 10643.0,
-      "cmp": 10437.0,
-      "ret_pct": -1.94,
-      "wk_chg_pct": 0.55,
+      "cmp": 10400.0,
+      "ret_pct": -2.28,
+      "wk_chg_pct": 0.4,
       "prev_was": 73.2,
       "curr_was": 70.4,
       "was_delta": -2.8,
@@ -160,7 +160,7 @@
         "Catalyst_Net_Pts": -2.5,
         "Momentum_RRG": 9.7
       },
-      "reason_summary": "Price -1.9% vs entry | Momentum 9.7/15 | Net Ledger Catalyst -2.5 pts (1 triggers)",
+      "reason_summary": "Price -2.3% vs entry | Momentum 9.7/15 | Net Ledger Catalyst -2.5 pts (1 triggers)",
       "linked_events": [
         {
           "date": "2026-12-01",
@@ -178,19 +178,26 @@
       "name": "GE Vernova T&D",
       "sector": "Power T&D",
       "entry_price": 4195.0,
-      "cmp": 4115.0,
-      "ret_pct": -1.91,
-      "wk_chg_pct": -3.07,
+      "cmp": 3854.7,
+      "ret_pct": -8.11,
+      "wk_chg_pct": -6.96,
       "prev_was": 75.5,
       "curr_was": 75.2,
       "was_delta": -0.3,
       "pillar_breakdown": {
         "Quality_Anchor": 28.4,
-        "Catalyst_Net_Pts": -2.4,
-        "Momentum_RRG": 9.7
+        "Catalyst_Net_Pts": -6.2,
+        "Momentum_RRG": 8.8
       },
-      "reason_summary": "Price -1.9% vs entry | Momentum 9.7/15 | Net Ledger Catalyst -2.4 pts (1 triggers)",
+      "reason_summary": "Price -8.1% vs entry | Momentum 8.8/15 | Net Ledger Catalyst -6.2 pts (2 triggers)",
       "linked_events": [
+        {
+          "date": "2026-12-30",
+          "headline": "GE Vernova T&D fell -6.33% on 2026-12-30 to \u20b93854.70",
+          "impact": "HEADWIND (-)",
+          "delta": -3.8,
+          "category": "Price / Volume Shock"
+        },
         {
           "date": "2026-12-11",
           "headline": "GE Vernova T&D fell -4.04% on 2026-12-11 to \u20b94156.00",
@@ -207,19 +214,26 @@
       "name": "Krishana Phosch.",
       "sector": "Agri Chemicals",
       "entry_price": 241.3,
-      "cmp": 258.48,
-      "ret_pct": 7.12,
-      "wk_chg_pct": 5.01,
+      "cmp": 241.3,
+      "ret_pct": 0.0,
+      "wk_chg_pct": 0.0,
       "prev_was": 73.5,
       "curr_was": 71.5,
       "was_delta": -2.0,
       "pillar_breakdown": {
         "Quality_Anchor": 28.4,
         "Catalyst_Net_Pts": 8.0,
-        "Momentum_RRG": 11.1
+        "Momentum_RRG": 10.0
       },
-      "reason_summary": "Price +7.1% vs entry | Momentum 11.1/15 | Net Ledger Catalyst +8.0 pts (17 triggers)",
+      "reason_summary": "Price +0.0% vs entry | Momentum 10.0/15 | Net Ledger Catalyst +8.0 pts (18 triggers)",
       "linked_events": [
+        {
+          "date": "2026-12-30",
+          "headline": "Brent Crude Oil moved -4.78% on 2026-12-30 (closed 85.10)",
+          "impact": "TAILWIND (+)",
+          "delta": 1.5,
+          "category": "Macro / Commodity"
+        },
         {
           "date": "2026-12-29",
           "headline": "Brent Crude Oil moved -2.42% on 2026-12-29 (closed 87.97)",
@@ -268,13 +282,6 @@
           "impact": "TAILWIND (+)",
           "delta": 1.5,
           "category": "Macro / Commodity"
-        },
-        {
-          "date": "2026-12-17",
-          "headline": "Brent Crude Oil moved +4.04% on 2026-12-17 (closed 89.66)",
-          "impact": "HEADWIND (-)",
-          "delta": -1.5,
-          "category": "Macro / Commodity"
         }
       ]
     },
@@ -285,18 +292,18 @@
       "name": "Fiem Industries",
       "sector": "Auto Ancillary",
       "entry_price": 2084.3,
-      "cmp": 2123.4,
-      "ret_pct": 1.88,
-      "wk_chg_pct": 3.55,
+      "cmp": 2117.8,
+      "ret_pct": 1.61,
+      "wk_chg_pct": 4.29,
       "prev_was": 70.6,
       "curr_was": 70.5,
       "was_delta": -0.1,
       "pillar_breakdown": {
         "Quality_Anchor": 28.5,
         "Catalyst_Net_Pts": -2.5,
-        "Momentum_RRG": 10.3
+        "Momentum_RRG": 10.2
       },
-      "reason_summary": "Price +1.9% vs entry | Momentum 10.3/15 | Net Ledger Catalyst -2.5 pts (1 triggers)",
+      "reason_summary": "Price +1.6% vs entry | Momentum 10.2/15 | Net Ledger Catalyst -2.5 pts (1 triggers)",
       "linked_events": [
         {
           "date": "2026-12-01",
@@ -314,19 +321,27 @@
       "name": "T R I L",
       "sector": "Power Infra",
       "entry_price": 289.45,
-      "cmp": 268.6,
-      "ret_pct": -7.2,
-      "wk_chg_pct": -4.17,
+      "cmp": 254.25,
+      "ret_pct": -12.16,
+      "wk_chg_pct": -6.15,
       "prev_was": 72.7,
       "curr_was": 74.5,
       "was_delta": 1.8,
       "pillar_breakdown": {
         "Quality_Anchor": 28.9,
-        "Catalyst_Net_Pts": 0,
-        "Momentum_RRG": 8.9
+        "Catalyst_Net_Pts": -3.2,
+        "Momentum_RRG": 8.2
       },
-      "reason_summary": "Price -7.2% vs entry | Momentum 8.9/15 | Net Ledger Catalyst +0.0 pts (0 triggers)",
-      "linked_events": []
+      "reason_summary": "Price -12.2% vs entry | Momentum 8.2/15 | Net Ledger Catalyst -3.2 pts (1 triggers)",
+      "linked_events": [
+        {
+          "date": "2026-12-30",
+          "headline": "T R I L fell -5.34% on 2026-12-30 to \u20b9254.25",
+          "impact": "HEADWIND (-)",
+          "delta": -3.2,
+          "category": "Price / Volume Shock"
+        }
+      ]
     },
     {
       "portfolio": "V2",
@@ -335,18 +350,18 @@
       "name": "Kalyan Jewellers",
       "sector": "Consumer Retail",
       "entry_price": 652.9,
-      "cmp": 726.0,
-      "ret_pct": 11.2,
-      "wk_chg_pct": 6.09,
+      "cmp": 715.0,
+      "ret_pct": 9.51,
+      "wk_chg_pct": 2.0,
       "prev_was": 69.5,
       "curr_was": 70.4,
       "was_delta": 0.9,
       "pillar_breakdown": {
         "Quality_Anchor": 26.1,
         "Catalyst_Net_Pts": 0.2,
-        "Momentum_RRG": 11.7
+        "Momentum_RRG": 11.4
       },
-      "reason_summary": "Price +11.2% vs entry | Momentum 11.7/15 | Net Ledger Catalyst +0.2 pts (12 triggers)",
+      "reason_summary": "Price +9.5% vs entry | Momentum 11.4/15 | Net Ledger Catalyst +0.2 pts (12 triggers)",
       "linked_events": [
         {
           "date": "2026-12-21",
@@ -413,22 +428,22 @@
       "name": "Coforge",
       "sector": "IT Services",
       "entry_price": 2142.3,
-      "cmp": 2248.0,
-      "ret_pct": 4.93,
-      "wk_chg_pct": -2.64,
+      "cmp": 2291.0,
+      "ret_pct": 6.94,
+      "wk_chg_pct": -0.81,
       "prev_was": 67.5,
       "curr_was": 69.3,
       "was_delta": 1.8,
       "pillar_breakdown": {
         "Quality_Anchor": 25.8,
         "Catalyst_Net_Pts": 3.0,
-        "Momentum_RRG": 10.7
+        "Momentum_RRG": 11.0
       },
-      "reason_summary": "Price +4.9% vs entry | Momentum 10.7/15 | Net Ledger Catalyst +3.0 pts (17 triggers)",
+      "reason_summary": "Price +6.9% vs entry | Momentum 11.0/15 | Net Ledger Catalyst +3.0 pts (17 triggers)",
       "linked_events": [
         {
           "date": "2026-12-29",
-          "headline": "USD / INR Spot moved +0.79% on 2026-12-29 (closed 93.57)",
+          "headline": "USD / INR Spot moved +0.71% on 2026-12-29 (closed 93.50)",
           "impact": "TAILWIND (+)",
           "delta": 1.0,
           "category": "Macro / Commodity"
@@ -493,7 +508,7 @@
       "entry_price": 13367.0,
       "cmp": 11603.0,
       "ret_pct": -13.2,
-      "wk_chg_pct": 0.55,
+      "wk_chg_pct": -0.33,
       "prev_was": 72.0,
       "curr_was": 69.9,
       "was_delta": -2.1,
@@ -520,19 +535,26 @@
       "name": "Knack Packaging",
       "sector": "Manufacturing",
       "entry_price": 206.3,
-      "cmp": 174.67,
-      "ret_pct": -15.33,
-      "wk_chg_pct": -8.92,
+      "cmp": 172.33,
+      "ret_pct": -16.47,
+      "wk_chg_pct": -5.46,
       "prev_was": 68.5,
       "curr_was": 66.9,
       "was_delta": -1.6,
       "pillar_breakdown": {
         "Quality_Anchor": 25.8,
         "Catalyst_Net_Pts": -8.0,
-        "Momentum_RRG": 7.7
+        "Momentum_RRG": 7.5
       },
-      "reason_summary": "Price -15.3% vs entry | Momentum 7.7/15 | Net Ledger Catalyst -8.0 pts (6 triggers)",
+      "reason_summary": "Price -16.5% vs entry | Momentum 7.5/15 | Net Ledger Catalyst -8.0 pts (7 triggers)",
       "linked_events": [
+        {
+          "date": "2026-12-30",
+          "headline": "[V3] Knack Packaging hit -17.23% trailing drawdown stop on 2026-12-30",
+          "impact": "HEADWIND (-)",
+          "delta": -12.0,
+          "category": "Stop-Loss / Governance"
+        },
         {
           "date": "2026-12-29",
           "headline": "[V3] Knack Packaging hit -16.10% trailing drawdown stop on 2026-12-29",
@@ -584,22 +606,22 @@
       "name": "Shaily Engineering",
       "sector": "Healthcare / Precision Mfg",
       "entry_price": 3442.3,
-      "cmp": 3924.8,
-      "ret_pct": 14.02,
-      "wk_chg_pct": 1.91,
+      "cmp": 3803.9,
+      "ret_pct": 10.5,
+      "wk_chg_pct": -0.68,
       "prev_was": 65.7,
       "curr_was": 76.5,
       "was_delta": 10.8,
       "pillar_breakdown": {
         "Quality_Anchor": 26.3,
         "Catalyst_Net_Pts": 8.0,
-        "Momentum_RRG": 12.1
+        "Momentum_RRG": 11.6
       },
-      "reason_summary": "Price +14.0% vs entry | Momentum 12.1/15 | Net Ledger Catalyst +8.0 pts (18 triggers)",
+      "reason_summary": "Price +10.5% vs entry | Momentum 11.6/15 | Net Ledger Catalyst +8.0 pts (18 triggers)",
       "linked_events": [
         {
           "date": "2026-12-29",
-          "headline": "USD / INR Spot moved +0.79% on 2026-12-29 (closed 93.57)",
+          "headline": "USD / INR Spot moved +0.71% on 2026-12-29 (closed 93.50)",
           "impact": "TAILWIND (+)",
           "delta": 1.0,
           "category": "Macro / Commodity"
@@ -662,18 +684,18 @@
       "name": "Lodha Developers",
       "sector": "Real Estate",
       "entry_price": 1219.0,
-      "cmp": 1200.0,
-      "ret_pct": -1.56,
-      "wk_chg_pct": -4.0,
+      "cmp": 1220.1,
+      "ret_pct": 0.09,
+      "wk_chg_pct": -3.45,
       "prev_was": 69.8,
       "curr_was": 68.8,
       "was_delta": -1.0,
       "pillar_breakdown": {
         "Quality_Anchor": 25.7,
         "Catalyst_Net_Pts": -1.1,
-        "Momentum_RRG": 9.8
+        "Momentum_RRG": 10.0
       },
-      "reason_summary": "Price -1.6% vs entry | Momentum 9.8/15 | Net Ledger Catalyst -1.1 pts (4 triggers)",
+      "reason_summary": "Price +0.1% vs entry | Momentum 10.0/15 | Net Ledger Catalyst -1.1 pts (4 triggers)",
       "linked_events": [
         {
           "date": "2026-12-24",
@@ -712,19 +734,33 @@
       "name": "Dynacons Sys.",
       "sector": "IT Infra",
       "entry_price": 1029.2,
-      "cmp": 1073.0,
-      "ret_pct": 4.26,
-      "wk_chg_pct": -7.05,
+      "cmp": 1030.2,
+      "ret_pct": 0.1,
+      "wk_chg_pct": -9.51,
       "prev_was": 70.6,
       "curr_was": 77.5,
       "was_delta": 6.9,
       "pillar_breakdown": {
         "Quality_Anchor": 28.6,
         "Catalyst_Net_Pts": -8.0,
-        "Momentum_RRG": 10.6
+        "Momentum_RRG": 10.0
       },
-      "reason_summary": "Price +4.3% vs entry | Momentum 10.6/15 | Net Ledger Catalyst -8.0 pts (19 triggers)",
+      "reason_summary": "Price +0.1% vs entry | Momentum 10.0/15 | Net Ledger Catalyst -8.0 pts (21 triggers)",
       "linked_events": [
+        {
+          "date": "2026-12-30",
+          "headline": "[V3] Dynacons Sys. hit -18.27% trailing drawdown stop on 2026-12-30",
+          "impact": "HEADWIND (-)",
+          "delta": -12.0,
+          "category": "Stop-Loss / Governance"
+        },
+        {
+          "date": "2026-12-30",
+          "headline": "Dynacons Sys. fell -3.99% on 2026-12-30 to \u20b91030.20",
+          "impact": "HEADWIND (-)",
+          "delta": -2.4,
+          "category": "Price / Volume Shock"
+        },
         {
           "date": "2026-12-29",
           "headline": "[V3] Dynacons Sys. hit -14.88% trailing drawdown stop on 2026-12-29",
@@ -734,7 +770,7 @@
         },
         {
           "date": "2026-12-29",
-          "headline": "USD / INR Spot moved +0.79% on 2026-12-29 (closed 93.57)",
+          "headline": "USD / INR Spot moved +0.71% on 2026-12-29 (closed 93.50)",
           "impact": "TAILWIND (+)",
           "delta": 1.0,
           "category": "Macro / Commodity"
@@ -766,20 +802,6 @@
           "impact": "TAILWIND (+)",
           "delta": 1.0,
           "category": "Macro / Commodity"
-        },
-        {
-          "date": "2026-12-22",
-          "headline": "USD / INR Spot moved +0.53% on 2026-12-22 (closed 92.79)",
-          "impact": "TAILWIND (+)",
-          "delta": 1.0,
-          "category": "Macro / Commodity"
-        },
-        {
-          "date": "2026-12-16",
-          "headline": "Dynacons Sys. fell -3.97% on 2026-12-16 to \u20b91162.40",
-          "impact": "HEADWIND (-)",
-          "delta": -2.4,
-          "category": "Price / Volume Shock"
         }
       ]
     },
@@ -790,19 +812,26 @@
       "name": "Shringar House",
       "sector": "Retail Consumer",
       "entry_price": 232.6,
-      "cmp": 205.7,
-      "ret_pct": -11.56,
-      "wk_chg_pct": -23.17,
+      "cmp": 189.8,
+      "ret_pct": -18.4,
+      "wk_chg_pct": -11.41,
       "prev_was": 77.6,
       "curr_was": 81.1,
       "was_delta": 3.5,
       "pillar_breakdown": {
         "Quality_Anchor": 30.6,
         "Catalyst_Net_Pts": -8.0,
-        "Momentum_RRG": 8.3
+        "Momentum_RRG": 7.2
       },
-      "reason_summary": "Price -11.6% vs entry | Momentum 8.3/15 | Net Ledger Catalyst -8.0 pts (13 triggers)",
+      "reason_summary": "Price -18.4% vs entry | Momentum 7.2/15 | Net Ledger Catalyst -8.0 pts (14 triggers)",
       "linked_events": [
+        {
+          "date": "2026-12-30",
+          "headline": "Shringar House fell -7.73% on 2026-12-30 to \u20b9189.80",
+          "impact": "HEADWIND (-)",
+          "delta": -4.6,
+          "category": "Price / Volume Shock"
+        },
         {
           "date": "2026-12-22",
           "headline": "Shringar House fell -19.98% on 2026-12-22 to \u20b9214.25",
@@ -851,13 +880,6 @@
           "impact": "HEADWIND (-)",
           "delta": -1.2,
           "category": "Macro / Commodity"
-        },
-        {
-          "date": "2026-12-09",
-          "headline": "Shringar House fell -7.20% on 2026-12-09 to \u20b9259.75",
-          "impact": "HEADWIND (-)",
-          "delta": -4.3,
-          "category": "Price / Volume Shock"
         }
       ]
     },
@@ -868,22 +890,22 @@
       "name": "BLS Internat.",
       "sector": "Tech Visa Services",
       "entry_price": 220.4,
-      "cmp": 276.49,
-      "ret_pct": 25.45,
-      "wk_chg_pct": -6.09,
+      "cmp": 272.73,
+      "ret_pct": 23.74,
+      "wk_chg_pct": -1.7,
       "prev_was": 71.7,
       "curr_was": 75.1,
       "was_delta": 3.4,
       "pillar_breakdown": {
         "Quality_Anchor": 29.3,
         "Catalyst_Net_Pts": 8.0,
-        "Momentum_RRG": 13.8
+        "Momentum_RRG": 13.6
       },
-      "reason_summary": "Price +25.4% vs entry | Momentum 13.8/15 | Net Ledger Catalyst +8.0 pts (17 triggers)",
+      "reason_summary": "Price +23.7% vs entry | Momentum 13.6/15 | Net Ledger Catalyst +8.0 pts (17 triggers)",
       "linked_events": [
         {
           "date": "2026-12-29",
-          "headline": "USD / INR Spot moved +0.79% on 2026-12-29 (closed 93.57)",
+          "headline": "USD / INR Spot moved +0.71% on 2026-12-29 (closed 93.50)",
           "impact": "TAILWIND (+)",
           "delta": 1.0,
           "category": "Macro / Commodity"
@@ -946,9 +968,9 @@
       "name": "Sky Gold & Diam.",
       "sector": "Jewellery B2B",
       "entry_price": 819.45,
-      "cmp": 907.6,
-      "ret_pct": 10.76,
-      "wk_chg_pct": 0.34,
+      "cmp": 909.0,
+      "ret_pct": 10.93,
+      "wk_chg_pct": 1.21,
       "prev_was": 75.7,
       "curr_was": 77.8,
       "was_delta": 2.1,
@@ -957,7 +979,7 @@
         "Catalyst_Net_Pts": -1.3,
         "Momentum_RRG": 11.6
       },
-      "reason_summary": "Price +10.8% vs entry | Momentum 11.6/15 | Net Ledger Catalyst -1.3 pts (13 triggers)",
+      "reason_summary": "Price +10.9% vs entry | Momentum 11.6/15 | Net Ledger Catalyst -1.3 pts (13 triggers)",
       "linked_events": [
         {
           "date": "2026-12-18",
@@ -1024,8 +1046,8 @@
       "name": "V-Marc India",
       "sector": "Power Cables",
       "entry_price": 276.5,
-      "cmp": 210.05,
-      "ret_pct": -24.03,
+      "cmp": 199.95,
+      "ret_pct": -27.69,
       "wk_chg_pct": 0.0,
       "prev_was": 73.0,
       "curr_was": 72.5,
@@ -1033,9 +1055,9 @@
       "pillar_breakdown": {
         "Quality_Anchor": 29.0,
         "Catalyst_Net_Pts": 0,
-        "Momentum_RRG": 6.4
+        "Momentum_RRG": 5.8
       },
-      "reason_summary": "Price -24.0% vs entry | Momentum 6.4/15 | Net Ledger Catalyst +0.0 pts (0 triggers)",
+      "reason_summary": "Price -27.7% vs entry | Momentum 5.8/15 | Net Ledger Catalyst +0.0 pts (0 triggers)",
       "linked_events": []
     },
     {
@@ -1045,18 +1067,18 @@
       "name": "Monarch Networth",
       "sector": "Capital Markets",
       "entry_price": 335.5,
-      "cmp": 308.45,
-      "ret_pct": -8.06,
-      "wk_chg_pct": -0.05,
+      "cmp": 303.2,
+      "ret_pct": -9.63,
+      "wk_chg_pct": -0.95,
       "prev_was": 73.0,
       "curr_was": 72.8,
       "was_delta": -0.2,
       "pillar_breakdown": {
         "Quality_Anchor": 29.0,
         "Catalyst_Net_Pts": -2.3,
-        "Momentum_RRG": 8.8
+        "Momentum_RRG": 8.6
       },
-      "reason_summary": "Price -8.1% vs entry | Momentum 8.8/15 | Net Ledger Catalyst -2.3 pts (1 triggers)",
+      "reason_summary": "Price -9.6% vs entry | Momentum 8.6/15 | Net Ledger Catalyst -2.3 pts (1 triggers)",
       "linked_events": [
         {
           "date": "2026-12-08",
@@ -1074,19 +1096,33 @@
       "name": "Gokul Agro",
       "sector": "Agri Processing",
       "entry_price": 204.3,
-      "cmp": 181.72,
-      "ret_pct": -11.05,
-      "wk_chg_pct": -1.23,
+      "cmp": 173.56,
+      "ret_pct": -15.05,
+      "wk_chg_pct": -4.61,
       "prev_was": 72.4,
       "curr_was": 72.3,
       "was_delta": -0.1,
       "pillar_breakdown": {
         "Quality_Anchor": 29.4,
         "Catalyst_Net_Pts": 8.0,
-        "Momentum_RRG": 8.3
+        "Momentum_RRG": 7.7
       },
-      "reason_summary": "Price -11.1% vs entry | Momentum 8.3/15 | Net Ledger Catalyst +8.0 pts (16 triggers)",
+      "reason_summary": "Price -15.0% vs entry | Momentum 7.7/15 | Net Ledger Catalyst +8.0 pts (18 triggers)",
       "linked_events": [
+        {
+          "date": "2026-12-30",
+          "headline": "Gokul Agro fell -4.49% on 2026-12-30 to \u20b9173.56",
+          "impact": "HEADWIND (-)",
+          "delta": -2.7,
+          "category": "Price / Volume Shock"
+        },
+        {
+          "date": "2026-12-30",
+          "headline": "Brent Crude Oil moved -4.78% on 2026-12-30 (closed 85.10)",
+          "impact": "TAILWIND (+)",
+          "delta": 1.5,
+          "category": "Macro / Commodity"
+        },
         {
           "date": "2026-12-29",
           "headline": "Brent Crude Oil moved -2.42% on 2026-12-29 (closed 87.97)",
@@ -1128,20 +1164,6 @@
           "impact": "TAILWIND (+)",
           "delta": 1.5,
           "category": "Macro / Commodity"
-        },
-        {
-          "date": "2026-12-18",
-          "headline": "Brent Crude Oil moved -2.67% on 2026-12-18 (closed 87.27)",
-          "impact": "TAILWIND (+)",
-          "delta": 1.5,
-          "category": "Macro / Commodity"
-        },
-        {
-          "date": "2026-12-17",
-          "headline": "Brent Crude Oil moved +4.04% on 2026-12-17 (closed 89.66)",
-          "impact": "HEADWIND (-)",
-          "delta": -1.5,
-          "category": "Macro / Commodity"
         }
       ]
     },
@@ -1152,19 +1174,26 @@
       "name": "Kernex Microsys.",
       "sector": "Railways",
       "entry_price": 1587.6,
-      "cmp": 1372.1,
-      "ret_pct": -13.57,
-      "wk_chg_pct": -1.08,
+      "cmp": 1302.7,
+      "ret_pct": -17.95,
+      "wk_chg_pct": -4.66,
       "prev_was": 73.7,
       "curr_was": 72.3,
       "was_delta": -1.4,
       "pillar_breakdown": {
         "Quality_Anchor": 30.4,
-        "Catalyst_Net_Pts": -3.0,
-        "Momentum_RRG": 8.0
+        "Catalyst_Net_Pts": -6.0,
+        "Momentum_RRG": 7.3
       },
-      "reason_summary": "Price -13.6% vs entry | Momentum 8.0/15 | Net Ledger Catalyst -3.0 pts (1 triggers)",
+      "reason_summary": "Price -17.9% vs entry | Momentum 7.3/15 | Net Ledger Catalyst -6.0 pts (2 triggers)",
       "linked_events": [
+        {
+          "date": "2026-12-30",
+          "headline": "Kernex Microsys. fell -5.06% on 2026-12-30 to \u20b91302.70",
+          "impact": "HEADWIND (-)",
+          "delta": -3.0,
+          "category": "Price / Volume Shock"
+        },
         {
           "date": "2026-12-16",
           "headline": "Kernex Microsys. fell -5.06% on 2026-12-16 to \u20b91443.80",
@@ -1181,9 +1210,9 @@
       "name": "Hindustan Zinc",
       "sector": "Silver & Metals",
       "entry_price": 528.95,
-      "cmp": 522.45,
-      "ret_pct": -1.23,
-      "wk_chg_pct": -2.62,
+      "cmp": 522.0,
+      "ret_pct": -1.31,
+      "wk_chg_pct": -0.76,
       "prev_was": 73.2,
       "curr_was": 71.9,
       "was_delta": -1.3,
@@ -1192,7 +1221,7 @@
         "Catalyst_Net_Pts": 0.0,
         "Momentum_RRG": 9.8
       },
-      "reason_summary": "Price -1.2% vs entry | Momentum 9.8/15 | Net Ledger Catalyst +0.0 pts (14 triggers)",
+      "reason_summary": "Price -1.3% vs entry | Momentum 9.8/15 | Net Ledger Catalyst +0.0 pts (14 triggers)",
       "linked_events": [
         {
           "date": "2026-12-29",
@@ -1260,9 +1289,9 @@
       "sector": "Financial Services",
       "track": "Track 2",
       "entry_price": 99.45,
-      "cmp": 86.15,
-      "ret_pct": -13.37,
-      "wk_chg_pct": -1.92,
+      "cmp": 87.5,
+      "ret_pct": -12.02,
+      "wk_chg_pct": 3.71,
       "prev_was": 75.7,
       "curr_was": 77.6,
       "was_delta": 1.9,
@@ -1341,9 +1370,9 @@
       "sector": "Financial Services",
       "track": "Track 2",
       "entry_price": 1640.0,
-      "cmp": 1642.1,
-      "ret_pct": 0.13,
-      "wk_chg_pct": 1.09,
+      "cmp": 1612.0,
+      "ret_pct": -1.71,
+      "wk_chg_pct": -0.49,
       "prev_was": 74.2,
       "curr_was": 75.2,
       "was_delta": 1.0,
@@ -1415,9 +1444,9 @@
       "sector": "Financial Services",
       "track": "Track 2",
       "entry_price": 846.0,
-      "cmp": 850.75,
-      "ret_pct": 0.56,
-      "wk_chg_pct": -2.04,
+      "cmp": 831.8,
+      "ret_pct": -1.68,
+      "wk_chg_pct": -3.8,
       "prev_was": 73.2,
       "curr_was": 72.4,
       "was_delta": -0.8,
@@ -1482,9 +1511,9 @@
       "sector": "Realty",
       "track": "Track 3",
       "entry_price": 859.4,
-      "cmp": 795.2,
-      "ret_pct": -7.47,
-      "wk_chg_pct": -2.61,
+      "cmp": 803.65,
+      "ret_pct": -6.49,
+      "wk_chg_pct": -0.97,
       "prev_was": 82.1,
       "curr_was": 81.3,
       "was_delta": -0.8,
@@ -1521,9 +1550,9 @@
       "sector": "Consumer Durables",
       "track": "Track 1",
       "entry_price": 638.7,
-      "cmp": 726.0,
-      "ret_pct": 13.67,
-      "wk_chg_pct": 6.09,
+      "cmp": 715.0,
+      "ret_pct": 11.95,
+      "wk_chg_pct": 2.0,
       "prev_was": 79.4,
       "curr_was": 78.6,
       "was_delta": -0.8,
@@ -1602,9 +1631,9 @@
       "sector": "Automobile and Auto Components",
       "track": "Track 1",
       "entry_price": 1163.6,
-      "cmp": 1145.9,
-      "ret_pct": -1.52,
-      "wk_chg_pct": -3.18,
+      "cmp": 1135.8,
+      "ret_pct": -2.39,
+      "wk_chg_pct": -2.98,
       "prev_was": 72.5,
       "curr_was": 70.9,
       "was_delta": -1.6,
@@ -1615,8 +1644,15 @@
         "Valuation_10": 9.9,
         "RRG_25": 17.2
       },
-      "reason_summary": "W1\u2192W2 \u0394 -1.6 | Cat=18.5/25 | RRG=17.2/25 (Weakening) | 17 Ledger Triggers",
+      "reason_summary": "W1\u2192W2 \u0394 -1.6 | Cat=18.5/25 | RRG=17.2/25 (Weakening) | 18 Ledger Triggers",
       "linked_events": [
+        {
+          "date": "2026-12-30",
+          "headline": "Brent Crude Oil moved -4.78% on 2026-12-30 (closed 85.10)",
+          "impact": "TAILWIND (+)",
+          "delta": 1.5,
+          "category": "Macro / Commodity"
+        },
         {
           "date": "2026-12-29",
           "headline": "Brent Crude Oil moved -2.42% on 2026-12-29 (closed 87.97)",
@@ -1664,13 +1700,6 @@
           "headline": "Brent Crude Oil moved -2.67% on 2026-12-18 (closed 87.27)",
           "impact": "TAILWIND (+)",
           "delta": 1.5,
-          "category": "Macro / Commodity"
-        },
-        {
-          "date": "2026-12-17",
-          "headline": "Brent Crude Oil moved +4.04% on 2026-12-17 (closed 89.66)",
-          "impact": "HEADWIND (-)",
-          "delta": -1.5,
           "category": "Macro / Commodity"
         }
       ]
@@ -1683,9 +1712,9 @@
       "sector": "Chemicals",
       "track": "Track 3",
       "entry_price": 1437.2,
-      "cmp": 1340.3,
-      "ret_pct": -6.74,
-      "wk_chg_pct": -3.74,
+      "cmp": 1329.8,
+      "ret_pct": -7.47,
+      "wk_chg_pct": -2.71,
       "prev_was": 74.2,
       "curr_was": 70.1,
       "was_delta": -4.1,
@@ -1696,8 +1725,15 @@
         "Valuation_10": 10.0,
         "RRG_25": 16.0
       },
-      "reason_summary": "W1\u2192W2 \u0394 -4.1 | Cat=19.4/25 | RRG=16.0/25 (Lagging) | 16 Ledger Triggers",
+      "reason_summary": "W1\u2192W2 \u0394 -4.1 | Cat=19.4/25 | RRG=16.0/25 (Lagging) | 17 Ledger Triggers",
       "linked_events": [
+        {
+          "date": "2026-12-30",
+          "headline": "Brent Crude Oil moved -4.78% on 2026-12-30 (closed 85.10)",
+          "impact": "TAILWIND (+)",
+          "delta": 1.5,
+          "category": "Macro / Commodity"
+        },
         {
           "date": "2026-12-29",
           "headline": "Brent Crude Oil moved -2.42% on 2026-12-29 (closed 87.97)",
@@ -1746,13 +1782,6 @@
           "impact": "TAILWIND (+)",
           "delta": 1.5,
           "category": "Macro / Commodity"
-        },
-        {
-          "date": "2026-12-17",
-          "headline": "Brent Crude Oil moved +4.04% on 2026-12-17 (closed 89.66)",
-          "impact": "HEADWIND (-)",
-          "delta": -1.5,
-          "category": "Macro / Commodity"
         }
       ]
     },
@@ -1764,9 +1793,9 @@
       "sector": "Luxury Goods",
       "track": "Track 1",
       "entry_price": 874.9,
-      "cmp": 907.6,
-      "ret_pct": 3.74,
-      "wk_chg_pct": 0.34,
+      "cmp": 909.0,
+      "ret_pct": 3.9,
+      "wk_chg_pct": 1.21,
       "prev_was": 64.5,
       "curr_was": 70.9,
       "was_delta": 6.4,
@@ -1845,9 +1874,9 @@
       "sector": "Healthcare",
       "track": "Track 1",
       "entry_price": 3317.7,
-      "cmp": 3291.2,
-      "ret_pct": -0.8,
-      "wk_chg_pct": -1.19,
+      "cmp": 3326.8,
+      "ret_pct": 0.27,
+      "wk_chg_pct": 1.38,
       "prev_was": 69.1,
       "curr_was": 69.1,
       "was_delta": 0.0,
@@ -1862,7 +1891,7 @@
       "linked_events": [
         {
           "date": "2026-12-29",
-          "headline": "USD / INR Spot moved +0.79% on 2026-12-29 (closed 93.57)",
+          "headline": "USD / INR Spot moved +0.71% on 2026-12-29 (closed 93.50)",
           "impact": "TAILWIND (+)",
           "delta": 1.0,
           "category": "Macro / Commodity"
@@ -1926,9 +1955,9 @@
       "sector": "Capital Goods",
       "track": "Track 1",
       "entry_price": 1810.2,
-      "cmp": 1575.0,
-      "ret_pct": -12.99,
-      "wk_chg_pct": -2.3,
+      "cmp": 1491.6,
+      "ret_pct": -17.6,
+      "wk_chg_pct": -5.25,
       "prev_was": 69.4,
       "curr_was": 69.0,
       "was_delta": -0.4,
@@ -1939,8 +1968,15 @@
         "Valuation_10": 9.5,
         "RRG_25": 11.0
       },
-      "reason_summary": "W1\u2192W2 \u0394 -0.4 | Cat=18.5/25 | RRG=11.0/25 (Improving) | 1 Ledger Triggers",
+      "reason_summary": "W1\u2192W2 \u0394 -0.4 | Cat=18.5/25 | RRG=11.0/25 (Improving) | 2 Ledger Triggers",
       "linked_events": [
+        {
+          "date": "2026-12-30",
+          "headline": "R R Kabel fell -5.30% on 2026-12-30 to \u20b91491.60",
+          "impact": "HEADWIND (-)",
+          "delta": -3.2,
+          "category": "Price / Volume Shock"
+        },
         {
           "date": "2026-12-08",
           "headline": "R R Kabel surged +8.53% on 2026-12-08 to \u20b91793.50",
@@ -1958,9 +1994,9 @@
       "sector": "Electrical Equipment & Parts",
       "track": "Track 1",
       "entry_price": 1034.15,
-      "cmp": 908.4,
-      "ret_pct": -12.16,
-      "wk_chg_pct": 1.06,
+      "cmp": 898.9,
+      "ret_pct": -13.08,
+      "wk_chg_pct": -0.91,
       "prev_was": 77.5,
       "curr_was": 75.9,
       "was_delta": -1.6,
@@ -1971,8 +2007,15 @@
         "Valuation_10": 10.0,
         "RRG_25": 11.0
       },
-      "reason_summary": "W1\u2192W2 \u0394 -1.6 | Cat=17.3/25 | RRG=11.0/25 (Improving) | 10 Ledger Triggers",
+      "reason_summary": "W1\u2192W2 \u0394 -1.6 | Cat=17.3/25 | RRG=11.0/25 (Improving) | 11 Ledger Triggers",
       "linked_events": [
+        {
+          "date": "2026-12-30",
+          "headline": "[V3] Kanohar Elect. hit -16.07% trailing drawdown stop on 2026-12-30",
+          "impact": "HEADWIND (-)",
+          "delta": -12.0,
+          "category": "Stop-Loss / Governance"
+        },
         {
           "date": "2026-12-29",
           "headline": "[V3] Kanohar Elect. hit -15.19% trailing drawdown stop on 2026-12-29",
@@ -2021,13 +2064,6 @@
           "impact": "HEADWIND (-)",
           "delta": -12.0,
           "category": "Stop-Loss / Governance"
-        },
-        {
-          "date": "2026-12-17",
-          "headline": "[V3] Kanohar Elect. hit -13.51% trailing drawdown stop on 2026-12-17",
-          "impact": "HEADWIND (-)",
-          "delta": -12.0,
-          "category": "Stop-Loss / Governance"
         }
       ]
     },
@@ -2039,9 +2075,9 @@
       "sector": "Auto Parts",
       "track": "Track 1",
       "entry_price": 2137.2,
-      "cmp": 2123.4,
-      "ret_pct": -0.65,
-      "wk_chg_pct": 3.55,
+      "cmp": 2117.8,
+      "ret_pct": -0.91,
+      "wk_chg_pct": 4.29,
       "prev_was": 70.9,
       "curr_was": 70.6,
       "was_delta": -0.3,
@@ -2071,9 +2107,9 @@
       "sector": "Financial Services",
       "track": "Track 2",
       "entry_price": 1446.0,
-      "cmp": 1394.9,
-      "ret_pct": -3.53,
-      "wk_chg_pct": 0.17,
+      "cmp": 1395.5,
+      "ret_pct": -3.49,
+      "wk_chg_pct": 0.04,
       "prev_was": 75.5,
       "curr_was": 71.1,
       "was_delta": -4.4,
@@ -2138,9 +2174,9 @@
       "sector": "Financial Services",
       "track": "Track 2",
       "entry_price": 162.91,
-      "cmp": 153.96,
-      "ret_pct": -5.49,
-      "wk_chg_pct": 2.11,
+      "cmp": 147.62,
+      "ret_pct": -9.39,
+      "wk_chg_pct": -0.78,
       "prev_was": 68.6,
       "curr_was": 68.2,
       "was_delta": -0.4,
@@ -2151,8 +2187,15 @@
         "Valuation_10": 9.3,
         "RRG_25": 4.0
       },
-      "reason_summary": "W1\u2192W2 \u0394 -0.4 | Cat=18.5/25 | RRG=4.0/25 (Lagging) | 2 Ledger Triggers",
+      "reason_summary": "W1\u2192W2 \u0394 -0.4 | Cat=18.5/25 | RRG=4.0/25 (Lagging) | 3 Ledger Triggers",
       "linked_events": [
+        {
+          "date": "2026-12-30",
+          "headline": "Housing & Urban Development Corporation Ltd. fell -4.12% on 2026-12-30 to \u20b9147.62",
+          "impact": "HEADWIND (-)",
+          "delta": -2.5,
+          "category": "Price / Volume Shock"
+        },
         {
           "date": "2026-12-29",
           "headline": "Housing & Urban Development Corporation Ltd. surged +5.63% on 2026-12-29 to \u20b9153.96",
@@ -2177,9 +2220,9 @@
       "sector": "Automobile and Auto Components",
       "track": "Track 1",
       "entry_price": 3545.0,
-      "cmp": 3457.2,
-      "ret_pct": -2.48,
-      "wk_chg_pct": -0.79,
+      "cmp": 3402.9,
+      "ret_pct": -4.01,
+      "wk_chg_pct": -2.16,
       "prev_was": 69.2,
       "curr_was": 69.6,
       "was_delta": 0.4,
@@ -2201,9 +2244,9 @@
       "sector": "Specialty Chemicals",
       "track": "Track 1",
       "entry_price": 1149.3,
-      "cmp": 1057.5,
-      "ret_pct": -7.99,
-      "wk_chg_pct": -3.0,
+      "cmp": 1049.4,
+      "ret_pct": -8.69,
+      "wk_chg_pct": -2.33,
       "prev_was": 70.1,
       "curr_was": 61.1,
       "was_delta": -9.0,
@@ -2225,9 +2268,9 @@
       "sector": "Chemicals",
       "track": "Track 1",
       "entry_price": 18710.0,
-      "cmp": 19880.0,
-      "ret_pct": 6.25,
-      "wk_chg_pct": -0.15,
+      "cmp": 20400.0,
+      "ret_pct": 9.03,
+      "wk_chg_pct": 3.19,
       "prev_was": 70.3,
       "curr_was": 70.5,
       "was_delta": 0.2,
@@ -2238,8 +2281,15 @@
         "Valuation_10": 8.5,
         "RRG_25": 12.7
       },
-      "reason_summary": "W1\u2192W2 \u0394 +0.2 | Cat=16.9/25 | RRG=12.7/25 (Improving) | 17 Ledger Triggers",
+      "reason_summary": "W1\u2192W2 \u0394 +0.2 | Cat=16.9/25 | RRG=12.7/25 (Improving) | 18 Ledger Triggers",
       "linked_events": [
+        {
+          "date": "2026-12-30",
+          "headline": "Brent Crude Oil moved -4.78% on 2026-12-30 (closed 85.10)",
+          "impact": "TAILWIND (+)",
+          "delta": 1.5,
+          "category": "Macro / Commodity"
+        },
         {
           "date": "2026-12-29",
           "headline": "Brent Crude Oil moved -2.42% on 2026-12-29 (closed 87.97)",
@@ -2288,13 +2338,6 @@
           "impact": "TAILWIND (+)",
           "delta": 1.5,
           "category": "Macro / Commodity"
-        },
-        {
-          "date": "2026-12-17",
-          "headline": "Brent Crude Oil moved +4.04% on 2026-12-17 (closed 89.66)",
-          "impact": "HEADWIND (-)",
-          "delta": -1.5,
-          "category": "Macro / Commodity"
         }
       ]
     },
@@ -2306,9 +2349,9 @@
       "sector": "Capital Goods",
       "track": "Track 1",
       "entry_price": 2461.0,
-      "cmp": 1915.5,
-      "ret_pct": -22.17,
-      "wk_chg_pct": -4.23,
+      "cmp": 1862.9,
+      "ret_pct": -24.3,
+      "wk_chg_pct": -3.15,
       "prev_was": 64.4,
       "curr_was": 70.6,
       "was_delta": 6.2,
@@ -2319,8 +2362,15 @@
         "Valuation_10": 7.5,
         "RRG_25": 11.0
       },
-      "reason_summary": "W1\u2192W2 \u0394 +6.2 | Cat=18.5/25 | RRG=11.0/25 (Improving) | 11 Ledger Triggers",
+      "reason_summary": "W1\u2192W2 \u0394 +6.2 | Cat=18.5/25 | RRG=11.0/25 (Improving) | 12 Ledger Triggers",
       "linked_events": [
+        {
+          "date": "2026-12-30",
+          "headline": "[V3] Waaree Energies hit -24.30% trailing drawdown stop on 2026-12-30",
+          "impact": "HEADWIND (-)",
+          "delta": -12.0,
+          "category": "Stop-Loss / Governance"
+        },
         {
           "date": "2026-12-29",
           "headline": "[V3] Waaree Energies hit -22.17% trailing drawdown stop on 2026-12-29",
@@ -2369,13 +2419,6 @@
           "impact": "HEADWIND (-)",
           "delta": -12.0,
           "category": "Stop-Loss / Governance"
-        },
-        {
-          "date": "2026-12-21",
-          "headline": "Waaree Energies fell -5.62% on 2026-12-21 to \u20b92000.00",
-          "impact": "HEADWIND (-)",
-          "delta": -3.4,
-          "category": "Price / Volume Shock"
         }
       ]
     },
@@ -2387,9 +2430,9 @@
       "sector": "Luxury Goods",
       "track": "Track 1",
       "entry_price": 707.45,
-      "cmp": 652.65,
-      "ret_pct": -7.75,
-      "wk_chg_pct": -4.21,
+      "cmp": 635.2,
+      "ret_pct": -10.21,
+      "wk_chg_pct": -2.61,
       "prev_was": 70.6,
       "curr_was": 70.6,
       "was_delta": 0.0,
@@ -2468,9 +2511,9 @@
       "sector": "Information Technology Services",
       "track": "Track 1",
       "entry_price": 1033.75,
-      "cmp": 1073.0,
-      "ret_pct": 3.8,
-      "wk_chg_pct": -7.05,
+      "cmp": 1030.2,
+      "ret_pct": -0.34,
+      "wk_chg_pct": -9.51,
       "prev_was": 62.6,
       "curr_was": 74.1,
       "was_delta": 11.5,
@@ -2481,8 +2524,22 @@
         "Valuation_10": 9.5,
         "RRG_25": 17.8
       },
-      "reason_summary": "W1\u2192W2 \u0394 +11.5 | Cat=17.2/25 | RRG=17.8/25 (Improving) | 19 Ledger Triggers",
+      "reason_summary": "W1\u2192W2 \u0394 +11.5 | Cat=17.2/25 | RRG=17.8/25 (Improving) | 21 Ledger Triggers",
       "linked_events": [
+        {
+          "date": "2026-12-30",
+          "headline": "[V3] Dynacons Sys. hit -18.27% trailing drawdown stop on 2026-12-30",
+          "impact": "HEADWIND (-)",
+          "delta": -12.0,
+          "category": "Stop-Loss / Governance"
+        },
+        {
+          "date": "2026-12-30",
+          "headline": "Dynacons Sys. fell -3.99% on 2026-12-30 to \u20b91030.20",
+          "impact": "HEADWIND (-)",
+          "delta": -2.4,
+          "category": "Price / Volume Shock"
+        },
         {
           "date": "2026-12-29",
           "headline": "[V3] Dynacons Sys. hit -14.88% trailing drawdown stop on 2026-12-29",
@@ -2492,7 +2549,7 @@
         },
         {
           "date": "2026-12-29",
-          "headline": "USD / INR Spot moved +0.79% on 2026-12-29 (closed 93.57)",
+          "headline": "USD / INR Spot moved +0.71% on 2026-12-29 (closed 93.50)",
           "impact": "TAILWIND (+)",
           "delta": 1.0,
           "category": "Macro / Commodity"
@@ -2524,20 +2581,6 @@
           "impact": "TAILWIND (+)",
           "delta": 1.0,
           "category": "Macro / Commodity"
-        },
-        {
-          "date": "2026-12-22",
-          "headline": "USD / INR Spot moved +0.53% on 2026-12-22 (closed 92.79)",
-          "impact": "TAILWIND (+)",
-          "delta": 1.0,
-          "category": "Macro / Commodity"
-        },
-        {
-          "date": "2026-12-16",
-          "headline": "Dynacons Sys. fell -3.97% on 2026-12-16 to \u20b91162.40",
-          "impact": "HEADWIND (-)",
-          "delta": -2.4,
-          "category": "Price / Volume Shock"
         }
       ]
     },
@@ -2549,9 +2592,9 @@
       "sector": "Packaged Foods",
       "track": "Track 1",
       "entry_price": 6978.0,
-      "cmp": 8182.5,
-      "ret_pct": 17.26,
-      "wk_chg_pct": 13.15,
+      "cmp": 8118.5,
+      "ret_pct": 16.34,
+      "wk_chg_pct": 5.09,
       "prev_was": 68.5,
       "curr_was": 66.9,
       "was_delta": -1.6,
@@ -2602,9 +2645,9 @@
       "sector": "Steel",
       "track": "Track 1",
       "entry_price": 159.01,
-      "cmp": 161.98,
-      "ret_pct": 1.87,
-      "wk_chg_pct": -1.07,
+      "cmp": 163.92,
+      "ret_pct": 3.09,
+      "wk_chg_pct": 2.33,
       "prev_was": 67.9,
       "curr_was": 66.1,
       "was_delta": -1.8,
@@ -2641,9 +2684,9 @@
       "sector": "Drug Manufacturers - Specialty & Generic",
       "track": "Track 1",
       "entry_price": 21.96,
-      "cmp": 32.27,
-      "ret_pct": 46.95,
-      "wk_chg_pct": 10.55,
+      "cmp": 30.24,
+      "ret_pct": 37.7,
+      "wk_chg_pct": -1.43,
       "prev_was": 73.8,
       "curr_was": 79.7,
       "was_delta": 5.9,
@@ -2654,8 +2697,15 @@
         "Valuation_10": 9.5,
         "RRG_25": 25.0
       },
-      "reason_summary": "W1\u2192W2 \u0394 +5.9 | Cat=17.2/25 | RRG=25.0/25 (Leading) | 22 Ledger Triggers",
+      "reason_summary": "W1\u2192W2 \u0394 +5.9 | Cat=17.2/25 | RRG=25.0/25 (Leading) | 23 Ledger Triggers",
       "linked_events": [
+        {
+          "date": "2026-12-30",
+          "headline": "Syncom Formul. fell -6.29% on 2026-12-30 to \u20b930.24",
+          "impact": "HEADWIND (-)",
+          "delta": -3.8,
+          "category": "Price / Volume Shock"
+        },
         {
           "date": "2026-12-29",
           "headline": "Syncom Formul. surged +12.67% on 2026-12-29 to \u20b932.27",
@@ -2665,7 +2715,7 @@
         },
         {
           "date": "2026-12-29",
-          "headline": "USD / INR Spot moved +0.79% on 2026-12-29 (closed 93.57)",
+          "headline": "USD / INR Spot moved +0.71% on 2026-12-29 (closed 93.50)",
           "impact": "TAILWIND (+)",
           "delta": 1.0,
           "category": "Macro / Commodity"
@@ -2704,13 +2754,6 @@
           "impact": "TAILWIND (+)",
           "delta": 1.0,
           "category": "Macro / Commodity"
-        },
-        {
-          "date": "2026-12-15",
-          "headline": "Syncom Formul. surged +5.05% on 2026-12-15 to \u20b929.56",
-          "impact": "TAILWIND (+)",
-          "delta": 2.8,
-          "category": "Price / Volume Shock"
         }
       ]
     },
@@ -2722,9 +2765,9 @@
       "sector": "Chemicals",
       "track": "Track 1",
       "entry_price": 110.04,
-      "cmp": 99.72,
-      "ret_pct": -9.38,
-      "wk_chg_pct": 0.29,
+      "cmp": 99.13,
+      "ret_pct": -9.91,
+      "wk_chg_pct": -0.87,
       "prev_was": 66.5,
       "curr_was": 65.8,
       "was_delta": -0.7,
@@ -2746,9 +2789,9 @@
       "sector": "Packaging & Containers",
       "track": "Track 1",
       "entry_price": 199.64,
-      "cmp": 174.67,
-      "ret_pct": -12.51,
-      "wk_chg_pct": -8.92,
+      "cmp": 172.33,
+      "ret_pct": -13.68,
+      "wk_chg_pct": -5.46,
       "prev_was": 68.4,
       "curr_was": 59.9,
       "was_delta": -8.5,
@@ -2759,8 +2802,15 @@
         "Valuation_10": 7.0,
         "RRG_25": 5.9
       },
-      "reason_summary": "W1\u2192W2 \u0394 -8.5 | Cat=17.3/25 | RRG=5.9/25 (Lagging) | 6 Ledger Triggers",
+      "reason_summary": "W1\u2192W2 \u0394 -8.5 | Cat=17.3/25 | RRG=5.9/25 (Lagging) | 7 Ledger Triggers",
       "linked_events": [
+        {
+          "date": "2026-12-30",
+          "headline": "[V3] Knack Packaging hit -17.23% trailing drawdown stop on 2026-12-30",
+          "impact": "HEADWIND (-)",
+          "delta": -12.0,
+          "category": "Stop-Loss / Governance"
+        },
         {
           "date": "2026-12-29",
           "headline": "[V3] Knack Packaging hit -16.10% trailing drawdown stop on 2026-12-29",
@@ -2807,6 +2857,544 @@
     }
   ],
   "events": [
+    {
+      "event_id": "60090ab81675",
+      "date": "2026-12-30",
+      "week_label": "2026-W53 (28 Dec\u201301 Jan)",
+      "category": "Stop-Loss / Governance",
+      "symbol": "KNACK.NS",
+      "asset": "Knack Packaging (KNACK.NS)",
+      "portfolio_scope": [
+        "V3"
+      ],
+      "affected_symbols": [
+        "KNACK.NS"
+      ],
+      "affected_names": [
+        "Knack Packaging"
+      ],
+      "trigger_rule": "Satellite -12% Trailing Stop-Loss Breach",
+      "metric_value": "-17.23% vs Peak \u20b9208.20",
+      "impact_direction": "HEADWIND (-)",
+      "score_delta_est": -12.0,
+      "headline": "[V3] Knack Packaging hit -17.23% trailing drawdown stop on 2026-12-30",
+      "details": "Mandatory next-day exit alert under Asymmetric Defense policy.",
+      "source": "Daily Risk Stop Monitor"
+    },
+    {
+      "event_id": "f90aa7b5142f",
+      "date": "2026-12-30",
+      "week_label": "2026-W53 (28 Dec\u201301 Jan)",
+      "category": "Stop-Loss / Governance",
+      "symbol": "DSSL.NS",
+      "asset": "Dynacons Sys. (DSSL.NS)",
+      "portfolio_scope": [
+        "V3"
+      ],
+      "affected_symbols": [
+        "DSSL.NS"
+      ],
+      "affected_names": [
+        "Dynacons Sys."
+      ],
+      "trigger_rule": "Satellite -12% Trailing Stop-Loss Breach",
+      "metric_value": "-18.27% vs Peak \u20b91260.50",
+      "impact_direction": "HEADWIND (-)",
+      "score_delta_est": -12.0,
+      "headline": "[V3] Dynacons Sys. hit -18.27% trailing drawdown stop on 2026-12-30",
+      "details": "Mandatory next-day exit alert under Asymmetric Defense policy.",
+      "source": "Daily Risk Stop Monitor"
+    },
+    {
+      "event_id": "23dcde950221",
+      "date": "2026-12-30",
+      "week_label": "2026-W53 (28 Dec\u201301 Jan)",
+      "category": "Stop-Loss / Governance",
+      "symbol": "WAAREEENER.NS",
+      "asset": "Waaree Energies (WAAREEENER.NS)",
+      "portfolio_scope": [
+        "V3"
+      ],
+      "affected_symbols": [
+        "WAAREEENER.NS"
+      ],
+      "affected_names": [
+        "Waaree Energies"
+      ],
+      "trigger_rule": "Satellite -12% Trailing Stop-Loss Breach",
+      "metric_value": "-24.30% vs Peak \u20b92461.00",
+      "impact_direction": "HEADWIND (-)",
+      "score_delta_est": -12.0,
+      "headline": "[V3] Waaree Energies hit -24.30% trailing drawdown stop on 2026-12-30",
+      "details": "Mandatory next-day exit alert under Asymmetric Defense policy.",
+      "source": "Daily Risk Stop Monitor"
+    },
+    {
+      "event_id": "3f61ad2341c5",
+      "date": "2026-12-30",
+      "week_label": "2026-W53 (28 Dec\u201301 Jan)",
+      "category": "Stop-Loss / Governance",
+      "symbol": "KANOHAR.NS",
+      "asset": "Kanohar Elect. (KANOHAR.NS)",
+      "portfolio_scope": [
+        "V3"
+      ],
+      "affected_symbols": [
+        "KANOHAR.NS"
+      ],
+      "affected_names": [
+        "Kanohar Elect."
+      ],
+      "trigger_rule": "Satellite -12% Trailing Stop-Loss Breach",
+      "metric_value": "-16.07% vs Peak \u20b91071.05",
+      "impact_direction": "HEADWIND (-)",
+      "score_delta_est": -12.0,
+      "headline": "[V3] Kanohar Elect. hit -16.07% trailing drawdown stop on 2026-12-30",
+      "details": "Mandatory next-day exit alert under Asymmetric Defense policy.",
+      "source": "Daily Risk Stop Monitor"
+    },
+    {
+      "event_id": "0c170db4605a",
+      "date": "2026-12-30",
+      "week_label": "2026-W53 (28 Dec\u201301 Jan)",
+      "category": "Price / Volume Shock",
+      "symbol": "JSLL.NS",
+      "asset": "Jeena Sikho (JSLL.NS)",
+      "portfolio_scope": [
+        "WATCHLIST"
+      ],
+      "affected_symbols": [
+        "JSLL.NS"
+      ],
+      "affected_names": [
+        "Jeena Sikho"
+      ],
+      "trigger_rule": "Single-Day Headwind Drop <= -5.0%",
+      "metric_value": "-19.34% (\u20b9274.50 \u2192 \u20b9221.40)",
+      "impact_direction": "HEADWIND (-)",
+      "score_delta_est": -6.0,
+      "headline": "Jeena Sikho fell -19.34% on 2026-12-30 to \u20b9221.40",
+      "details": "Abnormal 1D drawdown flags potential institutional supply or filing risk; drags short-term RRG RS momentum & Pillar 2 penalty.",
+      "source": "NSE/BSE Daily Close Scan"
+    },
+    {
+      "event_id": "8cdccc388051",
+      "date": "2026-12-30",
+      "week_label": "2026-W53 (28 Dec\u201301 Jan)",
+      "category": "Price / Volume Shock",
+      "symbol": "SHRINGARMS.NS",
+      "asset": "Shringar House (SHRINGARMS.NS)",
+      "portfolio_scope": [
+        "V2"
+      ],
+      "affected_symbols": [
+        "SHRINGARMS.NS"
+      ],
+      "affected_names": [
+        "Shringar House"
+      ],
+      "trigger_rule": "Single-Day Headwind Drop <= -3.8%",
+      "metric_value": "-7.73% (\u20b9205.70 \u2192 \u20b9189.80)",
+      "impact_direction": "HEADWIND (-)",
+      "score_delta_est": -4.6,
+      "headline": "Shringar House fell -7.73% on 2026-12-30 to \u20b9189.80",
+      "details": "Abnormal 1D drawdown flags potential institutional supply or filing risk; drags short-term RRG RS momentum & Pillar 2 penalty.",
+      "source": "NSE/BSE Daily Close Scan"
+    },
+    {
+      "event_id": "8bcd0becf11f",
+      "date": "2026-12-30",
+      "week_label": "2026-W53 (28 Dec\u201301 Jan)",
+      "category": "Price / Volume Shock",
+      "symbol": "GARUDA.NS",
+      "asset": "Garuda Cons (GARUDA.NS)",
+      "portfolio_scope": [
+        "WATCHLIST"
+      ],
+      "affected_symbols": [
+        "GARUDA.NS"
+      ],
+      "affected_names": [
+        "Garuda Cons"
+      ],
+      "trigger_rule": "Single-Day Headwind Drop <= -5.0%",
+      "metric_value": "-6.43% (\u20b9125.26 \u2192 \u20b9117.21)",
+      "impact_direction": "HEADWIND (-)",
+      "score_delta_est": -3.9,
+      "headline": "Garuda Cons fell -6.43% on 2026-12-30 to \u20b9117.21",
+      "details": "Abnormal 1D drawdown flags potential institutional supply or filing risk; drags short-term RRG RS momentum & Pillar 2 penalty.",
+      "source": "NSE/BSE Daily Close Scan"
+    },
+    {
+      "event_id": "69068053e773",
+      "date": "2026-12-30",
+      "week_label": "2026-W53 (28 Dec\u201301 Jan)",
+      "category": "Price / Volume Shock",
+      "symbol": "LLOYDSME.NS",
+      "asset": "Lloyds Metals (LLOYDSME.NS)",
+      "portfolio_scope": [
+        "WATCHLIST"
+      ],
+      "affected_symbols": [
+        "LLOYDSME.NS"
+      ],
+      "affected_names": [
+        "Lloyds Metals"
+      ],
+      "trigger_rule": "Single-Day Headwind Drop <= -5.0%",
+      "metric_value": "-6.51% (\u20b91546.50 \u2192 \u20b91445.90)",
+      "impact_direction": "HEADWIND (-)",
+      "score_delta_est": -3.9,
+      "headline": "Lloyds Metals fell -6.51% on 2026-12-30 to \u20b91445.90",
+      "details": "Abnormal 1D drawdown flags potential institutional supply or filing risk; drags short-term RRG RS momentum & Pillar 2 penalty.",
+      "source": "NSE/BSE Daily Close Scan"
+    },
+    {
+      "event_id": "abe745e8539e",
+      "date": "2026-12-30",
+      "week_label": "2026-W53 (28 Dec\u201301 Jan)",
+      "category": "Price / Volume Shock",
+      "symbol": "GVT&D.NS",
+      "asset": "GE Vernova T&D (GVT&D.NS)",
+      "portfolio_scope": [
+        "V2"
+      ],
+      "affected_symbols": [
+        "GVT&D.NS"
+      ],
+      "affected_names": [
+        "GE Vernova T&D"
+      ],
+      "trigger_rule": "Single-Day Headwind Drop <= -3.8%",
+      "metric_value": "-6.33% (\u20b94115.00 \u2192 \u20b93854.70)",
+      "impact_direction": "HEADWIND (-)",
+      "score_delta_est": -3.8,
+      "headline": "GE Vernova T&D fell -6.33% on 2026-12-30 to \u20b93854.70",
+      "details": "Abnormal 1D drawdown flags potential institutional supply or filing risk; drags short-term RRG RS momentum & Pillar 2 penalty.",
+      "source": "NSE/BSE Daily Close Scan"
+    },
+    {
+      "event_id": "0d67bbe29cb3",
+      "date": "2026-12-30",
+      "week_label": "2026-W53 (28 Dec\u201301 Jan)",
+      "category": "Price / Volume Shock",
+      "symbol": "SYNCOMF.BO",
+      "asset": "Syncom Formul. (SYNCOMF.BO)",
+      "portfolio_scope": [
+        "V3"
+      ],
+      "affected_symbols": [
+        "SYNCOMF.BO"
+      ],
+      "affected_names": [
+        "Syncom Formul."
+      ],
+      "trigger_rule": "Single-Day Headwind Drop <= -3.8%",
+      "metric_value": "-6.29% (\u20b932.27 \u2192 \u20b930.24)",
+      "impact_direction": "HEADWIND (-)",
+      "score_delta_est": -3.8,
+      "headline": "Syncom Formul. fell -6.29% on 2026-12-30 to \u20b930.24",
+      "details": "Abnormal 1D drawdown flags potential institutional supply or filing risk; drags short-term RRG RS momentum & Pillar 2 penalty.",
+      "source": "NSE/BSE Daily Close Scan"
+    },
+    {
+      "event_id": "c142da9ea0f7",
+      "date": "2026-12-30",
+      "week_label": "2026-W53 (28 Dec\u201301 Jan)",
+      "category": "Price / Volume Shock",
+      "symbol": "REFEX.NS",
+      "asset": "Refex Industries (REFEX.NS)",
+      "portfolio_scope": [
+        "WATCHLIST"
+      ],
+      "affected_symbols": [
+        "REFEX.NS"
+      ],
+      "affected_names": [
+        "Refex Industries"
+      ],
+      "trigger_rule": "Single-Day Headwind Drop <= -5.0%",
+      "metric_value": "-6.32% (\u20b9186.02 \u2192 \u20b9174.26)",
+      "impact_direction": "HEADWIND (-)",
+      "score_delta_est": -3.8,
+      "headline": "Refex Industries fell -6.32% on 2026-12-30 to \u20b9174.26",
+      "details": "Abnormal 1D drawdown flags potential institutional supply or filing risk; drags short-term RRG RS momentum & Pillar 2 penalty.",
+      "source": "NSE/BSE Daily Close Scan"
+    },
+    {
+      "event_id": "885423665c28",
+      "date": "2026-12-30",
+      "week_label": "2026-W53 (28 Dec\u201301 Jan)",
+      "category": "Price / Volume Shock",
+      "symbol": "HINDCOPPER.NS",
+      "asset": "Hindustan Copper (HINDCOPPER.NS)",
+      "portfolio_scope": [
+        "WATCHLIST"
+      ],
+      "affected_symbols": [
+        "HINDCOPPER.NS"
+      ],
+      "affected_names": [
+        "Hindustan Copper"
+      ],
+      "trigger_rule": "Single-Day Headwind Drop <= -5.0%",
+      "metric_value": "-6.22% (\u20b9371.15 \u2192 \u20b9348.05)",
+      "impact_direction": "HEADWIND (-)",
+      "score_delta_est": -3.7,
+      "headline": "Hindustan Copper fell -6.22% on 2026-12-30 to \u20b9348.05",
+      "details": "Abnormal 1D drawdown flags potential institutional supply or filing risk; drags short-term RRG RS momentum & Pillar 2 penalty.",
+      "source": "NSE/BSE Daily Close Scan"
+    },
+    {
+      "event_id": "384f2436c3a1",
+      "date": "2026-12-30",
+      "week_label": "2026-W53 (28 Dec\u201301 Jan)",
+      "category": "Price / Volume Shock",
+      "symbol": "NATIONALUM.NS",
+      "asset": "Natl. Aluminium (NATIONALUM.NS)",
+      "portfolio_scope": [
+        "WATCHLIST"
+      ],
+      "affected_symbols": [
+        "NATIONALUM.NS"
+      ],
+      "affected_names": [
+        "Natl. Aluminium"
+      ],
+      "trigger_rule": "Single-Day Headwind Drop <= -5.0%",
+      "metric_value": "-5.84% (\u20b9288.30 \u2192 \u20b9271.45)",
+      "impact_direction": "HEADWIND (-)",
+      "score_delta_est": -3.5,
+      "headline": "Natl. Aluminium fell -5.84% on 2026-12-30 to \u20b9271.45",
+      "details": "Abnormal 1D drawdown flags potential institutional supply or filing risk; drags short-term RRG RS momentum & Pillar 2 penalty.",
+      "source": "NSE/BSE Daily Close Scan"
+    },
+    {
+      "event_id": "5cd93f0c2de7",
+      "date": "2026-12-30",
+      "week_label": "2026-W53 (28 Dec\u201301 Jan)",
+      "category": "Price / Volume Shock",
+      "symbol": "POWERINDIA.NS",
+      "asset": "Hitachi Energy (POWERINDIA.NS)",
+      "portfolio_scope": [
+        "WATCHLIST"
+      ],
+      "affected_symbols": [
+        "POWERINDIA.NS"
+      ],
+      "affected_names": [
+        "Hitachi Energy"
+      ],
+      "trigger_rule": "Single-Day Headwind Drop <= -5.0%",
+      "metric_value": "-5.52% (\u20b930600.00 \u2192 \u20b928910.00)",
+      "impact_direction": "HEADWIND (-)",
+      "score_delta_est": -3.3,
+      "headline": "Hitachi Energy fell -5.52% on 2026-12-30 to \u20b928910.00",
+      "details": "Abnormal 1D drawdown flags potential institutional supply or filing risk; drags short-term RRG RS momentum & Pillar 2 penalty.",
+      "source": "NSE/BSE Daily Close Scan"
+    },
+    {
+      "event_id": "31ac249960fe",
+      "date": "2026-12-30",
+      "week_label": "2026-W53 (28 Dec\u201301 Jan)",
+      "category": "Price / Volume Shock",
+      "symbol": "TARIL.NS",
+      "asset": "T R I L (TARIL.NS)",
+      "portfolio_scope": [
+        "V2"
+      ],
+      "affected_symbols": [
+        "TARIL.NS"
+      ],
+      "affected_names": [
+        "T R I L"
+      ],
+      "trigger_rule": "Single-Day Headwind Drop <= -3.8%",
+      "metric_value": "-5.34% (\u20b9268.60 \u2192 \u20b9254.25)",
+      "impact_direction": "HEADWIND (-)",
+      "score_delta_est": -3.2,
+      "headline": "T R I L fell -5.34% on 2026-12-30 to \u20b9254.25",
+      "details": "Abnormal 1D drawdown flags potential institutional supply or filing risk; drags short-term RRG RS momentum & Pillar 2 penalty.",
+      "source": "NSE/BSE Daily Close Scan"
+    },
+    {
+      "event_id": "a1c12e8a39f6",
+      "date": "2026-12-30",
+      "week_label": "2026-W53 (28 Dec\u201301 Jan)",
+      "category": "Price / Volume Shock",
+      "symbol": "RRKABEL.NS",
+      "asset": "R R Kabel (RRKABEL.NS)",
+      "portfolio_scope": [
+        "V3"
+      ],
+      "affected_symbols": [
+        "RRKABEL.NS"
+      ],
+      "affected_names": [
+        "R R Kabel"
+      ],
+      "trigger_rule": "Single-Day Headwind Drop <= -3.8%",
+      "metric_value": "-5.30% (\u20b91575.00 \u2192 \u20b91491.60)",
+      "impact_direction": "HEADWIND (-)",
+      "score_delta_est": -3.2,
+      "headline": "R R Kabel fell -5.30% on 2026-12-30 to \u20b91491.60",
+      "details": "Abnormal 1D drawdown flags potential institutional supply or filing risk; drags short-term RRG RS momentum & Pillar 2 penalty.",
+      "source": "NSE/BSE Daily Close Scan"
+    },
+    {
+      "event_id": "8804d1d60091",
+      "date": "2026-12-30",
+      "week_label": "2026-W53 (28 Dec\u201301 Jan)",
+      "category": "Price / Volume Shock",
+      "symbol": "POLYCAB.NS",
+      "asset": "Polycab India (POLYCAB.NS)",
+      "portfolio_scope": [
+        "WATCHLIST"
+      ],
+      "affected_symbols": [
+        "POLYCAB.NS"
+      ],
+      "affected_names": [
+        "Polycab India"
+      ],
+      "trigger_rule": "Single-Day Headwind Drop <= -5.0%",
+      "metric_value": "-5.10% (\u20b97112.50 \u2192 \u20b96749.50)",
+      "impact_direction": "HEADWIND (-)",
+      "score_delta_est": -3.1,
+      "headline": "Polycab India fell -5.10% on 2026-12-30 to \u20b96749.50",
+      "details": "Abnormal 1D drawdown flags potential institutional supply or filing risk; drags short-term RRG RS momentum & Pillar 2 penalty.",
+      "source": "NSE/BSE Daily Close Scan"
+    },
+    {
+      "event_id": "f511540889dd",
+      "date": "2026-12-30",
+      "week_label": "2026-W53 (28 Dec\u201301 Jan)",
+      "category": "Price / Volume Shock",
+      "symbol": "KERNEX.NS",
+      "asset": "Kernex Microsys. (KERNEX.NS)",
+      "portfolio_scope": [
+        "V2"
+      ],
+      "affected_symbols": [
+        "KERNEX.NS"
+      ],
+      "affected_names": [
+        "Kernex Microsys."
+      ],
+      "trigger_rule": "Single-Day Headwind Drop <= -3.8%",
+      "metric_value": "-5.06% (\u20b91372.10 \u2192 \u20b91302.70)",
+      "impact_direction": "HEADWIND (-)",
+      "score_delta_est": -3.0,
+      "headline": "Kernex Microsys. fell -5.06% on 2026-12-30 to \u20b91302.70",
+      "details": "Abnormal 1D drawdown flags potential institutional supply or filing risk; drags short-term RRG RS momentum & Pillar 2 penalty.",
+      "source": "NSE/BSE Daily Close Scan"
+    },
+    {
+      "event_id": "61fea7c90a09",
+      "date": "2026-12-30",
+      "week_label": "2026-W53 (28 Dec\u201301 Jan)",
+      "category": "Price / Volume Shock",
+      "symbol": "GOKULAGRO.NS",
+      "asset": "Gokul Agro (GOKULAGRO.NS)",
+      "portfolio_scope": [
+        "V2"
+      ],
+      "affected_symbols": [
+        "GOKULAGRO.NS"
+      ],
+      "affected_names": [
+        "Gokul Agro"
+      ],
+      "trigger_rule": "Single-Day Headwind Drop <= -3.8%",
+      "metric_value": "-4.49% (\u20b9181.72 \u2192 \u20b9173.56)",
+      "impact_direction": "HEADWIND (-)",
+      "score_delta_est": -2.7,
+      "headline": "Gokul Agro fell -4.49% on 2026-12-30 to \u20b9173.56",
+      "details": "Abnormal 1D drawdown flags potential institutional supply or filing risk; drags short-term RRG RS momentum & Pillar 2 penalty.",
+      "source": "NSE/BSE Daily Close Scan"
+    },
+    {
+      "event_id": "fe25587d99c9",
+      "date": "2026-12-30",
+      "week_label": "2026-W53 (28 Dec\u201301 Jan)",
+      "category": "Price / Volume Shock",
+      "symbol": "HUDCO.NS",
+      "asset": "Housing & Urban Development Corporation Ltd. (HUDCO.NS)",
+      "portfolio_scope": [
+        "V3"
+      ],
+      "affected_symbols": [
+        "HUDCO.NS"
+      ],
+      "affected_names": [
+        "Housing & Urban Development Corporation Ltd."
+      ],
+      "trigger_rule": "Single-Day Headwind Drop <= -3.8%",
+      "metric_value": "-4.12% (\u20b9153.96 \u2192 \u20b9147.62)",
+      "impact_direction": "HEADWIND (-)",
+      "score_delta_est": -2.5,
+      "headline": "Housing & Urban Development Corporation Ltd. fell -4.12% on 2026-12-30 to \u20b9147.62",
+      "details": "Abnormal 1D drawdown flags potential institutional supply or filing risk; drags short-term RRG RS momentum & Pillar 2 penalty.",
+      "source": "NSE/BSE Daily Close Scan"
+    },
+    {
+      "event_id": "820d5ef2cefa",
+      "date": "2026-12-30",
+      "week_label": "2026-W53 (28 Dec\u201301 Jan)",
+      "category": "Price / Volume Shock",
+      "symbol": "DSSL.NS",
+      "asset": "Dynacons Sys. (DSSL.NS)",
+      "portfolio_scope": [
+        "V2",
+        "V3"
+      ],
+      "affected_symbols": [
+        "DSSL.NS"
+      ],
+      "affected_names": [
+        "Dynacons Sys."
+      ],
+      "trigger_rule": "Single-Day Headwind Drop <= -3.8%",
+      "metric_value": "-3.99% (\u20b91073.00 \u2192 \u20b91030.20)",
+      "impact_direction": "HEADWIND (-)",
+      "score_delta_est": -2.4,
+      "headline": "Dynacons Sys. fell -3.99% on 2026-12-30 to \u20b91030.20",
+      "details": "Abnormal 1D drawdown flags potential institutional supply or filing risk; drags short-term RRG RS momentum & Pillar 2 penalty.",
+      "source": "NSE/BSE Daily Close Scan"
+    },
+    {
+      "event_id": "7d1f6a00e590",
+      "date": "2026-12-30",
+      "week_label": "2026-W53 (28 Dec\u201301 Jan)",
+      "category": "Macro / Commodity",
+      "symbol": "BZ=F",
+      "asset": "Brent Crude Oil",
+      "portfolio_scope": [
+        "V2",
+        "V3"
+      ],
+      "affected_symbols": [
+        "ASAHIINDIA.NS",
+        "DEEPAKFERT.NS",
+        "GOKULAGRO.NS",
+        "KRISHANA.NS",
+        "SOLARINDS.NS"
+      ],
+      "affected_names": [
+        "Asahi India Glass Ltd.",
+        "Deepak Fertilisers & Petrochemicals Corp. Ltd.",
+        "Gokul Agro",
+        "Krishana Phosch.",
+        "Solar Industries"
+      ],
+      "trigger_rule": "Brent Crude Oil 1D Move >= 1.75%",
+      "metric_value": "-4.78% (89.37 \u2192 85.10)",
+      "impact_direction": "TAILWIND (+)",
+      "score_delta_est": 1.5,
+      "headline": "Brent Crude Oil moved -4.78% on 2026-12-30 (closed 85.10)",
+      "details": "Lower crude eases feedstock, logistics, and chemical margin spreads.",
+      "source": "Yahoo Finance Daily OHLC Bar"
+    },
     {
       "event_id": "642b910a2a73",
       "date": "2026-12-29",
@@ -3060,10 +3648,10 @@
         "Syncom Formul."
       ],
       "trigger_rule": "USD / INR Spot 1D Move >= 0.35%",
-      "metric_value": "+0.79% (92.84 \u2192 93.57)",
+      "metric_value": "+0.71% (92.84 \u2192 93.50)",
       "impact_direction": "TAILWIND (+)",
       "score_delta_est": 1.0,
-      "headline": "USD / INR Spot moved +0.79% on 2026-12-29 (closed 93.57)",
+      "headline": "USD / INR Spot moved +0.71% on 2026-12-29 (closed 93.50)",
       "details": "INR depreciation boosts export-linked IT, CDMO, and pharma realizations.",
       "source": "Yahoo Finance Daily OHLC Bar"
     },
